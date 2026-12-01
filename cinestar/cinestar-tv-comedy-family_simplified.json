@@ -312,7 +312,7 @@
     "tmdb_id": 146015,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "imdb-fallback"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
@@ -2031,7 +2031,7 @@
     "tmdb_id": 45132,
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
-    "verification_source": "tmdb+imdb"
+    "verification_source": "tmdb"
   },
   {
     "Raw_EPG": "Budimfešta",
@@ -2076,7 +2076,7 @@
     "tmdb_id": 646453,
     "tmdb_type": "movie",
     "tmdb_match_score": 95.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Netko, negdje",
@@ -5478,7 +5478,7 @@
     "tmdb_id": 283237,
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Hachiko: Priča o psu",
@@ -5802,7 +5802,7 @@
     "tmdb_id": 146015,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "imdb-fallback"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Mladi Mesija",
@@ -6486,7 +6486,7 @@
     "tmdb_id": 408873,
     "tmdb_type": "movie",
     "tmdb_match_score": 70.0,
-    "verification_source": "tmdb+imdb"
+    "verification_source": "tmdb"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
@@ -6819,7 +6819,7 @@
     "tmdb_id": 45132,
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
-    "verification_source": "tmdb+imdb"
+    "verification_source": "tmdb"
   },
   {
     "Raw_EPG": "Budimfešta",
@@ -7173,6 +7173,15 @@
     "verification_source": null
   },
   {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
     "Raw_EPG": "Ljubav u New Yorku",
     "original_title": "Five Flights Up",
     "imdb_id": "tt2933544",
@@ -7290,6 +7299,15 @@
     "verification_source": null
   },
   {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
     "Raw_EPG": "Samac",
     "original_title": "Solitary Man",
     "imdb_id": "tt1294213",
@@ -7391,6 +7409,15 @@
   {
     "Raw_EPG": "Tiha osveta",
     "original_title": "Stark Raving Mad",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
     "imdb_id": null,
     "tmdb_id": null,
     "tmdb_type": null,
@@ -7979,7 +8006,7 @@
     "imdb_id": "tt4144206",
     "tmdb_id": 329892,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 95.0,
     "verification_source": "tmdb"
   },
   {
@@ -8178,7 +8205,7 @@
     "tmdb_id": 646453,
     "tmdb_type": "movie",
     "tmdb_match_score": 95.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Lov na Marsupilamija",
@@ -8701,6 +8728,3354 @@
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
     "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Cash",
+    "original_title": "Cash",
+    "imdb_id": "tt1002966",
+    "tmdb_id": 13652,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Božićni lopovi",
+    "original_title": "Christmas Thieves",
+    "imdb_id": "tt13557370",
+    "tmdb_id": 779003,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gavinove pustolovine",
+    "original_title": "Gamba",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Mrtvi u tjedan dana: Ili vraćamo novac",
+    "original_title": "Dead In A Week: Or Your Money Back",
+    "imdb_id": "tt3525168",
+    "tmdb_id": 468219,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Krojačica",
+    "original_title": "Dressmaker, The",
+    "imdb_id": "tt2910904",
+    "tmdb_id": 298382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Još uvijek vjerujem",
+    "original_title": "I Still Believe",
+    "imdb_id": "tt9779516",
+    "tmdb_id": 585244,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zbrka u genima",
+    "original_title": "Ooh La La!",
+    "imdb_id": "tt19381382",
+    "tmdb_id": 973912,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zločesti Djed Mraz 2",
+    "original_title": "Bad Santa 2",
+    "imdb_id": "tt1798603",
+    "tmdb_id": 338964,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slučajne bogatašice",
+    "original_title": "Wild Oats",
+    "imdb_id": "tt1655461",
+    "tmdb_id": 406992,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ryuzo i sedam veličanstvenih",
+    "original_title": "Ryuzo And His Seven Henchmen",
+    "imdb_id": "tt4176776",
+    "tmdb_id": 315841,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Homer i Eddie",
+    "original_title": "Homer And Eddie",
+    "imdb_id": "tt0097521",
+    "tmdb_id": 46786,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Još uvijek vjerujem",
+    "original_title": "I Still Believe",
+    "imdb_id": "tt9779516",
+    "tmdb_id": 585244,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Izgubljeno i nađeno",
+    "original_title": "Lost And Found",
+    "imdb_id": "tt9041234",
+    "tmdb_id": 534371,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Ukradena princeza",
+    "original_title": "Stolen Princess, The",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Zbrka u genima",
+    "original_title": "Ooh La La!",
+    "imdb_id": "tt19381382",
+    "tmdb_id": 973912,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Red",
+    "original_title": "Red",
+    "imdb_id": "tt1245526",
+    "tmdb_id": 39514,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slučajne bogatašice",
+    "original_title": "Wild Oats",
+    "imdb_id": "tt1655461",
+    "tmdb_id": 406992,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Odvezano zavezano",
+    "original_title": "Yuletide: The Knot",
+    "imdb_id": "tt26563552",
+    "tmdb_id": 1175697,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Preglup i pregluplji",
+    "original_title": "Dumb And Dumber 2",
+    "imdb_id": "tt2096672",
+    "tmdb_id": 100042,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Neizbježna smrt Charlieja Countrymana",
+    "original_title": "Necessary Death Of Charlie Countryman, The",
+    "imdb_id": "tt1196948",
+    "tmdb_id": 41602,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 77.83,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Let na čekanju",
+    "original_title": "Standby",
+    "imdb_id": "tt1645916",
+    "tmdb_id": 301225,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Polarna svjetlost",
+    "original_title": "Borealis (2015)",
+    "imdb_id": "tt3630652",
+    "tmdb_id": 361678,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Red",
+    "original_title": "Red",
+    "imdb_id": "tt1245526",
+    "tmdb_id": 39514,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bez dlake na jeziku",
+    "original_title": "Empowered",
+    "imdb_id": "tt6981702",
+    "tmdb_id": 505015,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Put oko svijeta u 80 dana",
+    "original_title": "Around The World",
+    "imdb_id": "tt10341040",
+    "tmdb_id": 753601,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Odvezano zavezano",
+    "original_title": "Yuletide: The Knot",
+    "imdb_id": "tt26563552",
+    "tmdb_id": 1175697,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Preglup i pregluplji",
+    "original_title": "Dumb And Dumber 2",
+    "imdb_id": "tt2096672",
+    "tmdb_id": 100042,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Daleki rođaci: Revolucija",
+    "original_title": "Visiteurs, Les 3: La Terreur",
+    "imdb_id": "tt2441982",
+    "tmdb_id": 248705,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ljubav u Sobovoj kolibi",
+    "original_title": "Romance At Reindeer Lodge",
+    "imdb_id": "tt7546978",
+    "tmdb_id": 490147,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kad ljubav udari u glavu",
+    "original_title": "Love Punch",
+    "imdb_id": "tt2234261",
+    "tmdb_id": 209249,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sedam psihopata",
+    "original_title": "Seven Psychopaths",
+    "imdb_id": "tt1931533",
+    "tmdb_id": 86838,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Škola seksa za početnike",
+    "original_title": "Sex School",
+    "imdb_id": "tt3132422",
+    "tmdb_id": 357974,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Čime sam ovo zaslužila?",
+    "original_title": "?Que He Hecho Yo Para Merecer Esto?",
+    "imdb_id": "tt0088461",
+    "tmdb_id": 8221,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Daleki rođaci: Revolucija",
+    "original_title": "Visiteurs, Les 3: La Terreur",
+    "imdb_id": "tt2441982",
+    "tmdb_id": 248705,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Drevna mišologija",
+    "original_title": "Argonuts",
+    "imdb_id": "tt22360682",
+    "tmdb_id": 939338,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Posebni izvjestitelji",
+    "original_title": "Special Correspondents",
+    "imdb_id": "tt1194610",
+    "tmdb_id": 20626,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ljubav u Sobovoj kolibi",
+    "original_title": "Romance At Reindeer Lodge",
+    "imdb_id": "tt7546978",
+    "tmdb_id": 490147,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kad ljubav udari u glavu",
+    "original_title": "Love Punch",
+    "imdb_id": "tt2234261",
+    "tmdb_id": 209249,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Odjednom tata",
+    "original_title": "Two Is A Family",
+    "imdb_id": "tt5078204",
+    "tmdb_id": 382591,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nesalomljivi dječak",
+    "original_title": "Unbreakable Boy",
+    "imdb_id": "tt5181260",
+    "tmdb_id": 765897,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kraljice kupona",
+    "original_title": "Queenpins",
+    "imdb_id": "tt9054192",
+    "tmdb_id": 628914,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sretno, Leo Grande",
+    "original_title": "Good Luck To You, Leo Grande",
+    "imdb_id": "tt13352968",
+    "tmdb_id": 758330,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nakon svega",
+    "original_title": "After Everything",
+    "imdb_id": "tt6688022",
+    "tmdb_id": 448557,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Vlak ludila",
+    "original_title": "Madness Express",
+    "imdb_id": "tt22397880",
+    "tmdb_id": 999134,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Odjednom tata",
+    "original_title": "Two Is A Family",
+    "imdb_id": "tt5078204",
+    "tmdb_id": 382591,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ainbo: dobri duh Amazone",
+    "original_title": "Ainbo",
+    "imdb_id": "tt6570098",
+    "tmdb_id": 588921,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zagorjela ljubav",
+    "original_title": "Volcano, The",
+    "imdb_id": "tt2207072",
+    "tmdb_id": 219318,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nesalomljivi dječak",
+    "original_title": "Unbreakable Boy",
+    "imdb_id": "tt5181260",
+    "tmdb_id": 765897,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kraljice kupona",
+    "original_title": "Queenpins",
+    "imdb_id": "tt9054192",
+    "tmdb_id": 628914,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Asterix i Obelix protiv Cezara",
+    "original_title": "Asterix i Obelix protiv Cezara",
+    "imdb_id": "tt0133385",
+    "tmdb_id": 9564,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Asterix i Obelix: Srednje kraljevstvo",
+    "original_title": "Asterix i Obelix: Srednje kraljevstvo",
+    "imdb_id": "tt11210390",
+    "tmdb_id": 643215,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zločeste mame",
+    "original_title": "Bad Moms",
+    "imdb_id": "tt4651520",
+    "tmdb_id": 376659,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dostavljač",
+    "original_title": "Delivery Man",
+    "imdb_id": "tt2387559",
+    "tmdb_id": 146239,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Divlji amateri",
+    "original_title": "Humpday",
+    "imdb_id": "tt1334537",
+    "tmdb_id": 23720,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Divna vremena",
+    "original_title": "OUTMASTERED",
+    "imdb_id": "tt7028470",
+    "tmdb_id": 510265,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Čovjek koji je tužio boga",
+    "original_title": "Man Who Sued God, The",
+    "imdb_id": "tt0268437",
+    "tmdb_id": 9648,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Spark: Svemirska pustolovina",
+    "original_title": "Spark: A Space Tail",
+    "imdb_id": "tt3228088",
+    "tmdb_id": 322487,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Asterix i Obelix protiv Cezara",
+    "original_title": "Asterix i Obelix protiv Cezara",
+    "imdb_id": "tt0133385",
+    "tmdb_id": 9564,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Asterix i Obelix: Srednje kraljevstvo",
+    "original_title": "Asterix i Obelix: Srednje kraljevstvo",
+    "imdb_id": "tt11210390",
+    "tmdb_id": 643215,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Wendy",
+    "original_title": "Wendy",
+    "imdb_id": "tt2420124",
+    "tmdb_id": 399363,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Dostavljač",
+    "original_title": "Delivery Man",
+    "imdb_id": "tt2387559",
+    "tmdb_id": 146239,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "St. Vincent",
+    "original_title": "St. Vincent De Van Nuys",
+    "imdb_id": "tt2170593",
+    "tmdb_id": 239563,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božić kod zločestih mama",
+    "original_title": "Bad Moms Christmas, A",
+    "imdb_id": "tt6359956",
+    "tmdb_id": 431530,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nedodirljivi",
+    "original_title": "Intouchables",
+    "imdb_id": "tt1675434",
+    "tmdb_id": 77338,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Još sam tu: Izgubljene godine Joaquina Phoenixa",
+    "original_title": "I'M Still Here",
+    "imdb_id": "tt1356864",
+    "tmdb_id": 43939,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Duboko u dolini",
+    "original_title": "Deep In The Valley",
+    "imdb_id": "tt1078885",
+    "tmdb_id": 21862,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Wendy",
+    "original_title": "Wendy",
+    "imdb_id": "tt2420124",
+    "tmdb_id": 399363,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Drvce na krovu",
+    "original_title": "Rooftop Christmas Tree, The",
+    "imdb_id": "tt5485456",
+    "tmdb_id": 428119,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Moj prijatelj je vampir",
+    "original_title": "Little Vampire (2020)",
+    "imdb_id": "tt7534136",
+    "tmdb_id": 589972,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "St. Vincent",
+    "original_title": "St. Vincent De Van Nuys",
+    "imdb_id": "tt2170593",
+    "tmdb_id": 239563,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Male žene",
+    "original_title": "Little Women",
+    "imdb_id": "tt6495094",
+    "tmdb_id": 483347,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Nedodirljivi",
+    "original_title": "Intouchables",
+    "imdb_id": "tt1675434",
+    "tmdb_id": 77338,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svratište pod imelom",
+    "original_title": "Mistletoe Inn, The",
+    "imdb_id": "tt7647010",
+    "tmdb_id": 475829,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Tajni vrt",
+    "original_title": "Secret Garden, The",
+    "imdb_id": "tt2702920",
+    "tmdb_id": 521034,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Junebug",
+    "original_title": "Junebug",
+    "imdb_id": "tt0418773",
+    "tmdb_id": 1444,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Highland park",
+    "original_title": "Highland Park",
+    "imdb_id": "tt1506998",
+    "tmdb_id": 200725,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ničije dijete",
+    "original_title": "Nobody'S Baby",
+    "imdb_id": "tt0215516",
+    "tmdb_id": 48345,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Male žene",
+    "original_title": "Little Women",
+    "imdb_id": "tt6495094",
+    "tmdb_id": 483347,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Blago za Božić",
+    "original_title": "Holly Star",
+    "imdb_id": "tt6268734",
+    "tmdb_id": 562490,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Neparožderi",
+    "original_title": "Neparožderi",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Svratište pod imelom",
+    "original_title": "Mistletoe Inn, The",
+    "imdb_id": "tt7647010",
+    "tmdb_id": 475829,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Tajni vrt",
+    "original_title": "Secret Garden, The",
+    "imdb_id": "tt2702920",
+    "tmdb_id": 521034,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "On + ona",
+    "original_title": "Un Plus Une",
+    "imdb_id": "tt1918911",
+    "tmdb_id": 352025,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Božić, s ljubavlju",
+    "original_title": "With Love, Christmas",
+    "imdb_id": "tt7647000",
+    "tmdb_id": 474976,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ja, Tonya",
+    "original_title": "I, Tonya",
+    "imdb_id": "tt5580036",
+    "tmdb_id": 389015,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kontra",
+    "original_title": "Contra",
+    "imdb_id": "tt10628092",
+    "tmdb_id": 664698,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Rezerviraj datum",
+    "original_title": "Save The Date",
+    "imdb_id": "tt1965065",
+    "tmdb_id": 84333,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Miris trave",
+    "original_title": "Leaves Of Grass",
+    "imdb_id": "tt1151359",
+    "tmdb_id": 12834,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "On + ona",
+    "original_title": "Un Plus Une",
+    "imdb_id": "tt1918911",
+    "tmdb_id": 352025,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Tri psa spašavaju Božić",
+    "original_title": "Three Dogateers,The",
+    "imdb_id": "tt3179402",
+    "tmdb_id": 299736,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Sammy na putu oko svijeta",
+    "original_title": "Sammy'S Adventures: The Secret Passage",
+    "imdb_id": "tt1230204",
+    "tmdb_id": 49953,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božić, s ljubavlju",
+    "original_title": "With Love, Christmas",
+    "imdb_id": "tt7647000",
+    "tmdb_id": 474976,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kauboji",
+    "original_title": "Kauboji",
+    "imdb_id": "tt2994904",
+    "tmdb_id": 233040,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kontra",
+    "original_title": "Contra",
+    "imdb_id": "tt10628092",
+    "tmdb_id": 664698,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Quartet",
+    "original_title": "Quartet",
+    "imdb_id": "tt1441951",
+    "tmdb_id": 121826,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Exmas",
+    "original_title": "Exmas",
+    "imdb_id": "tt29536228",
+    "tmdb_id": 1192745,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Jako mi je stalo",
+    "original_title": "I Care A Lot",
+    "imdb_id": "tt9893250",
+    "tmdb_id": 601666,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mafijaši starog kova",
+    "original_title": "Stand Up Guys",
+    "imdb_id": "tt1389096",
+    "tmdb_id": 121824,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Spoj u krkljancu",
+    "original_title": "#Stuck",
+    "imdb_id": "tt2075318",
+    "tmdb_id": 295050,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Kauboji",
+    "original_title": "Kauboji",
+    "imdb_id": "tt2994904",
+    "tmdb_id": 233040,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Legenda o Božićnoj vještici",
+    "original_title": "Legend Of The Christmas Witch, The",
+    "imdb_id": "tt8539280",
+    "tmdb_id": 554133,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Sammy 2: Morska avantura",
+    "original_title": "Sammy 2: Escape From Paradise",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Quartet",
+    "original_title": "Quartet",
+    "imdb_id": "tt1441951",
+    "tmdb_id": 121826,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Exmas",
+    "original_title": "Exmas",
+    "imdb_id": "tt29536228",
+    "tmdb_id": 1192745,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čovjek koji je ubio Don Quijotea",
+    "original_title": "Man Who Killed Don Quixote, The",
+    "imdb_id": "tt1318517",
+    "tmdb_id": 297725,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Djed mraz i ja",
+    "original_title": "Santa Clause!",
+    "imdb_id": "tt3532850",
+    "tmdb_id": 305455,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Kolovoz u okrugu Osage",
+    "original_title": "August: Osage County",
+    "imdb_id": "tt1322269",
+    "tmdb_id": 152737,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "30 želja",
+    "original_title": "Departures",
+    "imdb_id": "tt4859168",
+    "tmdb_id": 375785,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sigurna mjesta",
+    "original_title": "Safe Spaces",
+    "imdb_id": "tt7187768",
+    "tmdb_id": 532903,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Oteti",
+    "original_title": "Tooken",
+    "imdb_id": "tt3564200",
+    "tmdb_id": 337663,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Čovjek koji je ubio Don Quijotea",
+    "original_title": "Man Who Killed Don Quixote, The",
+    "imdb_id": "tt1318517",
+    "tmdb_id": 297725,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kućni ljubimci na tajnom zadatku",
+    "original_title": "Pets United",
+    "imdb_id": "tt11276598",
+    "tmdb_id": 638134,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Volim, ne volim",
+    "original_title": "Sliding Doors",
+    "imdb_id": "tt0120148",
+    "tmdb_id": 10215,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Djed mraz i ja",
+    "original_title": "Santa Clause!",
+    "imdb_id": "tt3532850",
+    "tmdb_id": 305455,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Dječak oluje",
+    "original_title": "Storm Boy",
+    "imdb_id": "tt3340446",
+    "tmdb_id": 505953,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "30 želja",
+    "original_title": "Departures",
+    "imdb_id": "tt4859168",
+    "tmdb_id": 375785,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majčin dan",
+    "original_title": "Mother'S Day",
+    "imdb_id": "tt4824302",
+    "tmdb_id": 353069,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Što ljubav ima s tim?",
+    "original_title": "What'S Love Got To Do With It?",
+    "imdb_id": "tt13430858",
+    "tmdb_id": 800301,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Te lude 80-te",
+    "original_title": "Everybody Wants Some",
+    "imdb_id": "tt2937696",
+    "tmdb_id": 295699,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ništa nije vječno",
+    "original_title": "Everything Must Go",
+    "imdb_id": "tt1531663",
+    "tmdb_id": 45658,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sveta Frances",
+    "original_title": "Saint Frances",
+    "imdb_id": "tt9016016",
+    "tmdb_id": 576005,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Dječak oluje",
+    "original_title": "Storm Boy",
+    "imdb_id": "tt3340446",
+    "tmdb_id": 505953,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Koati",
+    "original_title": "Koati",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Pustolovine Spiroua i Fantasia",
+    "original_title": "Les Aventures De Spirou Et Fantasio",
+    "imdb_id": "tt6465308",
+    "tmdb_id": 437316,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majčin dan",
+    "original_title": "Mother'S Day",
+    "imdb_id": "tt4824302",
+    "tmdb_id": 353069,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Što ljubav ima s tim?",
+    "original_title": "What'S Love Got To Do With It?",
+    "imdb_id": "tt13430858",
+    "tmdb_id": 800301,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dopunska nastava",
+    "original_title": "Dopunska Nastava",
+    "imdb_id": "tt10461630",
+    "tmdb_id": 616384,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božić kod Cooperovih",
+    "original_title": "Love The Coopers",
+    "imdb_id": "tt2279339",
+    "tmdb_id": 333348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ezra",
+    "original_title": "Ezra",
+    "imdb_id": "tt20315818",
+    "tmdb_id": 977262,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Probdjevena noć",
+    "original_title": "All Nighter",
+    "imdb_id": "tt4662420",
+    "tmdb_id": 352501,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čuvar zakona",
+    "original_title": "Guard, The",
+    "imdb_id": "tt1540133",
+    "tmdb_id": 67913,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Prevara i farsa",
+    "original_title": "Mascarade",
+    "imdb_id": "tt14534796",
+    "tmdb_id": 892515,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Dopunska nastava",
+    "original_title": "Dopunska Nastava",
+    "imdb_id": "tt10461630",
+    "tmdb_id": 616384,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Balerina i Viktor",
+    "original_title": "Ballerina",
+    "imdb_id": "tt2261287",
+    "tmdb_id": 342473,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Babysitting",
+    "original_title": "Babysitting",
+    "imdb_id": "tt3013602",
+    "tmdb_id": 262551,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božić kod Cooperovih",
+    "original_title": "Love The Coopers",
+    "imdb_id": "tt2279339",
+    "tmdb_id": 333348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ezra",
+    "original_title": "Ezra",
+    "imdb_id": "tt20315818",
+    "tmdb_id": 977262,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Smisao života jednog psa",
+    "original_title": "Dog's Purpose, A",
+    "imdb_id": "tt1753383",
+    "tmdb_id": 381289,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Putovanje jednog psa",
+    "original_title": "Dog's Journey, A",
+    "imdb_id": "tt8385474",
+    "tmdb_id": 522518,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Neslavno slavna Florence",
+    "original_title": "Florence Foster Jenkins",
+    "imdb_id": "tt4136084",
+    "tmdb_id": 315664,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Paranenormalna aktivnost",
+    "original_title": "Haunted Hause",
+    "imdb_id": "tt2243537",
+    "tmdb_id": 139038,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Paranenormalna aktivnost 2",
+    "original_title": "Haunted House 2, A",
+    "imdb_id": "tt2828996",
+    "tmdb_id": 184345,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Poniznost",
+    "original_title": "Humbling, The",
+    "imdb_id": "tt1568343",
+    "tmdb_id": 254023,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Smisao života jednog psa",
+    "original_title": "Dog's Purpose, A",
+    "imdb_id": "tt1753383",
+    "tmdb_id": 381289,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dosje Korzika",
+    "original_title": "Corsican File, The",
+    "imdb_id": "tt0380349",
+    "tmdb_id": 39386,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Spašavanje Djeda Mraza",
+    "original_title": "Saving Santa",
+    "imdb_id": "tt2204315",
+    "tmdb_id": 238302,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Putovanje jednog psa",
+    "original_title": "Dog's Journey, A",
+    "imdb_id": "tt8385474",
+    "tmdb_id": 522518,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Neslavno slavna Florence",
+    "original_title": "Florence Foster Jenkins",
+    "imdb_id": "tt4136084",
+    "tmdb_id": 315664,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Streetdance All Stars",
+    "original_title": "Streetdance All Stars 3D",
+    "imdb_id": "tt2186766",
+    "tmdb_id": 189680,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moj plus jedan",
+    "original_title": "Plus One",
+    "imdb_id": "tt7645122",
+    "tmdb_id": 508101,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ništa od Božića ove godine",
+    "original_title": "Christmas Is Canceled",
+    "imdb_id": "tt15186426",
+    "tmdb_id": 899382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Budi hladnokrvan",
+    "original_title": "Playing It Cool",
+    "imdb_id": "tt2139555",
+    "tmdb_id": 277547,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nacija brze hrane",
+    "original_title": "Fast Food Nation",
+    "imdb_id": "tt0460792",
+    "tmdb_id": 8324,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dan D: vjenčanje",
+    "original_title": "Wedding Unplanned",
+    "imdb_id": "tt6009140",
+    "tmdb_id": 438347,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Streetdance All Stars",
+    "original_title": "Streetdance All Stars 3D",
+    "imdb_id": "tt2186766",
+    "tmdb_id": 189680,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pustolovina K-9: Božićna priča",
+    "original_title": "K-9 Adventures: A Christmas Tale",
+    "imdb_id": "tt2406468",
+    "tmdb_id": 231530,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Eliot spašava Božić",
+    "original_title": "Elliot: The Littlest Reinder",
+    "imdb_id": "tt4177856",
+    "tmdb_id": 455842,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moj plus jedan",
+    "original_title": "Plus One",
+    "imdb_id": "tt7645122",
+    "tmdb_id": 508101,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ništa od Božića ove godine",
+    "original_title": "Christmas Is Canceled",
+    "imdb_id": "tt15186426",
+    "tmdb_id": 899382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Male nevine laži",
+    "original_title": "Little White Lies",
+    "imdb_id": "tt1440232",
+    "tmdb_id": 48034,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Obitelj za Božić",
+    "original_title": "Family for Christmas",
+    "imdb_id": "tt4766018",
+    "tmdb_id": 348393,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Klub zadovoljnih žena",
+    "original_title": "Book Club",
+    "imdb_id": "tt6857166",
+    "tmdb_id": 502682,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čistač bazena",
+    "original_title": "Poolman",
+    "imdb_id": "tt18077924",
+    "tmdb_id": 834562,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "To je katastrofa",
+    "original_title": "It'S A Disaster",
+    "imdb_id": "tt1995341",
+    "tmdb_id": 114779,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mračne navike",
+    "original_title": "Dark Habits",
+    "imdb_id": "tt0085496",
+    "tmdb_id": 8220,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Male nevine laži",
+    "original_title": "Little White Lies",
+    "imdb_id": "tt1440232",
+    "tmdb_id": 48034,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nevidljivi Griff",
+    "original_title": "Griff The Invisible",
+    "imdb_id": "tt1509803",
+    "tmdb_id": 66942,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lola i velika tajna",
+    "original_title": "Dia De Muertos",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Obitelj za Božić",
+    "original_title": "Family for Christmas",
+    "imdb_id": "tt4766018",
+    "tmdb_id": 348393,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Klub zadovoljnih žena",
+    "original_title": "Book Club",
+    "imdb_id": "tt6857166",
+    "tmdb_id": 502682,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Male nevine laži 2",
+    "original_title": "Little White Lies 2",
+    "imdb_id": "tt8201404",
+    "tmdb_id": 542830,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Obećanje pod imelom",
+    "original_title": "The Mistletoe Promise",
+    "imdb_id": "tt5921218",
+    "tmdb_id": 410315,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pohlepni ljudi",
+    "original_title": "Greedy People",
+    "imdb_id": "tt20201748",
+    "tmdb_id": 974250,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Večera s idiotom",
+    "original_title": "Dinner Game",
+    "imdb_id": "tt0119038",
+    "tmdb_id": 9421,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ljubav i orhideje",
+    "original_title": "Late Bloomer, The",
+    "imdb_id": "tt1588878",
+    "tmdb_id": 413471,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Kika",
+    "original_title": "Kika",
+    "imdb_id": "tt0107315",
+    "tmdb_id": 8223,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Male nevine laži 2",
+    "original_title": "Little White Lies 2",
+    "imdb_id": "tt8201404",
+    "tmdb_id": 542830,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božićna predstava",
+    "original_title": "Nativity",
+    "imdb_id": "tt1242447",
+    "tmdb_id": 49522,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mali Bigfoot",
+    "original_title": "Son Of Bigfoot, The",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Obećanje pod imelom",
+    "original_title": "The Mistletoe Promise",
+    "imdb_id": "tt5921218",
+    "tmdb_id": 410315,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tamo gdje je trava zelenija",
+    "original_title": "Greener Grass",
+    "imdb_id": "tt7422822",
+    "tmdb_id": 547009,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Večera s idiotom",
+    "original_title": "Dinner Game",
+    "imdb_id": "tt0119038",
+    "tmdb_id": 9421,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lova do krova",
+    "original_title": "Mad Money",
+    "imdb_id": "tt0951216",
+    "tmdb_id": 12085,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Malavita",
+    "original_title": "Malavita",
+    "imdb_id": "tt2404311",
+    "tmdb_id": 112205,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Mali genijalac",
+    "original_title": "Young And Prodigious Spivet, The",
+    "imdb_id": "tt1981107",
+    "tmdb_id": 157841,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Sestre zauvijek",
+    "original_title": "Addicted To Fresno",
+    "imdb_id": "tt4000870",
+    "tmdb_id": 301629,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Danas nije moj dan",
+    "original_title": "NOT MY DAY",
+    "imdb_id": "tt3019694",
+    "tmdb_id": 242661,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Tamo gdje je trava zelenija",
+    "original_title": "Greener Grass",
+    "imdb_id": "tt7422822",
+    "tmdb_id": 547009,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čarolija usnulog zmaja",
+    "original_title": "Dragon Spell, The",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "LUCKY",
+    "original_title": "Lucky (Tt10966156)",
+    "imdb_id": "tt10966156",
+    "tmdb_id": 658156,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Lova do krova",
+    "original_title": "Mad Money",
+    "imdb_id": "tt0951216",
+    "tmdb_id": 12085,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ribarevi prijatelji",
+    "original_title": "Fisherman’S Friends",
+    "imdb_id": "tt1648186",
+    "tmdb_id": 559713,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mali genijalac",
+    "original_title": "Young And Prodigious Spivet, The",
+    "imdb_id": "tt1981107",
+    "tmdb_id": 157841,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Hologram za kralja",
+    "original_title": "Hologram For A King, A",
+    "imdb_id": "tt2980210",
+    "tmdb_id": 270010,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Špijun koji me napucao",
+    "original_title": "Spy Who Dumped Me, The",
+    "imdb_id": "tt6663582",
+    "tmdb_id": 454992,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moja stara gospođa",
+    "original_title": "My Old Lady",
+    "imdb_id": "tt2908856",
+    "tmdb_id": 282296,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Alibi.com 2",
+    "original_title": "Alibi.Com 2",
+    "imdb_id": "tt20424172",
+    "tmdb_id": 967585,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kako isplanirati orgije u malom gradu",
+    "original_title": "How To Plan An Orgy In A Small Town",
+    "imdb_id": "tt3919218",
+    "tmdb_id": 356300,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Ribarevi prijatelji",
+    "original_title": "Fisherman’S Friends",
+    "imdb_id": "tt1648186",
+    "tmdb_id": 559713,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Patuljci uzvraćaju udarac",
+    "original_title": "Gnome Alone",
+    "imdb_id": "tt5851786",
+    "tmdb_id": 466876,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mali Nicolas",
+    "original_title": "Little Nicholas",
+    "imdb_id": "tt1264904",
+    "tmdb_id": 31203,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Hologram za kralja",
+    "original_title": "Hologram For A King, A",
+    "imdb_id": "tt2980210",
+    "tmdb_id": 270010,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ribarevi prijatelji 2",
+    "original_title": "Fisherman's Friends 2",
+    "imdb_id": "tt10373344",
+    "tmdb_id": 684006,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moja stara gospođa",
+    "original_title": "My Old Lady",
+    "imdb_id": "tt2908856",
+    "tmdb_id": 282296,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Što žene vole",
+    "original_title": "What Women Want",
+    "imdb_id": "tt0207201",
+    "tmdb_id": 3981,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bez signala",
+    "original_title": "Unplugging",
+    "imdb_id": "tt10314040",
+    "tmdb_id": 606237,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Maggie Moore i Maggie Moore",
+    "original_title": "Maggie Moore(S)",
+    "imdb_id": "tt14181816",
+    "tmdb_id": 800089,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobra djeca",
+    "original_title": "Good Kids",
+    "imdb_id": "tt2170427",
+    "tmdb_id": 352186,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gringo",
+    "original_title": "Gringo",
+    "imdb_id": "tt3721964",
+    "tmdb_id": 340022,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Ribarevi prijatelji 2",
+    "original_title": "Fisherman's Friends 2",
+    "imdb_id": "tt10373344",
+    "tmdb_id": 684006,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Vau Vau zvijezda",
+    "original_title": "Rock Dog",
+    "imdb_id": "tt2822672",
+    "tmdb_id": 333667,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moj briljantni razvod",
+    "original_title": "My Brilliant Divorce",
+    "imdb_id": "tt6859344",
+    "tmdb_id": 462979,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Što žene vole",
+    "original_title": "What Women Want",
+    "imdb_id": "tt0207201",
+    "tmdb_id": 3981,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bez signala",
+    "original_title": "Unplugging",
+    "imdb_id": "tt10314040",
+    "tmdb_id": 606237,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Opasne žene",
+    "original_title": "Sweethearts",
+    "imdb_id": "tt8881102",
+    "tmdb_id": 573042,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Na kraju duge",
+    "original_title": "Love, Rosie",
+    "imdb_id": "tt1638002",
+    "tmdb_id": 200727,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobri momci",
+    "original_title": "Nice Guys, The",
+    "imdb_id": "tt3799694",
+    "tmdb_id": 290250,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Navijačice",
+    "original_title": "Poms",
+    "imdb_id": "tt5125894",
+    "tmdb_id": 574241,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kako uloviti neženju?",
+    "original_title": "Destination Wedding",
+    "imdb_id": "tt6987770",
+    "tmdb_id": 489929,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Životni partneri",
+    "original_title": "Life Partners",
+    "imdb_id": "tt2870808",
+    "tmdb_id": 260001,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Opasne žene",
+    "original_title": "Sweethearts",
+    "imdb_id": "tt8881102",
+    "tmdb_id": 573042,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Savršen plan",
+    "original_title": "Un Plan Parfait",
+    "imdb_id": "tt1986843",
+    "tmdb_id": 133698,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Robinson Crusoe",
+    "original_title": "Robinson Crusoe (2016)",
+    "imdb_id": "tt4731008",
+    "tmdb_id": 368940,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Na kraju duge",
+    "original_title": "Love, Rosie",
+    "imdb_id": "tt1638002",
+    "tmdb_id": 200727,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Rudderless",
+    "original_title": "Rudderless",
+    "imdb_id": "tt1798243",
+    "tmdb_id": 244403,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Navijačice",
+    "original_title": "Poms",
+    "imdb_id": "tt5125894",
+    "tmdb_id": 574241,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ona je tako zabavna",
+    "original_title": "She'S Funny That Way",
+    "imdb_id": "tt1767372",
+    "tmdb_id": 245906,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prave mućke",
+    "original_title": "Gambit",
+    "imdb_id": "tt0404978",
+    "tmdb_id": 97434,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sve što vole mladi",
+    "original_title": "While We'Re Young",
+    "imdb_id": "tt1791682",
+    "tmdb_id": 252512,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mid90s",
+    "original_title": "Mid90S",
+    "imdb_id": "tt5613484",
+    "tmdb_id": 437586,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Između nas",
+    "original_title": "Between Us",
+    "imdb_id": "tt1109574",
+    "tmdb_id": 137566,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Rudderless",
+    "original_title": "Rudderless",
+    "imdb_id": "tt1798243",
+    "tmdb_id": 244403,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ajme, sad sam muško!",
+    "original_title": "Si J'Étais Un Homme",
+    "imdb_id": "tt5598172",
+    "tmdb_id": 430528,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Jahač zmaja",
+    "original_title": "Dragon Rider",
+    "imdb_id": "tt7080422",
+    "tmdb_id": 523366,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ona je tako zabavna",
+    "original_title": "She'S Funny That Way",
+    "imdb_id": "tt1767372",
+    "tmdb_id": 245906,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prave mućke",
+    "original_title": "Gambit",
+    "imdb_id": "tt0404978",
+    "tmdb_id": 97434,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dokazana krivica",
+    "original_title": "Find Me Guilty",
+    "imdb_id": "tt0419749",
+    "tmdb_id": 9950,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nepodnošljiva težina golemog talenta",
+    "original_title": "Unbearable Weight Of Massive Talent, The",
+    "imdb_id": "tt11291274",
+    "tmdb_id": 648579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nikad nije kasno",
+    "original_title": "Queen Bees",
+    "imdb_id": "tt8338076",
+    "tmdb_id": 553592,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zavedi me ako možeš",
+    "original_title": "Long Shot",
+    "imdb_id": "tt2139881",
+    "tmdb_id": 459992,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Očeva kuća",
+    "original_title": "Casa de mi Padre",
+    "imdb_id": "tt1702425",
+    "tmdb_id": 80304,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sjaj",
+    "original_title": "Shine",
+    "imdb_id": "tt0117631",
+    "tmdb_id": 7863,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Dokazana krivica",
+    "original_title": "Find Me Guilty",
+    "imdb_id": "tt0419749",
+    "tmdb_id": 9950,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Naše žene",
+    "original_title": "Nos Femmes",
+    "imdb_id": "tt3913206",
+    "tmdb_id": 332812,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Janko Strižić film: Farmagedon",
+    "original_title": "Shaun The Sheep 2",
+    "imdb_id": "tt6193408",
+    "tmdb_id": 422803,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nepodnošljiva težina golemog talenta",
+    "original_title": "Unbearable Weight Of Massive Talent, The",
+    "imdb_id": "tt11291274",
+    "tmdb_id": 648579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nikad nije kasno",
+    "original_title": "Queen Bees",
+    "imdb_id": "tt8338076",
+    "tmdb_id": 553592,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kuhinjska brigada",
+    "original_title": "Kitchen Brigade, The",
+    "imdb_id": "tt14280366",
+    "tmdb_id": 845140,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 99.59,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Iz sveg glasa",
+    "original_title": "Boy Choir",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Ludi Božić u uredu",
+    "original_title": "Office Christmas Party",
+    "imdb_id": "tt1711525",
+    "tmdb_id": 384682,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Glas obitelji Bélier",
+    "original_title": "Famille Belier, La",
+    "imdb_id": "tt3547740",
+    "tmdb_id": 304410,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Morris iz Amerike",
+    "original_title": "Morris From America",
+    "imdb_id": "tt3652862",
+    "tmdb_id": 352890,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svijet odraslih",
+    "original_title": "Adult World",
+    "imdb_id": "tt1067765",
+    "tmdb_id": 143049,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Kuhinjska brigada",
+    "original_title": "Kitchen Brigade, The",
+    "imdb_id": "tt14280366",
+    "tmdb_id": 845140,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 99.59,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Herb, glasnik Božji",
+    "original_title": "Walking With Herb",
+    "imdb_id": "tt7765850",
+    "tmdb_id": 798659,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Priče iz skrivenog grada: Drvo želja",
+    "original_title": "Sanctuary Tales: Wishmas Tree",
+    "imdb_id": "tt9239422",
+    "tmdb_id": 657561,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 91.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Iz sveg glasa",
+    "original_title": "Boy Choir",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Božićna pjesma",
+    "original_title": "Song For Christmas, A",
+    "imdb_id": "tt6759380",
+    "tmdb_id": 479613,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Glas obitelji Bélier",
+    "original_title": "Famille Belier, La",
+    "imdb_id": "tt3547740",
+    "tmdb_id": 304410,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Pas",
+    "original_title": "Dog",
+    "imdb_id": "tt11252248",
+    "tmdb_id": 626735,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "La La Land",
+    "original_title": "La La Land",
+    "imdb_id": "tt3783958",
+    "tmdb_id": 313369,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tully",
+    "original_title": "Tully",
+    "imdb_id": "tt5610554",
+    "tmdb_id": 400579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobra kuća",
+    "original_title": "Good House, The",
+    "imdb_id": "tt3104956",
+    "tmdb_id": 633657,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Udovolji mi",
+    "original_title": "Humor Me",
+    "imdb_id": "tt5658242",
+    "tmdb_id": 460216,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Otkrila sam špijuna",
+    "original_title": "My Spy",
+    "imdb_id": "tt8242084",
+    "tmdb_id": 592834,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Priča o leptiru",
+    "original_title": "Butterfly Tale, The",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Sami kod kuće",
+    "original_title": "Pups Alone",
+    "imdb_id": "tt6344584",
+    "tmdb_id": 761548,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pas",
+    "original_title": "Dog",
+    "imdb_id": "tt11252248",
+    "tmdb_id": 626735,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "La La Land",
+    "original_title": "La La Land",
+    "imdb_id": "tt3783958",
+    "tmdb_id": 313369,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajni život gđe. Mraz",
+    "original_title": "Charming Christmas",
+    "imdb_id": "tt5156770",
+    "tmdb_id": 363476,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Indijski začin na francuski način",
+    "original_title": "100 Foot Journey, The",
+    "imdb_id": "tt2980648",
+    "tmdb_id": 228194,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čudo",
+    "original_title": "Wonder",
+    "imdb_id": "tt2543472",
+    "tmdb_id": 406997,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Mafija mama",
+    "original_title": "Mafia Mamma",
+    "imdb_id": "tt13923456",
+    "tmdb_id": 809787,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Njezinih pet minuta",
+    "original_title": "Breaking News In Yuba County",
+    "imdb_id": "tt7737640",
+    "tmdb_id": 556867,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mjesto za nas",
+    "original_title": "Come As You Are",
+    "imdb_id": "tt6722726",
+    "tmdb_id": 576568,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 73.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Praznici u divljini",
+    "original_title": "Spread Your Wings",
+    "imdb_id": "tt10204940",
+    "tmdb_id": 589982,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tuljani specijalci",
+    "original_title": "Seal Team",
+    "imdb_id": "tt8456190",
+    "tmdb_id": 823610,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Belle i Sebastian: Nova generacija",
+    "original_title": "Belle And Sebastian: Next Generation",
+    "imdb_id": "tt16248144",
+    "tmdb_id": 893364,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Indijski začin na francuski način",
+    "original_title": "100 Foot Journey, The",
+    "imdb_id": "tt2980648",
+    "tmdb_id": 228194,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čudo",
+    "original_title": "Wonder",
+    "imdb_id": "tt2543472",
+    "tmdb_id": 406997,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Plivaj muški",
+    "original_title": "Sink Or Swim",
+    "imdb_id": "tt7476116",
+    "tmdb_id": 484482,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gradska cura",
+    "original_title": "New In Town",
+    "imdb_id": "tt1095174",
+    "tmdb_id": 14536,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Golubica: Čudesna priča",
+    "original_title": "White Bird",
+    "imdb_id": "tt11068094",
+    "tmdb_id": 779816,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ljubav na engleski način",
+    "original_title": "How To Make Love Like An Englishman",
+    "imdb_id": "tt1725986",
+    "tmdb_id": 253344,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Put promjene",
+    "original_title": "Road Within",
+    "imdb_id": "tt2962876",
+    "tmdb_id": 228108,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "100 metara",
+    "original_title": "100 Metros",
+    "imdb_id": "tt5089786",
+    "tmdb_id": 402693,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Plivaj muški",
+    "original_title": "Sink Or Swim",
+    "imdb_id": "tt7476116",
+    "tmdb_id": 484482,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tko se boji vuka još",
+    "original_title": "Sheep And Wolves",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Poly i ja",
+    "original_title": "Poly",
+    "imdb_id": "tt11060092",
+    "tmdb_id": 659943,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gradska cura",
+    "original_title": "New In Town",
+    "imdb_id": "tt1095174",
+    "tmdb_id": 14536,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Golubica: Čudesna priča",
+    "original_title": "White Bird",
+    "imdb_id": "tt11068094",
+    "tmdb_id": 779816,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Spašavaj se tko može",
+    "original_title": "Skiptrace",
+    "imdb_id": "tt2238032",
+    "tmdb_id": 270774,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Krojačica",
+    "original_title": "Dressmaker, The",
+    "imdb_id": "tt2910904",
+    "tmdb_id": 298382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Praznici na talijanski",
+    "original_title": "About My Father",
+    "imdb_id": "tt8373206",
+    "tmdb_id": 829051,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Jexi",
+    "original_title": "Jexi",
+    "imdb_id": "tt9354944",
+    "tmdb_id": 620725,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Večera u Americi",
+    "original_title": "Dinner In America",
+    "imdb_id": "tt9058654",
+    "tmdb_id": 653664,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Večer amatera",
+    "original_title": "Amateur Night",
+    "imdb_id": "tt4265508",
+    "tmdb_id": 376581,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Spašavaj se tko može",
+    "original_title": "Skiptrace",
+    "imdb_id": "tt2238032",
+    "tmdb_id": 270774,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lacyn beskrajni Božić",
+    "original_title": "Lacy's Christmas Do-Over",
+    "imdb_id": "tt15771862",
+    "tmdb_id": 917163,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tvornica snova",
+    "original_title": "Dreambuilders",
+    "imdb_id": "tt9855978",
+    "tmdb_id": 586742,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Krojačica",
+    "original_title": "Dressmaker, The",
+    "imdb_id": "tt2910904",
+    "tmdb_id": 298382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Praznici na talijanski",
+    "original_title": "About My Father",
+    "imdb_id": "tt8373206",
+    "tmdb_id": 829051,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ljubav bez granica",
+    "original_title": "Traumfabrik",
+    "imdb_id": "tt8157074",
+    "tmdb_id": 570292,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Snježna mladenka",
+    "original_title": "Snow Bride",
+    "imdb_id": "tt3214240",
+    "tmdb_id": 235662,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Knjiga ljubavi",
+    "original_title": "Book Of Love (2022)",
+    "imdb_id": "tt14014068",
+    "tmdb_id": 892835,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ženskaroš",
+    "original_title": "Spread",
+    "imdb_id": "tt1186370",
+    "tmdb_id": 19918,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "100 stvari",
+    "original_title": "100 Dinge",
+    "imdb_id": "tt8129794",
+    "tmdb_id": 546630,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Teen Spirit",
+    "original_title": "Teen Spirit",
+    "imdb_id": "tt6483364",
+    "tmdb_id": 440918,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Ljubav bez granica",
+    "original_title": "Traumfabrik",
+    "imdb_id": "tt8157074",
+    "tmdb_id": 570292,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zvati se Kubrick",
+    "original_title": "Color Me Kubrick",
+    "imdb_id": "tt0376543",
+    "tmdb_id": 13802,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gulliverov povratak",
+    "original_title": "Gulliver Returns",
+    "imdb_id": "tt11238518",
+    "tmdb_id": 763539,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Snježna mladenka",
+    "original_title": "Snow Bride",
+    "imdb_id": "tt3214240",
+    "tmdb_id": 235662,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Knjiga ljubavi",
+    "original_title": "Book Of Love (2022)",
+    "imdb_id": "tt14014068",
+    "tmdb_id": 892835,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Noćni život",
+    "original_title": "Nightlife",
+    "imdb_id": "tt10358022",
+    "tmdb_id": 653910,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božićni ledeni festival",
+    "original_title": "Christmas Festival of Ice",
+    "imdb_id": "tt7038632",
+    "tmdb_id": 474990,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Znaš li čuvati tajnu?",
+    "original_title": "Can You Keep A Secret?",
+    "imdb_id": "tt8707922",
+    "tmdb_id": 537739,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Terri",
+    "original_title": "Terri",
+    "imdb_id": "tt1687281",
+    "tmdb_id": 51993,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U mrtvom kutu",
+    "original_title": "Blindspotting",
+    "imdb_id": "tt7242142",
+    "tmdb_id": 489930,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Greta",
+    "original_title": "Greta",
+    "imdb_id": "tt2639336",
+    "tmdb_id": 471506,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Noćni život",
+    "original_title": "Nightlife",
+    "imdb_id": "tt10358022",
+    "tmdb_id": 653910,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Madame",
+    "original_title": "Madame",
+    "imdb_id": "tt6045466",
+    "tmdb_id": 446131,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mosley",
+    "original_title": "Mosley",
+    "imdb_id": "tt5815016",
+    "tmdb_id": 610445,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božićni ledeni festival",
+    "original_title": "Christmas Festival of Ice",
+    "imdb_id": "tt7038632",
+    "tmdb_id": 474990,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Znaš li čuvati tajnu?",
+    "original_title": "Can You Keep A Secret?",
+    "imdb_id": "tt8707922",
+    "tmdb_id": 537739,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svi putevi vode u Miami",
+    "original_title": "Belleville Cop",
+    "imdb_id": "tt6913168",
+    "tmdb_id": 495673,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Božićna srca",
+    "original_title": "Hearts Of Christmas",
+    "imdb_id": "tt6321108",
+    "tmdb_id": 421633,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Barb i Star na putu za Vista Del Mar",
+    "original_title": "Barb And Star Go To Vista Del Mar",
+    "imdb_id": "tt3797512",
+    "tmdb_id": 595813,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Glasovi",
+    "original_title": "Voices, The",
+    "imdb_id": "tt1567437",
+    "tmdb_id": 244458,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Neženje",
+    "original_title": "Bachelors, The",
+    "imdb_id": "tt5253282",
+    "tmdb_id": 397601,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Potraga za mladoženjom",
+    "original_title": "Search Party",
+    "imdb_id": "tt2758904",
+    "tmdb_id": 239568,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Svi putevi vode u Miami",
+    "original_title": "Belleville Cop",
+    "imdb_id": "tt6913168",
+    "tmdb_id": 495673,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Samo prijatelji",
+    "original_title": "Just Friends",
+    "imdb_id": "tt0433400",
+    "tmdb_id": 10033,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bijeli očnjak",
+    "original_title": "White Fang (2018)",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Božićna srca",
+    "original_title": "Hearts Of Christmas",
+    "imdb_id": "tt6321108",
+    "tmdb_id": 421633,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Barb i Star na putu za Vista Del Mar",
+    "original_title": "Barb And Star Go To Vista Del Mar",
+    "imdb_id": "tt3797512",
+    "tmdb_id": 595813,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Rezervni dijelovi",
+    "original_title": "Spare Parts",
+    "imdb_id": "tt3233418",
+    "tmdb_id": 264337,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svemir između nas",
+    "original_title": "Space Between Us, The",
+    "imdb_id": "tt3922818",
+    "tmdb_id": 365942,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U dobru i u zlu",
+    "original_title": "Silver Linings Playbook",
+    "imdb_id": "tt1045658",
+    "tmdb_id": 82693,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Djedica pušten s lanca",
+    "original_title": "Dirty Grandpa",
+    "imdb_id": "tt1860213",
+    "tmdb_id": 291870,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Veza bez obaveza",
+    "original_title": "Sleeping With Other People",
+    "imdb_id": "tt3165612",
+    "tmdb_id": 288036,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prijatelji",
+    "original_title": "Friends With Kids",
+    "imdb_id": "tt1720616",
+    "tmdb_id": 80038,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "imdb-fallback"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
