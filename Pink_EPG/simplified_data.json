@@ -7881,8 +7881,8 @@
       "Snežana Nikšić"
     ],
     "Director": [
-      "Goran Radovanović",
-      "Davor Pavlović"
+      "Davor Pavlović",
+      "Goran Radovanović"
     ],
     "Type": null,
     "st_end": [
@@ -8966,10 +8966,10 @@
       "Brooklyn Hatrak"
     ],
     "Director": [
-      "Jovanka Vuckovic",
       "St. Vincent",
       "Roxanne Benjamin",
-      "Karyn Kusama"
+      "Karyn Kusama",
+      "Jovanka Vuckovic"
     ],
     "Type": null,
     "st_end": [
@@ -9986,8 +9986,8 @@
       "Pol Buchly"
     ],
     "Director": [
-      "Dylan Tonk",
-      "Lazlo Tonk"
+      "Lazlo Tonk",
+      "Dylan Tonk"
     ],
     "Type": null,
     "st_end": [
@@ -12379,10 +12379,10 @@
       "Jelena Perčin"
     ],
     "Director": [
-      "Robert Orhel",
-      "Mladen Dizdar",
       "Goran Rukavina",
-      "Kristijan Milić"
+      "Kristijan Milić",
+      "Mladen Dizdar",
+      "Robert Orhel"
     ],
     "Type": null,
     "st_end": [
@@ -13252,8 +13252,8 @@
       "Tabitha Tao"
     ],
     "Director": [
-      "David Amito",
-      "Michael Laicini"
+      "Michael Laicini",
+      "David Amito"
     ],
     "Type": null,
     "st_end": [
@@ -20681,8 +20681,8 @@
       "Doona Bae"
     ],
     "Director": [
-      "Lana Wachowski",
-      "Lilly Wachowski"
+      "Lilly Wachowski",
+      "Lana Wachowski"
     ],
     "Type": null,
     "st_end": [
@@ -43912,17 +43912,17 @@
       "Adam Pascal"
     ],
     "Director": [
-      "Paul Solet",
-      "Ryan Schifrin",
       "Axelle Carolyn",
       "Lucky McKee",
+      "Mike Mendez",
+      "Dave Parker",
+      "John Skipp",
+      "Neil Marshall",
+      "Darren Lynn Bousman",
+      "Paul Solet",
       "Andrew Kasch",
       "Adam Gierasch",
-      "Darren Lynn Bousman",
-      "Dave Parker",
-      "Neil Marshall",
-      "John Skipp",
-      "Mike Mendez"
+      "Ryan Schifrin"
     ],
     "Type": null,
     "st_end": [
@@ -49987,8 +49987,8 @@
       "Rusty Grimmer"
     ],
     "Director": [
-      "Mark Dennis",
-      "Ben Foster"
+      "Ben Foster",
+      "Mark Dennis"
     ],
     "Type": null,
     "st_end": [
@@ -51622,8 +51622,8 @@
       "Don Yesso"
     ],
     "Director": [
-      "John Requa",
-      "Glenn Ficarra"
+      "Glenn Ficarra",
+      "John Requa"
     ],
     "Type": null,
     "st_end": [
@@ -51659,8 +51659,8 @@
       "Ryan J. Pezdirc"
     ],
     "Director": [
-      "Xavier Palud",
-      "David Moreau"
+      "David Moreau",
+      "Xavier Palud"
     ],
     "Type": null,
     "st_end": [
@@ -52229,8 +52229,8 @@
       "William Bookston"
     ],
     "Director": [
-      "Aaron Burk",
-      "Tyler Burk"
+      "Tyler Burk",
+      "Aaron Burk"
     ],
     "Type": null,
     "st_end": [
@@ -53994,8 +53994,8 @@
       "Gabriel Naccache"
     ],
     "Director": [
-      "Olivier Nakache",
-      "Éric Toledano"
+      "Éric Toledano",
+      "Olivier Nakache"
     ],
     "Type": null,
     "st_end": [
@@ -74567,8 +74567,8 @@
       "Martin Wuttke"
     ],
     "Director": [
-      "Lilly Wachowski",
       "Lana Wachowski",
+      "Lilly Wachowski",
       "Tom Tykwer"
     ],
     "Type": null,
@@ -79745,8 +79745,8 @@
       "Nikita Breznikov"
     ],
     "Director": [
-      "Livi Zheng",
-      "Ken Zheng"
+      "Ken Zheng",
+      "Livi Zheng"
     ],
     "Type": null,
     "st_end": [
@@ -80803,26 +80803,26 @@
       "Elke Rausch"
     ],
     "Director": [
-      "R. Zachary Shildwachter",
-      "Sam Wineman",
-      "Lucky McKee",
-      "B.J. Colangelo",
-      "Trent Haaga",
-      "Lee Sang-woo",
-      "John Cook Lynch",
-      "Milan Todorović",
-      "Ama Lea",
-      "Pollyanna McIntosh",
-      "Isaac Ezban",
-      "Michael Varrati",
-      "Julian Richards",
-      "Dominic Saxl",
-      "Sonia Escolano",
-      "Andreas Marschall",
       "Steve De Roover",
-      "Lazar Bodroža",
-      "Rémi Fréchette",
+      "Isaac Ezban",
+      "Trent Haaga",
       "Ruggero Deodato",
+      "Michael Varrati",
+      "Pollyanna McIntosh",
+      "Julian Richards",
+      "Lucky McKee",
+      "Lee Sang-woo",
+      "Dominic Saxl",
+      "Ama Lea",
+      "Lazar Bodroža",
+      "B.J. Colangelo",
+      "R. Zachary Shildwachter",
+      "Sonia Escolano",
+      "Rémi Fréchette",
+      "John Cook Lynch",
+      "Andreas Marschall",
+      "Milan Todorović",
+      "Sam Wineman",
       "Vivienne Vaughn",
       "Sadrac González-Perellón",
       "Florian Frerichs",
@@ -82280,8 +82280,8 @@
       "Fuji"
     ],
     "Director": [
-      "Ishirō Honda",
-      "Terry O. Morse"
+      "Terry O. Morse",
+      "Ishirō Honda"
     ],
     "Type": null,
     "st_end": [
@@ -82409,8 +82409,8 @@
     "year": 2020,
     "Cast": [],
     "Director": [
-      "Nikola Končarević",
-      "Slobodan Šuljagić"
+      "Slobodan Šuljagić",
+      "Nikola Končarević"
     ],
     "Type": null,
     "st_end": [
@@ -82562,8 +82562,8 @@
       "Natalia Tarmezzano"
     ],
     "Director": [
-      "Rafael Antonaccio",
-      "Bernardo Antonaccio"
+      "Bernardo Antonaccio",
+      "Rafael Antonaccio"
     ],
     "Type": null,
     "st_end": [
@@ -90755,8 +90755,8 @@
       "Stéphane Godin"
     ],
     "Director": [
-      "Manu Payet",
-      "Rodolphe Lauga"
+      "Rodolphe Lauga",
+      "Manu Payet"
     ],
     "Type": null,
     "st_end": [
@@ -94895,8 +94895,8 @@
     ],
     "Director": [
       "Sean Hogan",
-      "Simon Rumley",
-      "Andrew Parkinson"
+      "Andrew Parkinson",
+      "Simon Rumley"
     ],
     "Type": null,
     "st_end": [
@@ -96228,8 +96228,8 @@
       "Ryan Cowie"
     ],
     "Director": [
-      "Charles Guard",
-      "Thomas Guard"
+      "Thomas Guard",
+      "Charles Guard"
     ],
     "Type": null,
     "st_end": [
@@ -101934,8 +101934,8 @@
       "Sean Guse"
     ],
     "Director": [
-      "Phil Flores",
-      "Mitchell Altieri"
+      "Mitchell Altieri",
+      "Phil Flores"
     ],
     "Type": null,
     "st_end": [
@@ -106716,8 +106716,8 @@
       "Lee Henderson"
     ],
     "Director": [
-      "Jonatan Burnett",
-      "Jordan Brown"
+      "Jordan Brown",
+      "Jonatan Burnett"
     ],
     "Type": null,
     "st_end": [
@@ -108063,9 +108063,9 @@
       "Lee Bryant"
     ],
     "Director": [
-      "Jim Abrahams",
+      "Jerry Zucker",
       "David Zucker",
-      "Jerry Zucker"
+      "Jim Abrahams"
     ],
     "Type": null,
     "st_end": [
@@ -123821,8 +123821,8 @@
       "Karra Rae Robinson"
     ],
     "Director": [
-      "Bryan Woods",
-      "Scott Beck"
+      "Scott Beck",
+      "Bryan Woods"
     ],
     "Type": null,
     "st_end": [
@@ -130020,8 +130020,8 @@
       "Lee Rice"
     ],
     "Director": [
-      "George Ogilvie",
-      "George Miller"
+      "George Miller",
+      "George Ogilvie"
     ],
     "Type": null,
     "st_end": [
@@ -139685,8 +139685,8 @@
       "Jon Baggio"
     ],
     "Director": [
-      "Eric Wareheim",
-      "Tim Heidecker"
+      "Tim Heidecker",
+      "Eric Wareheim"
     ],
     "Type": null,
     "st_end": [
@@ -150269,8 +150269,8 @@
     "Director": [
       "Massimo Venier",
       "Aldo Baglio",
-      "Giovanni Storti",
-      "Giacomo Poretti"
+      "Giacomo Poretti",
+      "Giovanni Storti"
     ],
     "Type": null,
     "st_end": [
@@ -155883,8 +155883,8 @@
       "Frank Collison"
     ],
     "Director": [
-      "Sean Stanek",
-      "Corbin Timbrook"
+      "Corbin Timbrook",
+      "Sean Stanek"
     ],
     "Type": null,
     "st_end": [
@@ -165049,8 +165049,8 @@
     ],
     "Director": [
       "Jim Abrahams",
-      "Jerry Zucker",
-      "David Zucker"
+      "David Zucker",
+      "Jerry Zucker"
     ],
     "Type": null,
     "st_end": [
@@ -166467,15 +166467,15 @@
       "José Padilha",
       "Guillermo Arriaga",
       "Fernando Meirelles",
-      "Nadine Labaki",
-      "Vicente Amorim",
-      "Paolo Sorrentino",
       "Im Sang-soo",
-      "Andrucha Waddington",
-      "César Charlone",
+      "Nadine Labaki",
+      "John Turturro",
       "Stephan Elliott",
+      "Andrucha Waddington",
       "Carlos Saldanha",
-      "John Turturro"
+      "Vicente Amorim",
+      "César Charlone",
+      "Paolo Sorrentino"
     ],
     "Type": null,
     "st_end": [
@@ -180739,8 +180739,8 @@
       "Ryan J. Pezdirc"
     ],
     "Director": [
-      "Xavier Palud",
-      "David Moreau"
+      "David Moreau",
+      "Xavier Palud"
     ],
     "Type": null,
     "st_end": [
@@ -181952,9 +181952,9 @@
       "Danny Verduzco"
     ],
     "Director": [
-      "Allison Anders",
-      "Alexandre Rockwell",
       "Robert Rodriguez",
+      "Alexandre Rockwell",
+      "Allison Anders",
       "Quentin Tarantino"
     ],
     "Type": null,
@@ -182242,8 +182242,8 @@
       "Jim Clark"
     ],
     "Director": [
-      "Rod Hardy",
-      "George T. Miller"
+      "George T. Miller",
+      "Rod Hardy"
     ],
     "Type": null,
     "st_end": [
@@ -207023,8 +207023,8 @@
       "George J. Manos"
     ],
     "Director": [
-      "Buck Henry",
-      "Warren Beatty"
+      "Warren Beatty",
+      "Buck Henry"
     ],
     "Type": null,
     "st_end": [
@@ -207159,8 +207159,8 @@
       "Rebecca Delgado Smith"
     ],
     "Director": [
-      "Henry Joost",
-      "Ariel Schulman"
+      "Ariel Schulman",
+      "Henry Joost"
     ],
     "Type": null,
     "st_end": [
@@ -234406,8 +234406,8 @@
       "Doona Bae"
     ],
     "Director": [
-      "Lana Wachowski",
-      "Lilly Wachowski"
+      "Lilly Wachowski",
+      "Lana Wachowski"
     ],
     "Type": null,
     "st_end": [
@@ -241119,14 +241119,14 @@
       "Nevena Ristić"
     ],
     "Director": [
-      "Luka Popadić",
       "Marko Đorđević",
-      "Tea Lukač",
-      "Petar Ristovski",
-      "Nemanja Vojinović",
+      "Aron Sekelj",
+      "Luka Popadić",
       "Miloš Milovanović",
       "Raško Milatović",
-      "Aron Sekelj"
+      "Petar Ristovski",
+      "Nemanja Vojinović",
+      "Tea Lukač"
     ],
     "Type": null,
     "st_end": [
@@ -241162,8 +241162,8 @@
       "Eric Hanson"
     ],
     "Director": [
-      "Chuck Konzelman",
-      "Cary Solomon"
+      "Cary Solomon",
+      "Chuck Konzelman"
     ],
     "Type": null,
     "st_end": [
@@ -242839,6 +242839,7484 @@
     ],
     "tmdb_id": 147655,
     "imdb_id": "tt1856047",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792893600,
+      1792900800
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792915200,
+      1792922400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1792480500,
+      1792485900
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792782000,
+      1792789200
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792825200,
+      1792832400
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792893600,
+      1792900800
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792915200,
+      1792922400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1792480500,
+      1792485900
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792782000,
+      1792789200
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792825200,
+      1792832400
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792893600,
+      1792900800
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792915200,
+      1792922400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1792480500,
+      1792485900
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792782000,
+      1792789200
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792825200,
+      1792832400
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792893600,
+      1792900800
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792915200,
+      1792922400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1792480500,
+      1792485900
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792782000,
+      1792789200
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792825200,
+      1792832400
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792893600,
+      1792900800
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1792915200,
+      1792922400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792782000,
+      1792791000
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Метак за генерала",
+    "Raw_EPG": "Метак за генерала",
+    "CH": "Pink Western",
+    "year": 1967,
+    "Cast": [
+      "Gian Maria Volontè",
+      "Klaus Kinski",
+      "Martine Beswick",
+      "Lou Castel",
+      "Jaime Fernández",
+      "Andrea Checchi",
+      "Spartaco Conversi",
+      "Joaquín Parra",
+      "Aldo Sambrell",
+      "José Manuel Martín",
+      "Santiago Santos",
+      "Valentino Macchi",
+      "Sal Borgese",
+      "Damiano Damiani",
+      "Carla Gravina"
+    ],
+    "Director": [
+      "Damiano Damiani"
+    ],
+    "Type": null,
+    "st_end": [
+      1792825200,
+      1792832400
+    ],
+    "tmdb_id": 37316,
+    "imdb_id": "tt0061429",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793916000,
+      1793923200
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793959200,
+      1793966400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "МАРИЈА ШЕРИФОВИЋ - МОЛИТВА",
+    "Raw_EPG": "МАРИЈА ШЕРИФОВИЋ - МОЛИТВА",
+    "CH": "PINK EXTRA",
+    "year": null,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1793543880,
+      1793544060
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "МАРИЈА ШЕРИФОВИЋ - МОЛИТВА",
+    "Raw_EPG": "МАРИЈА ШЕРИФОВИЋ - МОЛИТВА",
+    "CH": "PINK EXTRA",
+    "year": null,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1793572620,
+      1793572800
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1793422800,
+      1793428200
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1793428200,
+      1793434500
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1793847600,
+      1793852820
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1793888760,
+      1793898000
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793916000,
+      1793923200
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793959200,
+      1793966400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1793847600,
+      1793852820
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1793888760,
+      1793898000
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793916000,
+      1793924520
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1793980800,
+      1793988000
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Острво",
+    "Raw_EPG": "Острво",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2005,
+    "Cast": [
+      "Scarlett Johansson",
+      "Ewan McGregor",
+      "Djimon Hounsou",
+      "Steve Buscemi",
+      "Sean Bean",
+      "Michael Clarke Duncan",
+      "Ethan Phillips",
+      "Brian Stepanek",
+      "Noa Tishby",
+      "Siobhan Flynn",
+      "Troy Blendell",
+      "Jamie McBride",
+      "Kevin McCorkle",
+      "Gary Nickens",
+      "Kathleen Rose Perkins"
+    ],
+    "Director": [
+      "Michael Bay"
+    ],
+    "Type": null,
+    "st_end": [
+      1794081600,
+      1794092100
+    ],
+    "tmdb_id": 1635,
+    "imdb_id": "tt0399201",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Острво",
+    "Raw_EPG": "Острво",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2005,
+    "Cast": [
+      "Scarlett Johansson",
+      "Ewan McGregor",
+      "Djimon Hounsou",
+      "Steve Buscemi",
+      "Sean Bean",
+      "Michael Clarke Duncan",
+      "Ethan Phillips",
+      "Brian Stepanek",
+      "Noa Tishby",
+      "Siobhan Flynn",
+      "Troy Blendell",
+      "Jamie McBride",
+      "Kevin McCorkle",
+      "Gary Nickens",
+      "Kathleen Rose Perkins"
+    ],
+    "Director": [
+      "Michael Bay"
+    ],
+    "Type": null,
+    "st_end": [
+      1794151020,
+      1794158820
+    ],
+    "tmdb_id": 1635,
+    "imdb_id": "tt0399201",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794794400,
+      1794801600
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794794400,
+      1794801600
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794816000,
+      1794823200
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794794400,
+      1794801600
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794816000,
+      1794823200
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795136880,
+      1795141860
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795114800,
+      1795122000
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Јасна и непосредна опасност",
+    "Raw_EPG": "Јасна и непосредна опасност",
+    "CH": "Pink Action",
+    "year": 1994,
+    "Cast": [
+      "Harrison Ford",
+      "Willem Dafoe",
+      "Anne Archer",
+      "Joaquim de Almeida",
+      "Henry Czerny",
+      "Harris Yulin",
+      "Donald Moffat",
+      "Miguel Sandoval",
+      "Benjamin Bratt",
+      "Raymond Cruz",
+      "Dean Jones",
+      "Thora Birch",
+      "Ann Magnuson",
+      "Hope Lange",
+      "Tom Tammi"
+    ],
+    "Director": [
+      "Phillip Noyce"
+    ],
+    "Type": null,
+    "st_end": [
+      1794794880,
+      1794802980
+    ],
+    "tmdb_id": 9331,
+    "imdb_id": "tt0109444",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795136880,
+      1795141860
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795174680,
+      1795179360
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795114800,
+      1795122000
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795179600,
+      1795186800
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795291200,
+      1795298400
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795370400,
+      1795377600
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795136880,
+      1795141860
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795174680,
+      1795179360
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795179600,
+      1795185900
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795390200,
+      1795395600
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795433400,
+      1795438800
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795488300,
+      1795496400
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795114800,
+      1795122000
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795179600,
+      1795186800
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795291200,
+      1795298400
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795370400,
+      1795377600
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795141560,
+      1795146600
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1795179660,
+      1795184400
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795389720,
+      1795395000
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795430160,
+      1795435440
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795489200,
+      1795494660
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795530600,
+      1795539600
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795551840,
+      1795558380
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795591620,
+      1795598160
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795113300,
+      1795125480
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Зодијак",
+    "Raw_EPG": "Зодијак",
+    "CH": "Pink Thriller",
+    "year": 2007,
+    "Cast": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Anthony Edwards",
+      "Robert Downey Jr.",
+      "Brian Cox",
+      "John Carroll Lynch",
+      "Richmond Arquette",
+      "Bob Stephenson",
+      "John Lacy",
+      "Chloë Sevigny",
+      "Ed Setrakian",
+      "John Getz",
+      "John Terry",
+      "Candy Clark",
+      "Elias Koteas"
+    ],
+    "Director": [
+      "David Fincher"
+    ],
+    "Type": null,
+    "st_end": [
+      1795179600,
+      1795186800
+    ],
+    "tmdb_id": 1949,
+    "imdb_id": "tt0443706",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795291200,
+      1795299600
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Пандорум",
+    "Raw_EPG": "Пандорум",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [
+      "Dennis Quaid",
+      "Ben Foster",
+      "Cam Gigandet",
+      "Antje Traue",
+      "Cung Le",
+      "Eddie Rouse",
+      "Norman Reedus",
+      "André Hennicke",
+      "Friederike Kempter",
+      "Niels-Bruno Schmidt",
+      "Asia Luna Mohmand",
+      "Delphine Chuillot",
+      "Wotan Wilke Möhring",
+      "Julian Rappe",
+      "Domenico D'Ambrosio"
+    ],
+    "Director": [
+      "Christian Alvart"
+    ],
+    "Type": null,
+    "st_end": [
+      1795369800,
+      1795377660
+    ],
+    "tmdb_id": 19898,
+    "imdb_id": "tt1188729",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795394400,
+      1795399320
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795435260,
+      1795441200
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795493580,
+      1795498860
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795533060,
+      1795539600
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795551600,
+      1795558200
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795591620,
+      1795598160
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795831200,
+      1795838400
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Лазар",
+    "Raw_EPG": "Лазар",
+    "CH": "PINK Film",
+    "year": 1984,
+    "Cast": [
+      "Marija Vasiljević",
+      "Žarko Laušević",
+      "Enver Petrovci",
+      "Mira Banjac",
+      "Branislav Jerinić",
+      "Milan Srdoč",
+      "Danilo Lazović",
+      "Milutin Butković",
+      "Dragomir Bojanić-Gidra",
+      "Josif Tatić",
+      "Branimir Brstina",
+      "Marija Crnobori",
+      "Olga Poznatov",
+      "Dragan Milivojević",
+      "Slavoljub Plavšić Zvonce"
+    ],
+    "Director": [
+      "Aleksandar Fotez"
+    ],
+    "Type": null,
+    "st_end": [
+      1795435260,
+      1795441200
+    ],
+    "tmdb_id": 504527,
+    "imdb_id": "tt0180796",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795493580,
+      1795498860
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1795533060,
+      1795539600
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795551600,
+      1795558200
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795591620,
+      1795598160
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1795988580,
+      1795994700
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795831200,
+      1795838400
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795852800,
+      1795860000
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1795595820,
+      1795603080
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1795988580,
+      1795994700
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796028780,
+      1796034600
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796144400,
+      1796149800
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796187600,
+      1796193000
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795831200,
+      1795838400
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795852800,
+      1795860000
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1795988580,
+      1795994700
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796028780,
+      1796034600
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796144400,
+      1796149800
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796187600,
+      1796193000
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795833120,
+      1795840620
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Моби Дик",
+    "Raw_EPG": "Моби Дик",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2011,
+    "Cast": [
+      "William Hurt",
+      "Ethan Hawke",
+      "Charlie Cox",
+      "Eddie Marsan",
+      "Gillian Anderson",
+      "Billy Boyd",
+      "Raoul Max Trujillo",
+      "Daniyah Ysrayl",
+      "James Gilbert",
+      "Matthew Lemche",
+      "Billy Merasty",
+      "Lucky Ejim",
+      "Gary Levert",
+      "Richard Donat",
+      "Sandy MacLean"
+    ],
+    "Director": [
+      "Mike Barker",
+      "Mark Barker"
+    ],
+    "Type": null,
+    "st_end": [
+      1795852800,
+      1795860000
+    ],
+    "tmdb_id": 39803,
+    "imdb_id": "tt1334573",
+    "tmdb_type": "tv",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1795991280,
+      1795998000
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796032440,
+      1796038980
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796144400,
+      1796149800
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796187600,
+      1796193000
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796144400,
+      1796146500
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796146500,
+      1796152200
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Измедју дана и ноћи",
+    "Raw_EPG": "Измедју дана и ноћи",
+    "CH": "PINK Film",
+    "year": 2018,
+    "Cast": [
+      "Lazar Ristovski",
+      "Tihomir Stanić",
+      "Srđan Grahovac",
+      "Marko Baćović",
+      "Jovan Krivokapić",
+      "Dubravka Drakić",
+      "Danica Ristovski",
+      "Milivoje Obradović",
+      "Mirko Vlahović",
+      "Mihailo Perošević",
+      "Momo Pićurić",
+      "Danka Jasović",
+      "Vule Marković",
+      "Sofija Rajović",
+      "Vojislav Krivokapić"
+    ],
+    "Director": [
+      "Andro Martinović"
+    ],
+    "Type": null,
+    "st_end": [
+      1796186220,
+      1796190960
+    ],
+    "tmdb_id": 509107,
+    "imdb_id": "tt4792240",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796500800,
+      1796508000
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796565600,
+      1796572800
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796754600,
+      1796761020
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796792760,
+      1796799180
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796500800,
+      1796508000
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796565600,
+      1796572800
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Савезници",
+    "Raw_EPG": "Савезници",
+    "CH": "Pink Premium",
+    "year": 2016,
+    "Cast": [
+      "Brad Pitt",
+      "Marion Cotillard",
+      "Jared Harris",
+      "Vincent Ebrahim",
+      "Xavier de Guillebon",
+      "Camille Cottin",
+      "Michael McKell",
+      "Vincent Latorre",
+      "Fleur Poad",
+      "August Diehl",
+      "Miryam Hayward",
+      "Iselle Rifat",
+      "Aysha Kanayo",
+      "Anton Blake",
+      "Daniel Betts"
+    ],
+    "Director": [
+      "Robert Zemeckis"
+    ],
+    "Type": null,
+    "st_end": [
+      1796504400,
+      1796511600
+    ],
+    "tmdb_id": 369885,
+    "imdb_id": "tt3640424",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Савезници",
+    "Raw_EPG": "Савезници",
+    "CH": "Pink Premium",
+    "year": 2016,
+    "Cast": [
+      "Brad Pitt",
+      "Marion Cotillard",
+      "Jared Harris",
+      "Vincent Ebrahim",
+      "Xavier de Guillebon",
+      "Camille Cottin",
+      "Michael McKell",
+      "Vincent Latorre",
+      "Fleur Poad",
+      "August Diehl",
+      "Miryam Hayward",
+      "Iselle Rifat",
+      "Aysha Kanayo",
+      "Anton Blake",
+      "Daniel Betts"
+    ],
+    "Director": [
+      "Robert Zemeckis"
+    ],
+    "Type": null,
+    "st_end": [
+      1796570400,
+      1796577600
+    ],
+    "tmdb_id": 369885,
+    "imdb_id": "tt3640424",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796754600,
+      1796761020
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796792760,
+      1796799180
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796932800,
+      1796938860
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796972100,
+      1796978220
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796500920,
+      1796508780
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Полицајац са Беверли Хилса",
+    "Raw_EPG": "Полицајац са Беверли Хилса",
+    "CH": "Pink Movies",
+    "year": 1987,
+    "Cast": [
+      "Judge Reinhold",
+      "Jürgen Prochnow",
+      "Ronny Cox",
+      "Eddie Murphy",
+      "John Ashton",
+      "Brigitte Nielsen",
+      "Allen Garfield",
+      "Dean Stockwell",
+      "Paul Reiser",
+      "Gilbert R. Hill",
+      "Paul Guilfoyle",
+      "Robert Ridgely",
+      "Brian Edward O'Connor",
+      "Alice Adair",
+      "Eugene Butler"
+    ],
+    "Director": [
+      "Tony Scott"
+    ],
+    "Type": null,
+    "st_end": [
+      1796565600,
+      1796572800
+    ],
+    "tmdb_id": 96,
+    "imdb_id": "tt0092644",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Савезници",
+    "Raw_EPG": "Савезници",
+    "CH": "Pink Premium",
+    "year": 2016,
+    "Cast": [
+      "Brad Pitt",
+      "Marion Cotillard",
+      "Jared Harris",
+      "Vincent Ebrahim",
+      "Xavier de Guillebon",
+      "Camille Cottin",
+      "Michael McKell",
+      "Vincent Latorre",
+      "Fleur Poad",
+      "August Diehl",
+      "Miryam Hayward",
+      "Iselle Rifat",
+      "Aysha Kanayo",
+      "Anton Blake",
+      "Daniel Betts"
+    ],
+    "Director": [
+      "Robert Zemeckis"
+    ],
+    "Type": null,
+    "st_end": [
+      1796505840,
+      1796514480
+    ],
+    "tmdb_id": 369885,
+    "imdb_id": "tt3640424",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Савезници",
+    "Raw_EPG": "Савезници",
+    "CH": "Pink Premium",
+    "year": 2016,
+    "Cast": [
+      "Brad Pitt",
+      "Marion Cotillard",
+      "Jared Harris",
+      "Vincent Ebrahim",
+      "Xavier de Guillebon",
+      "Camille Cottin",
+      "Michael McKell",
+      "Vincent Latorre",
+      "Fleur Poad",
+      "August Diehl",
+      "Miryam Hayward",
+      "Iselle Rifat",
+      "Aysha Kanayo",
+      "Anton Blake",
+      "Daniel Betts"
+    ],
+    "Director": [
+      "Robert Zemeckis"
+    ],
+    "Type": null,
+    "st_end": [
+      1796567400,
+      1796576400
+    ],
+    "tmdb_id": 369885,
+    "imdb_id": "tt3640424",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796754600,
+      1796761020
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796792760,
+      1796799180
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796932800,
+      1796938860
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796972100,
+      1796978220
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797094800,
+      1797100200
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797138000,
+      1797143400
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Живот је леп",
+    "Raw_EPG": "Живот је леп",
+    "CH": "PINK Film",
+    "year": 1985,
+    "Cast": [
+      "Rade Šerbedžija",
+      "Dragan Nikolić",
+      "Sonja Savić",
+      "Pavle Vuisić",
+      "Ljubiša Samardžić",
+      "Predrag Laković",
+      "Velimir Bata Živojinović",
+      "Dragomir Bojanić-Gidra",
+      "Mirjana Karanović",
+      "Ivan Bekjarev",
+      "Tihomir Pleskonjić",
+      "Milan Puzić",
+      "Milan Erak",
+      "Stevan Gardinovački",
+      "Snežana Savić"
+    ],
+    "Director": [
+      "Boro Drašković"
+    ],
+    "Type": null,
+    "st_end": [
+      1796797800,
+      1796804100
+    ],
+    "tmdb_id": 204341,
+    "imdb_id": "tt0090374",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796932800,
+      1796938860
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796972100,
+      1796978220
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797094800,
+      1797100260
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797134160,
+      1797139620
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797552000,
+      1797559200
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Механизам",
+    "Raw_EPG": "Механизам",
+    "CH": "PINK Film",
+    "year": 2000,
+    "Cast": [
+      "Nikola Kojo",
+      "Ivana Mihić",
+      "Andrej Šepetkovski",
+      "Gordan Kičić",
+      "Branko Vidaković",
+      "Saša Ali",
+      "Dragan Đorđević",
+      "Olivera Viktorović",
+      "Aleksandar Dragar",
+      "Milan Radu",
+      "Radoje Jelić",
+      "Nebojša Kastratović",
+      "Radovan Marković"
+    ],
+    "Director": [
+      "Đorđe Milosavljević"
+    ],
+    "Type": null,
+    "st_end": [
+      1796976900,
+      1796982300
+    ],
+    "tmdb_id": 110370,
+    "imdb_id": "tt0246776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797094800,
+      1797100260
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Степенице за небо",
+    "Raw_EPG": "Степенице за небо",
+    "CH": "PINK Film",
+    "year": 1983,
+    "Cast": [
+      "Varja Đukić",
+      "Sonja Knežević",
+      "Gordana Gadžić",
+      "Svetozar Cvetković",
+      "Enver Petrovci",
+      "Rahela Ferari",
+      "Velimir Bata Živojinović",
+      "Vladan Živković",
+      "Svetislav Goncić",
+      "Mirjana Kodžić",
+      "Milos Radovic",
+      "Petar Putnikovic",
+      "Branimir Dimitrijević",
+      "Olga Jovanović",
+      "Rada Nedic"
+    ],
+    "Director": [
+      "Miroslav Lekić"
+    ],
+    "Type": null,
+    "st_end": [
+      1797134160,
+      1797139620
+    ],
+    "tmdb_id": 336571,
+    "imdb_id": "tt0084730",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797552000,
+      1797559200
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797595200,
+      1797602400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797552000,
+      1797559200
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797595200,
+      1797602400
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797553200,
+      1797559920
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797602400,
+      1797609600
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ромео мора да умре",
+    "Raw_EPG": "Ромео мора да умре",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [
+      "Jet Li",
+      "Aaliyah",
+      "Isaiah Washington",
+      "Russell Wong",
+      "Delroy Lindo",
+      "D.B. Woodside",
+      "Henry O",
+      "Jon Kit Lee",
+      "Edoardo Ballerini",
+      "Anthony Anderson",
+      "DMX",
+      "Matthew Harrison",
+      "Terry Chen",
+      "Derek Lowe",
+      "Ronin Wong"
+    ],
+    "Director": [
+      "Andrzej Bartkowiak"
+    ],
+    "Type": null,
+    "st_end": [
+      1797601020,
+      1797609120
+    ],
+    "tmdb_id": 2085,
+    "imdb_id": "tt0165929",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Gospodin Dobrica",
+    "Raw_EPG": "Gospodin Dobrica",
+    "CH": "Pink Action",
+    "year": 1997,
+    "Cast": [
+      "Jackie Chan",
+      "Richard Norton",
+      "Miki Lee",
+      "Karen Mclymont",
+      "Gabrielle Fitzpatrick",
+      "Vince Poletto",
+      "Barry Otto",
+      "Emil Chau",
+      "Joyce Godenzi",
+      "Peter Houghton",
+      "Peter Lindsay",
+      "David Will No",
+      "Rachel Blakely",
+      "Judy Green",
+      "Stefan Fredrich"
+    ],
+    "Director": [
+      "Sammo Hung Kam-bo"
+    ],
+    "Type": null,
+    "st_end": [
+      1798228800,
+      1798236000
+    ],
+    "tmdb_id": 10622,
+    "imdb_id": "tt0117786",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Skriveni",
+    "Raw_EPG": "Skriveni",
+    "CH": "Pink Action",
+    "year": 2015,
+    "Cast": [
+      "Alexander Skarsgård",
+      "Andrea Riseborough",
+      "Emily Alyn Lind",
+      "Steven Elliot",
+      "Heather Doerksen",
+      "William Ainscough",
+      "David Lewis"
+    ],
+    "Director": [
+      "Ross Duffer",
+      "Matt Duffer"
+    ],
+    "Type": null,
+    "st_end": [
+      1798236000,
+      1798243200
+    ],
+    "tmdb_id": 360784,
+    "imdb_id": "tt2131532",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Okoreli specijalci",
+    "Raw_EPG": "Okoreli specijalci",
+    "CH": "Pink Action",
+    "year": 1990,
+    "Cast": [
+      "Charlie Sheen",
+      "Michael Biehn",
+      "Joanne Whalley",
+      "Rick Rossovich",
+      "Cyril O'Reilly",
+      "Bill Paxton",
+      "Dennis Haysbert",
+      "Paul Sanchez",
+      "Nicholas Kadi",
+      "Ronald G. Joseph",
+      "S. Epatha Merkerson",
+      "Gregory McKinney",
+      "Rob Moran",
+      "Richard Venture",
+      "Mark Carlton"
+    ],
+    "Director": [
+      "Lewis Teague"
+    ],
+    "Type": null,
+    "st_end": [
+      1798243200,
+      1798250400
+    ],
+    "tmdb_id": 427910,
+    "imdb_id": "tt0100232",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Partners",
+    "Raw_EPG": "Partners",
+    "CH": "Pink Action",
+    "year": 2009,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798257600,
+      1798264800
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Way Of The Gun",
+    "Raw_EPG": "Way Of The Gun",
+    "CH": "Pink Action",
+    "year": 2000,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798329600,
+      1798336800
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "7 Seconds",
+    "Raw_EPG": "7 Seconds",
+    "CH": "Pink Action",
+    "year": 2005,
+    "Cast": [
+      "Wesley Snipes",
+      "Tamzin Outhwaite",
+      "Deobia Oparei",
+      "Georgina Rylance",
+      "Pete Lee-Wilson",
+      "Serge Soric",
+      "Andrei Ionescu",
+      "Elias Ferkin",
+      "Bogdan Farkas",
+      "Tomi Cristin",
+      "Adrian Lukis",
+      "Stephen Boxer",
+      "Adrian Pintea",
+      "Corey Johnson",
+      "George Anton"
+    ],
+    "Director": [
+      "Simon Fellows"
+    ],
+    "Type": null,
+    "st_end": [
+      1798336800,
+      1798344000
+    ],
+    "tmdb_id": 9721,
+    "imdb_id": "tt0417395",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Nasleđe laži",
+    "Raw_EPG": "Nasleđe laži",
+    "CH": "Pink Action",
+    "year": 2020,
+    "Cast": [
+      "Scott Adkins",
+      "Anna Butkevich",
+      "Julia Bol",
+      "Honor Kneafsey",
+      "Martin McDougall",
+      "Leon Sua",
+      "Andrea Vasiliou",
+      "Victor Solé",
+      "Marco Robinson",
+      "Florin Stancu",
+      "Sergey Kalantay",
+      "Anna Siettarova",
+      "Tetiana Nosenko",
+      "Hanna Harnyk",
+      "Sami Karim"
+    ],
+    "Director": [
+      "Adrian Bol"
+    ],
+    "Type": null,
+    "st_end": [
+      1798344000,
+      1798351200
+    ],
+    "tmdb_id": 601165,
+    "imdb_id": "tt6834916",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Revija Čarlija Čaplina",
+    "Raw_EPG": "Revija Čarlija Čaplina",
+    "CH": "Pink Classic",
+    "year": 1959,
+    "Cast": [
+      "Albert Austin",
+      "Henry Bergman",
+      "Kitty Bradbury",
+      "Syd Chaplin",
+      "Tom Murray",
+      "Edna Purviance",
+      "Charles Reisner",
+      "Dean Riesner",
+      "Mack Swain",
+      "Loyal Underwood",
+      "Mai Wells",
+      "Jack Wilson",
+      "Tom Wilson",
+      "Phyllis Allen",
+      "Dave Anderson"
+    ],
+    "Director": [
+      "Charlie Chaplin"
+    ],
+    "Type": null,
+    "st_end": [
+      1798203600,
+      1798211280
+    ],
+    "tmdb_id": 554678,
+    "imdb_id": "tt0050243",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "David i Vitsaveja",
+    "Raw_EPG": "David i Vitsaveja",
+    "CH": "Pink Classic",
+    "year": 1951,
+    "Cast": [
+      "Gregory Peck",
+      "Susan Hayward",
+      "Raymond Massey",
+      "Kieron Moore",
+      "James Robertson Justice",
+      "Jayne Meadows",
+      "John Sutton",
+      "Dennis Hoey",
+      "Gilbert Barnett",
+      "Helena Benda",
+      "Mildred Brown",
+      "Kay Buckley",
+      "John Burton",
+      "Francis X. Bushman",
+      "Ann Cameron"
+    ],
+    "Director": [
+      "Henry King"
+    ],
+    "Type": null,
+    "st_end": [
+      1798211280,
+      1798218000
+    ],
+    "tmdb_id": 42567,
+    "imdb_id": "tt0043455",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Šugarlend ekspres",
+    "Raw_EPG": "Šugarlend ekspres",
+    "CH": "Pink Classic",
+    "year": 1974,
+    "Cast": [
+      "Goldie Hawn",
+      "Ben Johnson",
+      "Michael Sacks",
+      "William Atherton",
+      "Gregory Walcott",
+      "Steve Kanaly",
+      "Louise Latham",
+      "Harrison Zanuck",
+      "A.L. Camp",
+      "Jessie Lee Fulton",
+      "Dean Smith",
+      "Ted Grossman",
+      "Bill Thurman",
+      "Ken Hudgins",
+      "Buster Daniels"
+    ],
+    "Director": [
+      "Steven Spielberg"
+    ],
+    "Type": null,
+    "st_end": [
+      1798218000,
+      1798225200
+    ],
+    "tmdb_id": 5121,
+    "imdb_id": "tt0072226",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Čovek koji je ubio Libertija Valansa",
+    "Raw_EPG": "Čovek koji je ubio Libertija Valansa",
+    "CH": "Pink Classic",
+    "year": 1962,
+    "Cast": [
+      "James Stewart",
+      "John Wayne",
+      "Vera Miles",
+      "Lee Marvin",
+      "Edmond O'Brien",
+      "Andy Devine",
+      "Ken Murray",
+      "John Carradine",
+      "Jeanette Nolan",
+      "John Qualen",
+      "Willis Bouchey",
+      "Carleton Young",
+      "Woody Strode",
+      "Denver Pyle",
+      "Strother Martin"
+    ],
+    "Director": [
+      "John Ford"
+    ],
+    "Type": null,
+    "st_end": [
+      1798225200,
+      1798232640
+    ],
+    "tmdb_id": 11697,
+    "imdb_id": "tt0056217",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Fleš Gordon",
+    "Raw_EPG": "Fleš Gordon",
+    "CH": "Pink Classic",
+    "year": 1980,
+    "Cast": [
+      "Sam J. Jones",
+      "Melody Anderson",
+      "Max von Sydow",
+      "Topol",
+      "Ornella Muti",
+      "Timothy Dalton",
+      "Brian Blessed",
+      "Peter Wyngarde",
+      "Mariangela Melato",
+      "John Osborne",
+      "Richard O'Brien",
+      "John Hallam",
+      "Philip Stone",
+      "Suzanne Danielle",
+      "William Hootkins"
+    ],
+    "Director": [
+      "Mike Hodges"
+    ],
+    "Type": null,
+    "st_end": [
+      1798232640,
+      1798239600
+    ],
+    "tmdb_id": 3604,
+    "imdb_id": "tt0080745",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Veliki poglavica",
+    "Raw_EPG": "Veliki poglavica",
+    "CH": "Pink Classic",
+    "year": 1959,
+    "Cast": [
+      "Fernandel",
+      "Gino Cervi",
+      "Papouf",
+      "Florence Blot",
+      "Georges Chamarat",
+      "Yvonne Clech",
+      "Dominique Davray",
+      "Jean-Jacques Delbo",
+      "Héléna Manson",
+      "Albert Michel",
+      "Noëlle Norman",
+      "Marc Arian",
+      "Madeleine Barbulée",
+      "Gaby Basset",
+      "Georges Bever"
+    ],
+    "Director": [
+      "Henri Verneuil"
+    ],
+    "Type": null,
+    "st_end": [
+      1798290000,
+      1798297200
+    ],
+    "tmdb_id": 74765,
+    "imdb_id": "tt0052860",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Otmica u metrou 1 2 3",
+    "Raw_EPG": "Otmica u metrou 1 2 3",
+    "CH": "Pink Classic",
+    "year": 1974,
+    "Cast": [
+      "Walter Matthau",
+      "Robert Shaw",
+      "Martin Balsam",
+      "Hector Elizondo",
+      "Earl Hindman",
+      "James Broderick",
+      "Dick O'Neill",
+      "Lee Wallace",
+      "Tom Pedi",
+      "Beatrice Winde",
+      "Jerry Stiller",
+      "Nathan George",
+      "Rudy Bond",
+      "Kenneth McMillan",
+      "Doris Roberts"
+    ],
+    "Director": [
+      "Joseph Sargent"
+    ],
+    "Type": null,
+    "st_end": [
+      1798304400,
+      1798311600
+    ],
+    "tmdb_id": 8333,
+    "imdb_id": "tt0072251",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Moja lepa gospođice",
+    "Raw_EPG": "Moja lepa gospođice",
+    "CH": "Pink Classic",
+    "year": 1964,
+    "Cast": [
+      "Audrey Hepburn",
+      "Rex Harrison",
+      "Stanley Holloway",
+      "Wilfrid Hyde-White",
+      "Gladys Cooper",
+      "Jeremy Brett",
+      "Theodore Bikel",
+      "Mona Washbourne",
+      "Isobel Elsom",
+      "John Holland",
+      "David Ahdar",
+      "Elizabeth Aimers",
+      "Helen Albrecht",
+      "John Alderson",
+      "Mary Alexander"
+    ],
+    "Director": [
+      "George Cukor"
+    ],
+    "Type": null,
+    "st_end": [
+      1798311600,
+      1798321500
+    ],
+    "tmdb_id": 11113,
+    "imdb_id": "tt0058385",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Obučena da ubije",
+    "Raw_EPG": "Obučena da ubije",
+    "CH": "Pink Classic",
+    "year": 1980,
+    "Cast": [
+      "Michael Caine",
+      "Angie Dickinson",
+      "Nancy Allen",
+      "Keith Gordon",
+      "Dennis Franz",
+      "David Margulies",
+      "Ken Baker",
+      "Susanna Clemm",
+      "Brandon Maggart",
+      "Amalie Collier",
+      "Mary Davenport",
+      "Anneka Di Lorenzo",
+      "Norman Evans",
+      "Robbie L. McDermott",
+      "Bill Randolph"
+    ],
+    "Director": [
+      "Brian De Palma"
+    ],
+    "Type": null,
+    "st_end": [
+      1798321500,
+      1798327560
+    ],
+    "tmdb_id": 11033,
+    "imdb_id": "tt0080661",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Prepusti se",
+    "Raw_EPG": "Prepusti se",
+    "CH": "Pink Comedy",
+    "year": 2011,
+    "Cast": [
+      "David Denman",
+      "Gillian Jacobs",
+      "Kevin Hart",
+      "Edward Asner",
+      "Simon Helberg",
+      "Maria Thayer",
+      "Alexandra Holden",
+      "Kali Hawk",
+      "Robert Bagnell",
+      "Jack Carter",
+      "Peggy McCay",
+      "Amy Stiller",
+      "Johnny Pemberton",
+      "Ogy Durham",
+      "Catherine Reitman"
+    ],
+    "Director": [
+      "Brian Jett"
+    ],
+    "Type": null,
+    "st_end": [
+      1797898500,
+      1797904980
+    ],
+    "tmdb_id": 119197,
+    "imdb_id": "tt1674776",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Pas i dijamanti",
+    "Raw_EPG": "Pas i dijamanti",
+    "CH": "Pink Comedy",
+    "year": 2008,
+    "Cast": [
+      "Luke Benward",
+      "French Stewart",
+      "Kelly Perine",
+      "Kevin P. Farley",
+      "Brittany Curran",
+      "Denyse Tontz",
+      "John Farley",
+      "Kenda Benward",
+      "Cameron Monaghan",
+      "Alba Jeanne MacConnell",
+      "Garrett Morris",
+      "Bryan Harnetiaux",
+      "Roxy Herbert",
+      "Maggy Bashaw",
+      "Lashanette Beavers"
+    ],
+    "Director": [
+      "Mark Stouffer"
+    ],
+    "Type": null,
+    "st_end": [
+      1798221600,
+      1798228800
+    ],
+    "tmdb_id": 74723,
+    "imdb_id": "tt0969250",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Misija London",
+    "Raw_EPG": "Misija London",
+    "CH": "Pink Comedy",
+    "year": 2010,
+    "Cast": [
+      "Ralph Brown",
+      "Tomas Arana",
+      "Alan Ford",
+      "Rosemary Leach",
+      "Nick Nevern",
+      "David Collings",
+      "Velizar Binev",
+      "Jonathan Ryland",
+      "Lee Nicholas Harris",
+      "Georgi Staykov",
+      "Julian Vergov",
+      "Meto Jovanovski",
+      "Andrea",
+      "Ana Papadopulu",
+      "Gino Picciano"
+    ],
+    "Director": [
+      "Dimitar Mitovski"
+    ],
+    "Type": null,
+    "st_end": [
+      1798241400,
+      1798250400
+    ],
+    "tmdb_id": 50400,
+    "imdb_id": "tt1127702",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Kućna žurka",
+    "Raw_EPG": "Kućna žurka",
+    "CH": "Pink Comedy",
+    "year": 2023,
+    "Cast": [
+      "Jacob Latimore",
+      "Tosin Cole",
+      "Karen Obilom",
+      "D.C. Young Fly",
+      "Shakira Ja'nai Paye",
+      "Melvin Gregg",
+      "Allen Maldonado",
+      "Rotimi",
+      "Kid Cudi",
+      "Mya",
+      "Amber Irie",
+      "Tamera Kissen",
+      "Andrew Santino",
+      "Chinedu Unaka",
+      "Jamar Malachi Neighbors"
+    ],
+    "Director": [
+      "Calmatic"
+    ],
+    "Type": null,
+    "st_end": [
+      1798322400,
+      1798328220
+    ],
+    "tmdb_id": 632065,
+    "imdb_id": "tt8005118",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Tata",
+    "Raw_EPG": "Tata",
+    "CH": "Pink Comedy",
+    "year": 1989,
+    "Cast": [
+      "Jack Lemmon",
+      "Ted Danson",
+      "Olympia Dukakis",
+      "Kathy Baker",
+      "Kevin Spacey",
+      "Ethan Hawke",
+      "Zakes Mokae",
+      "J.T. Walsh",
+      "Peter Michael Goetz",
+      "John Apicella",
+      "Richard McGonagle",
+      "Bill Morey",
+      "Mary Fogarty",
+      "Art Frankel",
+      "Ray Girardin"
+    ],
+    "Director": [
+      "Gary David Goldberg"
+    ],
+    "Type": null,
+    "st_end": [
+      1798328220,
+      1798336800
+    ],
+    "tmdb_id": 21291,
+    "imdb_id": "tt0097142",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ejbova i Filova poslednja poker igra",
+    "Raw_EPG": "Ejbova i Filova poslednja poker igra",
+    "CH": "Pink Comedy",
+    "year": 2017,
+    "Cast": [
+      "Martin Landau",
+      "Paul Sorvino",
+      "Maria Dizzia",
+      "Ann Marie Shea",
+      "Pamela Dubin",
+      "Alexander Cook",
+      "Lyralen Kaye",
+      "Kayla Harrity",
+      "Casey McDougal",
+      "Christine Vadnais",
+      "William Miller",
+      "Michele Proude",
+      "Kate Jurdi",
+      "Anabel Graetz",
+      "Molly Bettencourt"
+    ],
+    "Director": [
+      "Howard L. Weiner"
+    ],
+    "Type": null,
+    "st_end": [
+      1798336800,
+      1798344000
+    ],
+    "tmdb_id": 467924,
+    "imdb_id": "tt5175636",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Zlikovci",
+    "Raw_EPG": "Zlikovci",
+    "CH": "Pink Crime & Mystery",
+    "year": 2019,
+    "Cast": [
+      "Bill Skarsgård",
+      "Maika Monroe",
+      "Blake Baumgartner",
+      "Jeffrey Donovan",
+      "Kyra Sedgwick",
+      "Noah Robbins",
+      "Nikolas Kontomanolis",
+      "Danny Johnson"
+    ],
+    "Director": [
+      "Robert Olsen",
+      "Dan Berk"
+    ],
+    "Type": null,
+    "st_end": [
+      1798225200,
+      1798232400
+    ],
+    "tmdb_id": 510388,
+    "imdb_id": "tt6378710",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Mamac",
+    "Raw_EPG": "Mamac",
+    "CH": "Pink Crime & Mystery",
+    "year": 2000,
+    "Cast": [
+      "Jamie Foxx",
+      "David Morse",
+      "Robert Pastorelli",
+      "Doug Hutchison",
+      "Kimberly Elise",
+      "David Paymer",
+      "Mike Epps",
+      "Jamie Kennedy",
+      "Nestor Serrano",
+      "Kirk Acevedo",
+      "Jeffrey Donovan",
+      "Megan Dodds",
+      "Tia Texada",
+      "Neil Crone",
+      "Matthew Witherly"
+    ],
+    "Director": [
+      "Antoine Fuqua"
+    ],
+    "Type": null,
+    "st_end": [
+      1798232400,
+      1798239600
+    ],
+    "tmdb_id": 14805,
+    "imdb_id": "tt0211938",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Konačan rezultat",
+    "Raw_EPG": "Konačan rezultat",
+    "CH": "Pink Crime & Mystery",
+    "year": 2018,
+    "Cast": [
+      "Martyn Ford",
+      "Gordon Alexander",
+      "Alexandra Dinu",
+      "Peter Pedrero",
+      "Nick Rowntree",
+      "Ray Stevenson",
+      "Dave Bautista",
+      "Lara Peake",
+      "Lucy Gaskell",
+      "Pierce Brosnan",
+      "Lee Rogers",
+      "Craig Conway",
+      "Rian Gordon",
+      "Bill Fellows",
+      "Matt Lorenzo"
+    ],
+    "Director": [
+      "Scott Mann"
+    ],
+    "Type": null,
+    "st_end": [
+      1798311600,
+      1798318800
+    ],
+    "tmdb_id": 421658,
+    "imdb_id": "tt5254610",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Talas prevare",
+    "Raw_EPG": "Talas prevare",
+    "CH": "Pink Crime & Mystery",
+    "year": 2004,
+    "Cast": [
+      "Owen Wilson",
+      "Morgan Freeman",
+      "Gary Sinise",
+      "Sara Foster",
+      "Butch Helemano",
+      "Charlie Sheen",
+      "Vinnie Jones",
+      "Gregory Sporleder",
+      "Terry Ahue",
+      "Pete Johnson",
+      "Mike Renfro",
+      "Tony Dorsett",
+      "Brian L. Keaulana",
+      "Willie Nelson",
+      "Andrew Wilson"
+    ],
+    "Director": [
+      "George Armitage"
+    ],
+    "Type": null,
+    "st_end": [
+      1798318800,
+      1798326000
+    ],
+    "tmdb_id": 12634,
+    "imdb_id": "tt0315824",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Ko živ ko mrtav",
+    "Raw_EPG": "Ko živ ko mrtav",
+    "CH": "PINK Film",
+    "year": 2023,
+    "Cast": [
+      "Rade Ćosić",
+      "Stefan Jevtovic",
+      "Milan Vasić",
+      "Dragana Mićalović",
+      "Ljubomir Bandović",
+      "Branislav Zeremski",
+      "Tijana Pečenčić",
+      "Teodora Bjelica",
+      "Dragan Marinković",
+      "Petar Zekavica",
+      "Zoran Andjic",
+      "Miloš Đorđević",
+      "Bora Nenić",
+      "Matija Ristić",
+      "Dragana Stojanovic"
+    ],
+    "Director": [
+      "Rade Ćosić"
+    ],
+    "Type": null,
+    "st_end": [
+      1798223400,
+      1798229700
+    ],
+    "tmdb_id": 1293036,
+    "imdb_id": "tt21147728",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Travelator",
+    "Raw_EPG": "Travelator",
+    "CH": "PINK Film",
+    "year": 2014,
+    "Cast": [
+      "Nikola Rakočević",
+      "Boris Isaković",
+      "Khetanya Henderson",
+      "Adrian Elizondo",
+      "Michael Joiner",
+      "Jack Dimich",
+      "Aisha Cain",
+      "Đorđe Đoković",
+      "Larry Edwards",
+      "Dexter Jasper",
+      "Stribor Kusturica",
+      "Slavko Labović",
+      "Paul Nicholson",
+      "Branka Šelić",
+      "Nick Snow"
+    ],
+    "Director": [
+      "Dušan Milić"
+    ],
+    "Type": null,
+    "st_end": [
+      1798246800,
+      1798253100
+    ],
+    "tmdb_id": 313940,
+    "imdb_id": "tt1320115",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Manja",
+    "Raw_EPG": "Manja",
+    "CH": "PINK Film",
+    "year": 2023,
+    "Cast": [
+      "Nikola Končarević",
+      "Nevena Nerandzic",
+      "Miloš Vojnović",
+      "Tanja Pjevac",
+      "Darko Radojevic",
+      "Ivana Pancic",
+      "Stasa Blecic",
+      "Aleksa Ilic",
+      "Marko Petkovic",
+      "Sanja Ristić",
+      "Dusan Vukasinovic",
+      "Stefan Juanin",
+      "Vukasin Randjelovic",
+      "Milica Grujičić",
+      "Nikola Ivackov"
+    ],
+    "Director": [
+      "Nikola Končarević"
+    ],
+    "Type": null,
+    "st_end": [
+      1798309800,
+      1798316100
+    ],
+    "tmdb_id": 1162009,
+    "imdb_id": "tt27250688",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Yugodrom",
+    "Raw_EPG": "Yugodrom",
+    "CH": "PINK Film",
+    "year": 2024,
+    "Cast": [
+      "Alisa Radaković",
+      "Filip Hajduković",
+      "Andjela Kribl",
+      "Jovan Savić",
+      "Petar Zekavica",
+      "Ljubomir Nikolić",
+      "Marko Apostolovic",
+      "Vladimir Kerkez",
+      "Ivona Alurac-Bajic"
+    ],
+    "Director": [
+      "Đorđe Stanimirović"
+    ],
+    "Type": null,
+    "st_end": [
+      1798327800,
+      1798333200
+    ],
+    "tmdb_id": 1284606,
+    "imdb_id": "tt27685218",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Mamaroš",
+    "Raw_EPG": "Mamaroš",
+    "CH": "PINK Film",
+    "year": 2013,
+    "Cast": [
+      "Bogdan Diklić",
+      "Mira Banjac",
+      "Branko Vidaković",
+      "Anita Mančić",
+      "Goran Radaković",
+      "Sergej Trifunović",
+      "Miloš Samolov",
+      "Dragan Bjelogrlić",
+      "Christopher L. McAllister",
+      "Saša Sinđelić",
+      "Raslav Sekulović",
+      "Viktor Janković",
+      "Nada Macanković",
+      "Xiaojin Chu",
+      "Milan Marić"
+    ],
+    "Director": [
+      "Momčilo Mrdaković"
+    ],
+    "Type": null,
+    "st_end": [
+      1798333200,
+      1798339500
+    ],
+    "tmdb_id": 12126,
+    "imdb_id": "tt1205506",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Mrtvi mrav",
+    "Raw_EPG": "Mrtvi mrav",
+    "CH": "Pink Horror",
+    "year": 2017,
+    "Cast": [
+      "Tom Arnold",
+      "Rhys Coiro",
+      "Jake Busey",
+      "Leisha Hailey",
+      "Cameron Richardson",
+      "Sydney Sweeney",
+      "Danny Woodburn",
+      "Joi Liaye",
+      "Michael Horse",
+      "Sean Astin",
+      "Cortney Palm",
+      "Ben Solovitz",
+      "Nic Novicki",
+      "Ron Carlson",
+      "Stephanie Hodes"
+    ],
+    "Director": [
+      "Ron Carlson"
+    ],
+    "Type": null,
+    "st_end": [
+      1798232400,
+      1798239600
+    ],
+    "tmdb_id": 480923,
+    "imdb_id": "tt5265898",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Vudu akademija",
+    "Raw_EPG": "Vudu akademija",
+    "CH": "Pink Horror",
+    "year": 2000,
+    "Cast": [
+      "Debra Mayer",
+      "Riley Smith",
+      "Chad Burris",
+      "Kevin Calisher",
+      "Huntley Ritter",
+      "Ben Indra",
+      "Drew Fuller",
+      "Travis Sher",
+      "Rhett Wilkins"
+    ],
+    "Director": [
+      "David DeCoteau"
+    ],
+    "Type": null,
+    "st_end": [
+      1798239600,
+      1798246800
+    ],
+    "tmdb_id": 72244,
+    "imdb_id": "tt0232908",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Alis",
+    "Raw_EPG": "Alis",
+    "CH": "Pink Horror",
+    "year": 2011,
+    "Cast": [
+      "Jade Dornfeld",
+      "Amara Zaragoza",
+      "James Duval",
+      "Eddie Rouse",
+      "Larry Cedar",
+      "Yorgo Constantine",
+      "Megan Gallagher",
+      "Rena Owen",
+      "Tracey Walter",
+      "Bret Roberts",
+      "Catero Colbert",
+      "Brian McGuire",
+      "Max E. Williams",
+      "Whitney Anderson",
+      "Victor Avitia"
+    ],
+    "Director": [
+      "Jay Lee"
+    ],
+    "Type": null,
+    "st_end": [
+      1798246800,
+      1798254000
+    ],
+    "tmdb_id": 78093,
+    "imdb_id": "tt1680051",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Živi i mrtvi",
+    "Raw_EPG": "Živi i mrtvi",
+    "CH": "Pink Horror",
+    "year": 2006,
+    "Cast": [
+      "Leo Bill",
+      "Roger Lloyd Pack",
+      "Kate Fahy",
+      "Sarah Ball",
+      "Neil Conrich",
+      "Richard Cotton",
+      "Alan Perrin",
+      "Richard Syms",
+      "Hilary Hodsman"
+    ],
+    "Director": [
+      "Simon Rumley"
+    ],
+    "Type": null,
+    "st_end": [
+      1798326000,
+      1798333200
+    ],
+    "tmdb_id": 13254,
+    "imdb_id": "tt0483719",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Pljujem ti na grob",
+    "Raw_EPG": "Pljujem ti na grob",
+    "CH": "Pink Horror",
+    "year": 2010,
+    "Cast": [
+      "Sarah Butler",
+      "Jeff Branson",
+      "Andrew Howard",
+      "Daniel Franzese",
+      "Rodney Eastman",
+      "Chad Lindberg",
+      "Tracey Walter",
+      "Mollie Milligan",
+      "Saxon Sharbino",
+      "Amber Dawn Landrum",
+      "Saif Mohsen",
+      "Michelle Tonjes"
+    ],
+    "Director": [
+      "Steven R. Monroe"
+    ],
+    "Type": null,
+    "st_end": [
+      1798333200,
+      1798340400
+    ],
+    "tmdb_id": 43947,
+    "imdb_id": "tt1242432",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Intersection",
+    "Raw_EPG": "Intersection",
+    "CH": "Pink Movies",
+    "year": 1994,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798228800,
+      1798236000
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Star Trek 10: Nemesis",
+    "Raw_EPG": "Star Trek 10: Nemesis",
+    "CH": "Pink Movies",
+    "year": 2002,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798236000,
+      1798243200
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Jaganjci i lavovi",
+    "Raw_EPG": "Jaganjci i lavovi",
+    "CH": "Pink Movies",
+    "year": 2007,
+    "Cast": [
+      "Robert Redford",
+      "Meryl Streep",
+      "Tom Cruise",
+      "Michael Pena",
+      "Andrew Garfield",
+      "Peter Berg",
+      "Kevin Dunn",
+      "Derek Luke",
+      "Larry Bates",
+      "Christopher May",
+      "David Pease",
+      "Heidi Janson",
+      "Christopher Carley",
+      "George Back",
+      "Kristy Wu"
+    ],
+    "Director": [
+      "Robert Redford"
+    ],
+    "Type": null,
+    "st_end": [
+      1798243200,
+      1798250400
+    ],
+    "tmdb_id": 4515,
+    "imdb_id": "tt0891527",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Dženifer Osam",
+    "Raw_EPG": "Dženifer Osam",
+    "CH": "Pink Movies",
+    "year": 1992,
+    "Cast": [
+      "Andy Garcia",
+      "Uma Thurman",
+      "Lance Henriksen",
+      "Graham Beckel",
+      "Kathy Baker",
+      "Kevin Conway",
+      "John Malkovich",
+      "Perry Lang",
+      "Nicholas Love",
+      "Michael O'Neill",
+      "Paul Bates",
+      "Bob Gunton",
+      "Lenny von Dohlen",
+      "Bryan Larkin",
+      "Debbon Ayer"
+    ],
+    "Director": [
+      "Bruce Robinson"
+    ],
+    "Type": null,
+    "st_end": [
+      1798315200,
+      1798322400
+    ],
+    "tmdb_id": 10424,
+    "imdb_id": "tt0104549",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Star Trek",
+    "Raw_EPG": "Star Trek",
+    "CH": "Pink Movies",
+    "year": 2009,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798322400,
+      1798329600
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Mažestik",
+    "Raw_EPG": "Mažestik",
+    "CH": "Pink Movies",
+    "year": 2001,
+    "Cast": [
+      "Jim Carrey",
+      "Martin Landau",
+      "Bob Balaban",
+      "Jeffrey DeMunn",
+      "Hal Holbrook",
+      "Laurie Holden",
+      "Brent Briscoe",
+      "Ron Rifkin",
+      "Gerry Black",
+      "David Ogden Stiers",
+      "James Whitmore",
+      "Susan Willis",
+      "Catherine Dent",
+      "Brian Howe",
+      "Karl Bury"
+    ],
+    "Director": [
+      "Frank Darabont"
+    ],
+    "Type": null,
+    "st_end": [
+      1798329600,
+      1798336800
+    ],
+    "tmdb_id": 11086,
+    "imdb_id": "tt0268995",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Nineteen Nineteen",
+    "Raw_EPG": "Nineteen Nineteen",
+    "CH": "Pink Movies",
+    "year": 1985,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798336800,
+      1798344000
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Futluz",
+    "Raw_EPG": "Futluz",
+    "CH": "Pink Premium",
+    "year": 1984,
+    "Cast": [
+      "Kevin Bacon",
+      "Lori Singer",
+      "John Lithgow",
+      "Dianne Wiest",
+      "Chris Penn",
+      "Sarah Jessica Parker",
+      "John Laughlin",
+      "Elizabeth Gorcey",
+      "Frances Lee McCain",
+      "Jim Youngs",
+      "Douglas Dirkson",
+      "Lynne Marta",
+      "Arthur Rosenberg",
+      "Timothy Scott",
+      "Alan Haufrect"
+    ],
+    "Director": [
+      "Herbert Ross"
+    ],
+    "Type": null,
+    "st_end": [
+      1798225200,
+      1798232400
+    ],
+    "tmdb_id": 1788,
+    "imdb_id": "tt0087277",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Dina prvi deo",
+    "Raw_EPG": "Dina prvi deo",
+    "CH": "Pink Premium",
+    "year": 2021,
+    "Cast": [
+      "Timothée Chalamet",
+      "Rebecca Ferguson",
+      "Oscar Isaac",
+      "Jason Momoa",
+      "Stellan Skarsgård",
+      "Stephen McKinley Henderson",
+      "Josh Brolin",
+      "Javier Bardem",
+      "Sharon Duncan-Brewster",
+      "Chen Chang",
+      "Dave Bautista",
+      "David Dastmalchian",
+      "Zendaya",
+      "Charlotte Rampling",
+      "Babs Olusanmokun"
+    ],
+    "Director": [
+      "Denis Villeneuve"
+    ],
+    "Type": null,
+    "st_end": [
+      1798232400,
+      1798241400
+    ],
+    "tmdb_id": 438631,
+    "imdb_id": "tt1160419",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Šampioni slobode",
+    "Raw_EPG": "Šampioni slobode",
+    "CH": "Pink Premium",
+    "year": 2007,
+    "Cast": [
+      "Hilary Swank",
+      "Imelda Staunton",
+      "Patrick Dempsey",
+      "Scott Glenn",
+      "April L. Hernandez",
+      "Mario",
+      "Kristin Herrera",
+      "Jaclyn Ngan",
+      "Sergio Montalvo",
+      "Jason Finn",
+      "Deance Wyatt",
+      "Vanetta Smith",
+      "Gabriel Chavarria",
+      "Hunter Parrish",
+      "Antonio García"
+    ],
+    "Director": [
+      "Richard LaGravenese"
+    ],
+    "Type": null,
+    "st_end": [
+      1798241400,
+      1798248480
+    ],
+    "tmdb_id": 1646,
+    "imdb_id": "tt0463998",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Adam",
+    "Raw_EPG": "Adam",
+    "CH": "Pink Premium",
+    "year": 2020,
+    "Cast": [
+      "Aaron Paul",
+      "Lena Olin",
+      "Tom Berenger",
+      "Celia Weston",
+      "Michael Weston",
+      "Shannon Lucio",
+      "Paul Walter Hauser",
+      "Wayne David Parker",
+      "Michael Ellison",
+      "Tom Sizemore",
+      "Jeff Daniels",
+      "Jason Waugh",
+      "Jan Radcliff",
+      "Adam Niskar",
+      "Stephanie Estes"
+    ],
+    "Director": [
+      "Michael Uppendahl"
+    ],
+    "Type": null,
+    "st_end": [
+      1798258680,
+      1798261200
+    ],
+    "tmdb_id": 706260,
+    "imdb_id": "tt1715344",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Iskušenik",
+    "Raw_EPG": "Iskušenik",
+    "CH": "Pink Premium",
+    "year": 2017,
+    "Cast": [
+      "Ethan Hawke",
+      "Amanda Seyfried",
+      "Cedric the Entertainer",
+      "Victoria Hill",
+      "Philip Ettinger",
+      "Michael Gaston",
+      "Bill Hoag",
+      "Kristin Villanueva",
+      "Ingrid Kullberg-Bendz",
+      "Ken Forman",
+      "Christopher Dylan White",
+      "Frank Rodriguez",
+      "Gary Lee Mahmoud",
+      "Joseph Anthony Jerez",
+      "Sue Jean Kim"
+    ],
+    "Director": [
+      "Paul Schrader"
+    ],
+    "Type": null,
+    "st_end": [
+      1798261200,
+      1798268400
+    ],
+    "tmdb_id": 458737,
+    "imdb_id": "tt6053438",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Putovanje sa mamom",
+    "Raw_EPG": "Putovanje sa mamom",
+    "CH": "Pink Premium",
+    "year": 2012,
+    "Cast": [
+      "Barbra Streisand",
+      "Seth Rogen",
+      "Julene Renee",
+      "Zabryna Guevara",
+      "John Funk",
+      "Robert Curtis Brown",
+      "Kathy Najimy",
+      "Miriam Margolyes",
+      "Rose Abdoo",
+      "Tom Virtue",
+      "Vivian Vanderwerd",
+      "Worth Howe",
+      "Vicki Goldsmith",
+      "Matthew Levinson",
+      "Joseph Levinson"
+    ],
+    "Director": [
+      "Anne Fletcher"
+    ],
+    "Type": null,
+    "st_end": [
+      1798311600,
+      1798318800
+    ],
+    "tmdb_id": 82687,
+    "imdb_id": "tt1694020",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Razjarenost",
+    "Raw_EPG": "Razjarenost",
+    "CH": "Pink Premium",
+    "year": 2018,
+    "Cast": [
+      "Dwayne Johnson",
+      "Naomie Harris",
+      "Malin Akerman",
+      "Jeffrey Dean Morgan",
+      "Jake Lacy",
+      "Joe Manganiello",
+      "Marley Shelton",
+      "P.J. Byrne",
+      "Demetrius Grosse",
+      "Jack Quaid",
+      "Breanne Hill",
+      "Matt Gerald",
+      "Will Yun Lee",
+      "Urijah Faber",
+      "Bruce Blackshear"
+    ],
+    "Director": [
+      "Brad Peyton"
+    ],
+    "Type": null,
+    "st_end": [
+      1798318800,
+      1798326000
+    ],
+    "tmdb_id": 427641,
+    "imdb_id": "tt2231461",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Savršena oluja",
+    "Raw_EPG": "Savršena oluja",
+    "CH": "Pink Premium",
+    "year": 2000,
+    "Cast": [
+      "George Clooney",
+      "Mark Wahlberg",
+      "John C. Reilly",
+      "Diane Lane",
+      "William Fichtner",
+      "John Hawkes",
+      "Allen Payne",
+      "Mary Elizabeth Mastrantonio",
+      "Karen Allen",
+      "Cherry Jones",
+      "Bob Gunton",
+      "Christopher McDonald",
+      "Michael Ironside",
+      "Rusty Schwimmer",
+      "Janet Wright"
+    ],
+    "Director": [
+      "Wolfgang Petersen"
+    ],
+    "Type": null,
+    "st_end": [
+      1798326000,
+      1798333500
+    ],
+    "tmdb_id": 2133,
+    "imdb_id": "tt0177971",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Hartov rat",
+    "Raw_EPG": "Hartov rat",
+    "CH": "Pink Premium",
+    "year": 2002,
+    "Cast": [
+      "Bruce Willis",
+      "Colin Farrell",
+      "Terrence Howard",
+      "Cole Hauser",
+      "Marcel Iures",
+      "Linus Roache",
+      "Vicellous Shannon",
+      "Maury Sterling",
+      "Sam Jaeger",
+      "Scott Michael Campbell",
+      "Rory Cochrane",
+      "Sebastian Tillinger",
+      "Rick Ravanello",
+      "Adrian Grenier",
+      "Michael Weston"
+    ],
+    "Director": [
+      "Gregory Hoblit"
+    ],
+    "Type": null,
+    "st_end": [
+      1798340400,
+      1798347600
+    ],
+    "tmdb_id": 10592,
+    "imdb_id": "tt0251114",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Izvan linije",
+    "Raw_EPG": "Izvan linije",
+    "CH": "Pink Premium",
+    "year": 2019,
+    "Cast": [
+      "Jason Mills",
+      "Chris Walters",
+      "Jackson Berlin",
+      "Darren Andrichuk",
+      "Thomas Beckman",
+      "Josef Bergen",
+      "Garnet Campbell",
+      "Paul Fisher",
+      "Christopher Girard",
+      "Steve Gray",
+      "Danny Gurniak",
+      "Robert Allan Hughes",
+      "Stefen Kloppenburg",
+      "Ayden Liebich",
+      "Paul Mills"
+    ],
+    "Director": [
+      "Jason Mills"
+    ],
+    "Type": null,
+    "st_end": [
+      1798347600,
+      1798354800
+    ],
+    "tmdb_id": 604790,
+    "imdb_id": "tt9866208",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Čovek od čelika",
+    "Raw_EPG": "Čovek od čelika",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2013,
+    "Cast": [
+      "Henry Cavill",
+      "Amy Adams",
+      "Michael Shannon",
+      "Diane Lane",
+      "Russell Crowe",
+      "Antje Traue",
+      "Harry Lennix",
+      "Richard Schiff",
+      "Christopher Meloni",
+      "Kevin Costner",
+      "Ayelet Zurer",
+      "Laurence Fishburne",
+      "Dylan Sprayberry",
+      "Cooper Timberline",
+      "Richard Cetrone"
+    ],
+    "Director": [
+      "Zack Snyder"
+    ],
+    "Type": null,
+    "st_end": [
+      1798228800,
+      1798236000
+    ],
+    "tmdb_id": 49521,
+    "imdb_id": "tt0770828",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Pobesneli Maks",
+    "Raw_EPG": "Pobesneli Maks",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 1979,
+    "Cast": [
+      "Mel Gibson",
+      "Joanne Samuel",
+      "Hugh Keays-Byrne",
+      "Steve Bisley",
+      "Tim Burns",
+      "Roger Ward",
+      "Lisa Aldenhoven",
+      "David Bracks",
+      "Bertrand Cadart",
+      "David Cameron",
+      "Robina Chaffey",
+      "Stephen Clark",
+      "Mathew Constantine",
+      "Jerry Day",
+      "Reg Evans"
+    ],
+    "Director": [
+      "George Miller"
+    ],
+    "Type": null,
+    "st_end": [
+      1798315200,
+      1798322400
+    ],
+    "tmdb_id": 9659,
+    "imdb_id": "tt0079501",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Doktor san",
+    "Raw_EPG": "Doktor san",
+    "CH": "Pink SciFi & Fantasy",
+    "year": 2019,
+    "Cast": [
+      "Ewan McGregor",
+      "Rebecca Ferguson",
+      "Kyliegh Curran",
+      "Cliff Curtis",
+      "Zahn McClarnon",
+      "Emily Alyn Lind",
+      "Selena Anduze",
+      "Robert Longstreet",
+      "Carel Struycken",
+      "Katie Parker",
+      "Jamie Flanagan",
+      "Met Clark",
+      "Zackary Momoh",
+      "Jocelin Donahue",
+      "Dakota Hickman"
+    ],
+    "Director": [
+      "Mike Flanagan"
+    ],
+    "Type": null,
+    "st_end": [
+      1798329600,
+      1798336800
+    ],
+    "tmdb_id": 501170,
+    "imdb_id": "tt5606664",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Odmetnici dolaze",
+    "Raw_EPG": "Odmetnici dolaze",
+    "CH": "Pink Western",
+    "year": 1964,
+    "Cast": [
+      "Larry Fine",
+      "Joe DeRita",
+      "Moe Howard",
+      "Adam West",
+      "Nancy Kovack",
+      "Mort Mills",
+      "Don Lamond",
+      "Rex Holman",
+      "Emil Sitka",
+      "Henry Gibson",
+      "Murray Alper",
+      "Tiny Brauer",
+      "Sidney Marion",
+      "Jeffrey Scott",
+      "Marilyn Fox"
+    ],
+    "Director": [
+      "Norman Maurer"
+    ],
+    "Type": null,
+    "st_end": [
+      1798236000,
+      1798243200
+    ],
+    "tmdb_id": 30798,
+    "imdb_id": "tt0059558",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Odluka u zoru",
+    "Raw_EPG": "Odluka u zoru",
+    "CH": "Pink Western",
+    "year": 1957,
+    "Cast": [
+      "Randolph Scott",
+      "John Carroll",
+      "Karen Steele",
+      "Valerie French",
+      "Noah Beery Jr.",
+      "John Archer",
+      "Andrew Duggan",
+      "James Westerfield",
+      "John Litel",
+      "Ray Teal",
+      "Vaughn Taylor",
+      "Richard Deacon",
+      "H.M. Wynant",
+      "John Barton",
+      "George Boyce"
+    ],
+    "Director": [
+      "Budd Boetticher"
+    ],
+    "Type": null,
+    "st_end": [
+      1798322400,
+      1798329600
+    ],
+    "tmdb_id": 39557,
+    "imdb_id": "tt0050296",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Serial Lover",
+    "Raw_EPG": "Serial Lover",
+    "CH": "Pink World Cinema",
+    "year": 1998,
+    "Cast": [
+      "Michèle Laroque",
+      "Albert Dupontel",
+      "Elise Tielrooy",
+      "Michel Vuillermoz",
+      "Gilles Privat",
+      "Zinedine Soualem",
+      "Antoine Basler",
+      "Didier Bénureau",
+      "Philippe Vieux",
+      "Patrick Ligardes",
+      "Isabelle Nanty",
+      "Pierre-François Martin-Laval",
+      "Maurice Barthélémy",
+      "Steve Suissa",
+      "Marina Foïs"
+    ],
+    "Director": [
+      "James Huth"
+    ],
+    "Type": null,
+    "st_end": [
+      1798207800,
+      1798214400
+    ],
+    "tmdb_id": 4282,
+    "imdb_id": "tt0155157",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Edmon",
+    "Raw_EPG": "Edmon",
+    "CH": "Pink World Cinema",
+    "year": 2018,
+    "Cast": [
+      "Thomas Solivérès",
+      "Olivier Gourmet",
+      "Mathilde Seigner",
+      "Tom Leeb",
+      "Lucie Boujenah",
+      "Alice de Lencquesaing",
+      "Clémentine Célarié",
+      "Igor Gotesman",
+      "Dominique Pinon",
+      "Simon Abkarian",
+      "Marc Andréoni",
+      "Jean-Michel Martial",
+      "Alexis Michalik",
+      "Benjamin Bellecour",
+      "Olivier Lejeune"
+    ],
+    "Director": [
+      "Alexis Michalik"
+    ],
+    "Type": null,
+    "st_end": [
+      1798221600,
+      1798228800
+    ],
+    "tmdb_id": 544510,
+    "imdb_id": "tt7201846",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "Revolucija 1911",
+    "Raw_EPG": "Revolucija 1911",
+    "CH": "Pink World Cinema",
+    "year": 2011,
+    "Cast": [
+      "Jackie Chan",
+      "Winston Chao",
+      "Bingbing Li",
+      "Chun Sun",
+      "Joan Chen",
+      "Wu Jiang",
+      "Jaycee Cho-Ming Chan",
+      "Ge Hu",
+      "Jing Ning",
+      "Shaoqun Yu",
+      "Yu-Hang To",
+      "Zhizhong Huang",
+      "Ting Mei"
+    ],
+    "Director": [
+      "Zhang Li",
+      "Jackie Chan",
+      "Tang Guoqiang",
+      "Tao Hai"
+    ],
+    "Type": null,
+    "st_end": [
+      1798243200,
+      1798250400
+    ],
+    "tmdb_id": 76349,
+    "imdb_id": "tt1772230",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "LONG LIVE LIFE!",
+    "Raw_EPG": "LONG LIVE LIFE!",
+    "CH": "Pink World Cinema",
+    "year": 1984,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798293600,
+      1798300800
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Beau Pere",
+    "Raw_EPG": "Beau Pere",
+    "CH": "Pink World Cinema",
+    "year": 1981,
+    "Cast": [
+      "Patrick Dewaere",
+      "Ariel Besse",
+      "Maurice Ronet",
+      "Geneviève Mnich",
+      "Maurice Risch",
+      "Macha Méril",
+      "Rose Thiéry",
+      "Pierre Le Rumeur",
+      "Yves Gasc",
+      "Michel Berto",
+      "Catherine Alcover",
+      "Henri-Jacques Huet",
+      "Jacques Rispal",
+      "Nathalie Baye",
+      "Nicole Garcia"
+    ],
+    "Director": [
+      "Bertrand Blier"
+    ],
+    "Type": null,
+    "st_end": [
+      1798300800,
+      1798308000
+    ],
+    "tmdb_id": 42337,
+    "imdb_id": "tt0082054",
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tvprofil+tmdb_find"
+  },
+  {
+    "title": "TAURUS",
+    "Raw_EPG": "TAURUS",
+    "CH": "Pink World Cinema",
+    "year": 2001,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798308000,
+      1798315200
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Bleeding Steel",
+    "Raw_EPG": "Bleeding Steel",
+    "CH": "Pink World Cinema",
+    "year": 2017,
+    "Cast": [],
+    "Director": [],
+    "Type": null,
+    "st_end": [
+      1798322400,
+      1798329600
+    ],
+    "tmdb_id": null,
+    "imdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "title": "Tajlandski bokser",
+    "Raw_EPG": "Tajlandski bokser",
+    "CH": "Pink World Cinema",
+    "year": 2011,
+    "Cast": [
+      "Sun Chaiyamart",
+      "Kom Chauncheun",
+      "Anna Chuancheun",
+      "Andrew Scott Dixon",
+      "Simon Kook",
+      "Yaow Lookyee",
+      "Krissanapong Rachata",
+      "Padung Songsang",
+      "Theeradanai Suwannahom",
+      "Anuwat Tharapan",
+      "Pornwipa Watcharakaroon",
+      "Saisin Wongkhamlao",
+      "Sakchay Yukachen"
+    ],
+    "Director": [
+      "Krissanapong Rachata"
+    ],
+    "Type": null,
+    "st_end": [
+      1798329600,
+      1798336800
+    ],
+    "tmdb_id": 65303,
+    "imdb_id": "tt1832492",
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
     "verification_source": "tvprofil+tmdb_find"
