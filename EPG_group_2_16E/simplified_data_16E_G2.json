@@ -96,6 +96,18 @@
     "imdb_id": "tt7710170"
   },
   {
+    "Raw_EPG": "Hudičevo grlo - Epizoda 8",
+    "original_title": "(D)evil's Throat: Djavolskoto Garlo - Episode 8",
+    "year": 2019,
+    "category": "serija, Kriminalka, Drama",
+    "season": 1,
+    "episode": 8,
+    "episode_code": "S1E8",
+    "director": "Dimitar Dimitrov",
+    "actors": "Teodora Duhovnikova (Miya Yazova), Vasil Banov (Dimitar Chanov), Vasil Banov (DImitar Chanov), Vasil Banov (Dimiter Chanov), Vladimir Karamazov (Commissioner Filip Chanov), Valeri Yordanov (Popeto), Valeri Yordanov (Pope), Hristo Petkov (Asen), Lydia Indjova (Donka), Pavela Apostolova (Diana), Pavela Apostolova (Diana Yazova), Diana Dimitrova (Camellia)",
+    "imdb_id": "tt7710170"
+  },
+  {
     "Raw_EPG": null,
     "original_title": "10 Cloverfield Lane",
     "year": 2016,
@@ -739,6 +751,18 @@
     "season": 1,
     "episode": 28,
     "episode_code": "S1E28",
+    "director": "Robby Benson, Mark Cendrowski, Pat Fischer-Doak",
+    "actors": "Katey Sagal (Cate Hennessy), Katey Sagal (Bridget Hennessy), Kaley Cuoco (Bridget Hennessy), Kaley Cuoco (Cate Hennessy), Amy Davidson (Kerry Hennessy), Martin Spanjers (Rory Hennessy), James Garner (Jim Egan), James Garner (C.J. Barnes), David Spade (C.J. Barnes), David Spade (Jim Egan), John Ritter (Paul Hennessy), Billy Aaron Brown (Kyle)",
+    "imdb_id": "tt0312081"
+  },
+  {
+    "Raw_EPG": "Moja najstnica",
+    "original_title": "8 Simple Rules 1",
+    "year": 2002,
+    "category": "serija, Komedija, Drama",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S1E3",
     "director": "Robby Benson, Mark Cendrowski, Pat Fischer-Doak",
     "actors": "Katey Sagal (Cate Hennessy), Katey Sagal (Bridget Hennessy), Kaley Cuoco (Bridget Hennessy), Kaley Cuoco (Cate Hennessy), Amy Davidson (Kerry Hennessy), Martin Spanjers (Rory Hennessy), James Garner (Jim Egan), James Garner (C.J. Barnes), David Spade (C.J. Barnes), David Spade (Jim Egan), John Ritter (Paul Hennessy), Billy Aaron Brown (Kyle)",
     "imdb_id": "tt0312081"
@@ -1807,6 +1831,30 @@
     "season": 5,
     "episode": 4,
     "episode_code": "S5E4",
+    "director": "Loni Peristere, Ben Hernandez Bray, Chad Lowe",
+    "actors": "Angela Bassett (Athena Grant), Angela Bassett (Athena Grant-Nash), Oliver Stark (Evan Buck Buckley), Oliver Stark (Evan Buckley), Aisha Hinds (Henrietta Hen Wilson), Kenneth Choi (Howie Chimney Han), Ryan Guzman (Eddie Diaz), Jennifer Love Hewitt (Maddie Kendall), Jennifer Love Hewitt (Maddie Buckley), Jennifer Love Hewitt (Maddie Han), Gavin McHugh (Christopher Diaz), Peter Krause (Bobby Nash)",
+    "imdb_id": "tt7235466"
+  },
+  {
+    "Raw_EPG": "911",
+    "original_title": "9-1-1 5",
+    "year": 2021,
+    "category": "serija, Akcija, Drama, Grozljivka",
+    "season": 5,
+    "episode": 5,
+    "episode_code": "S5E5",
+    "director": "Loni Peristere, Ben Hernandez Bray, Chad Lowe",
+    "actors": "Angela Bassett (Athena Grant), Angela Bassett (Athena Grant-Nash), Oliver Stark (Evan Buck Buckley), Oliver Stark (Evan Buckley), Aisha Hinds (Henrietta Hen Wilson), Kenneth Choi (Howie Chimney Han), Ryan Guzman (Eddie Diaz), Jennifer Love Hewitt (Maddie Kendall), Jennifer Love Hewitt (Maddie Buckley), Jennifer Love Hewitt (Maddie Han), Gavin McHugh (Christopher Diaz), Peter Krause (Bobby Nash)",
+    "imdb_id": "tt7235466"
+  },
+  {
+    "Raw_EPG": "911",
+    "original_title": "9-1-1 5",
+    "year": 2021,
+    "category": "serija, Akcija, Drama, Grozljivka",
+    "season": 5,
+    "episode": 6,
+    "episode_code": "S5E6",
     "director": "Loni Peristere, Ben Hernandez Bray, Chad Lowe",
     "actors": "Angela Bassett (Athena Grant), Angela Bassett (Athena Grant-Nash), Oliver Stark (Evan Buck Buckley), Oliver Stark (Evan Buckley), Aisha Hinds (Henrietta Hen Wilson), Kenneth Choi (Howie Chimney Han), Ryan Guzman (Eddie Diaz), Jennifer Love Hewitt (Maddie Kendall), Jennifer Love Hewitt (Maddie Buckley), Jennifer Love Hewitt (Maddie Han), Gavin McHugh (Christopher Diaz), Peter Krause (Bobby Nash)",
     "imdb_id": "tt7235466"
@@ -4728,6 +4776,18 @@
     "imdb_id": "tt0405676"
   },
   {
+    "Raw_EPG": "Vsi stari noži",
+    "original_title": "All the Old Knives",
+    "year": 2022,
+    "category": "film, Misterij, Grozljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Janus Metz",
+    "actors": "Goksin Erdemli (Turkish Airlines Stewardess), Kasia Madera (News Reporter #1), Chris Pine (Henry Pelham), Thandiwe Newton (Celia Harrison), Laurence Fishburne (Vick Wallinger), Jonathan Pryce (Bill Compton), Ahd (Leila Maloof), Jonjo O'Neill (Ernst Pul), Abdul Alshareef (Suleiman Abdulwahed)",
+    "imdb_id": "tt3706352"
+  },
+  {
     "Raw_EPG": "Brez pravil",
     "original_title": "All's Fair 1",
     "year": 2025,
@@ -5333,6 +5393,54 @@
     "year": 2012,
     "category": "serija, Komedija, Romanca",
     "season": 1,
+    "episode": 1,
+    "episode_code": "S1E1",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 1",
+    "year": 2012,
+    "category": "serija, Komedija, Romanca",
+    "season": 1,
+    "episode": 2,
+    "episode_code": "S1E2",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 1",
+    "year": 2012,
+    "category": "serija, Komedija, Romanca",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S1E3",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 1",
+    "year": 2012,
+    "category": "serija, Komedija, Romanca",
+    "season": 1,
+    "episode": 4,
+    "episode_code": "S1E4",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 1",
+    "year": 2012,
+    "category": "serija, Komedija, Romanca",
+    "season": 1,
     "episode": 5,
     "episode_code": "S1E5",
     "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
@@ -5873,6 +5981,18 @@
     "year": 2014,
     "category": "serija, Komedija, Romanca",
     "season": 4,
+    "episode": 13,
+    "episode_code": "S4E13",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
     "episode": 14,
     "episode_code": "S4E14",
     "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
@@ -5921,8 +6041,80 @@
     "year": 2014,
     "category": "serija, Komedija, Romanca",
     "season": 4,
+    "episode": 18,
+    "episode_code": "S4E18",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
+    "episode": 19,
+    "episode_code": "S4E19",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
     "episode": 2,
     "episode_code": "S4E2",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
+    "episode": 20,
+    "episode_code": "S4E20",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
+    "episode": 21,
+    "episode_code": "S4E21",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
+    "episode": 22,
+    "episode_code": "S4E22",
+    "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
+    "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
+    "imdb_id": "tt1986770"
+  },
+  {
+    "Raw_EPG": "Krotenje jeze",
+    "original_title": "Anger Management 4",
+    "year": 2014,
+    "category": "serija, Komedija, Romanca",
+    "season": 4,
+    "episode": 23,
+    "episode_code": "S4E23",
     "director": "Andy Cadiff, Gerry Cohen, Shelley Jensen",
     "actors": "Charlie Sheen (Charlie Goodson), Shawnee Smith (Jennifer Goodson), Noureen DeWulf (Lacey), Michael Arden (Patrick), Derek Richardson (Nolan), Barry Corbin (Ed), Daniela Bobadilla (Sam Goodson), Selma Blair (Kate Wales), Brian Austin Green (Sean), Laura Bell Bundy (Dr. Jordan Denby), Laura Bell Bundy (Jessie)",
     "imdb_id": "tt1986770"
@@ -6142,6 +6334,18 @@
     "director": null,
     "actors": null,
     "imdb_id": "tt30816499"
+  },
+  {
+    "Raw_EPG": "Arachnophobia",
+    "original_title": "Arachnophobia",
+    "year": 1990,
+    "category": "film, Komedija, Srhljivka, Grozljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Frank Marshall",
+    "actors": "Jeff Daniels (Dr. Ross Jennings), Julian Sands (Dr. James Atherton), John Goodman (Delbert McClintock), Harley Jane Kozak (Molly Jennings), Stuart Pankin (Sheriff Parsons), Brian McNamara (Chris Collins), Mark L. Taylor (Jerry Manley), Henry Jones (Dr. Sam Metcalf), Peter Jason (Coach Henry Beechwood)",
+    "imdb_id": "tt0099052"
   },
   {
     "Raw_EPG": "Arbitraža",
@@ -7164,6 +7368,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Obalna straža: Leti z mano",
+    "original_title": "Baywatch: Come Fly with Me",
+    "year": 1999,
+    "category": "serija, nanizanka, akcija",
+    "season": 9,
+    "episode": 13,
+    "episode_code": "S09E13",
+    "director": "David Hasselhoff",
+    "actors": "Ed McMahon, Alexis Corjon, Greg Montgomery, Ron Sterk, Chris Fiore, Gena Lee Nolin",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Obalna straža: Sorodni duši, 1. del",
     "original_title": "Baywatch: Coronado Del Soul, Part 1",
     "year": 1994,
@@ -8136,6 +8352,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Obalna straža: Velika modrina",
+    "original_title": "Baywatch: The Big Blue",
+    "year": 1999,
+    "category": "serija, nanizanka, akcija",
+    "season": 9,
+    "episode": 12,
+    "episode_code": "S09E12",
+    "director": "Gregory J. Bonann, Gregory J. Bonann",
+    "actors": "Beau Billingslea, George Lazenby, Kevin Jacobsen, Gregory J. Barnett, Jennifer Campbell, Jennifer Campbell, Gena Lee Nolin",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Obalna straža: Otrok v nas",
     "original_title": "Baywatch: The Child Inside",
     "year": 1993,
@@ -8530,6 +8758,18 @@
     "director": null,
     "actors": null,
     "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Bean",
+    "original_title": "Bean",
+    "year": 1997,
+    "category": "film, Pustolovščina, Komedija, Družina",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Mel Smith",
+    "actors": "Rowan Atkinson (Mr. Bean), Peter MacNicol (David Langley), John Mills (Chairman), Pamela Reed (Alison Langley), Harris Yulin (George Grierson), Burt Reynolds (General Newton), Larry Drake (Elmer), Danny Goldring (Security Buck), Johnny Galecki (Stingo Wheelie)",
+    "imdb_id": "tt0118689"
   },
   {
     "Raw_EPG": "Tabor Medvedji krempelj",
@@ -9653,6 +9893,30 @@
     "year": 2016,
     "category": "serija, Kriminalka, Drama, Misterij",
     "season": 7,
+    "episode": 15,
+    "episode_code": "S7E15",
+    "director": "Robert Duncan McNeill, Karen Gaviola, Bridget Moynahan",
+    "actors": "Donnie Wahlberg (Danny Reagan), Bridget Moynahan (Erin Reagan), Bridget Moynahan (Erin Reagan-Boyle), Will Estes (Jamie Reagan), Len Cariou (Henry Reagan), Tom Selleck (Frank Reagan), Andrew Terraciano (Sean Reagan), Abigail Hawk (Abigail Baker), Abigail Hawk (Det. Abigail Baker), Abigail Hawk (Det. Melissa Baker), Gregory Jbara (Garrett Moore), Marisa Ramirez (Maria Baez)",
+    "imdb_id": "tt1595859"
+  },
+  {
+    "Raw_EPG": "Policijska družina",
+    "original_title": "Blue Bloods 7",
+    "year": 2016,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 7,
+    "episode": 16,
+    "episode_code": "S7E16",
+    "director": "Robert Duncan McNeill, Karen Gaviola, Bridget Moynahan",
+    "actors": "Donnie Wahlberg (Danny Reagan), Bridget Moynahan (Erin Reagan), Bridget Moynahan (Erin Reagan-Boyle), Will Estes (Jamie Reagan), Len Cariou (Henry Reagan), Tom Selleck (Frank Reagan), Andrew Terraciano (Sean Reagan), Abigail Hawk (Abigail Baker), Abigail Hawk (Det. Abigail Baker), Abigail Hawk (Det. Melissa Baker), Gregory Jbara (Garrett Moore), Marisa Ramirez (Maria Baez)",
+    "imdb_id": "tt1595859"
+  },
+  {
+    "Raw_EPG": "Policijska družina",
+    "original_title": "Blue Bloods 7",
+    "year": 2016,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 7,
     "episode": 2,
     "episode_code": "S7E2",
     "director": "Robert Duncan McNeill, Karen Gaviola, Bridget Moynahan",
@@ -10483,6 +10747,30 @@
     "season": 3,
     "episode": 11,
     "episode_code": "S3E11",
+    "director": "John Putch, Sam Hill, Milan Cheylov",
+    "actors": "Dana Delany (Megan Hunt), Jeri Ryan (Kate Murphy), Geoffrey Arend (Ethan Gross), Windell Middlebrooks (Curtis Brumfield), Mary Mouser (Lacey Fleming), John Carroll Lynch (Bud Morris), Nic Bishop (Peter Dunlop), Sonja Sohn (Samantha Baker), Joanna Cassidy (Joan Hunt), Mark Valley (Tommy Sullivan)",
+    "imdb_id": "tt1587669"
+  },
+  {
+    "Raw_EPG": "TELO KOT DOKAZ",
+    "original_title": "Body of Proof: International Season 3",
+    "year": 2013,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 3,
+    "episode": 12,
+    "episode_code": "S3E12",
+    "director": "John Putch, Sam Hill, Milan Cheylov",
+    "actors": "Dana Delany (Megan Hunt), Jeri Ryan (Kate Murphy), Geoffrey Arend (Ethan Gross), Windell Middlebrooks (Curtis Brumfield), Mary Mouser (Lacey Fleming), John Carroll Lynch (Bud Morris), Nic Bishop (Peter Dunlop), Sonja Sohn (Samantha Baker), Joanna Cassidy (Joan Hunt), Mark Valley (Tommy Sullivan)",
+    "imdb_id": "tt1587669"
+  },
+  {
+    "Raw_EPG": "TELO KOT DOKAZ",
+    "original_title": "Body of Proof: International Season 3",
+    "year": 2013,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 3,
+    "episode": 13,
+    "episode_code": "S3E13",
     "director": "John Putch, Sam Hill, Milan Cheylov",
     "actors": "Dana Delany (Megan Hunt), Jeri Ryan (Kate Murphy), Geoffrey Arend (Ethan Gross), Windell Middlebrooks (Curtis Brumfield), Mary Mouser (Lacey Fleming), John Carroll Lynch (Bud Morris), Nic Bishop (Peter Dunlop), Sonja Sohn (Samantha Baker), Joanna Cassidy (Joan Hunt), Mark Valley (Tommy Sullivan)",
     "imdb_id": "tt1587669"
@@ -11621,6 +11909,30 @@
     "year": 2009,
     "category": "serija, Kriminalka, Drama, Misterij",
     "season": 5,
+    "episode": 17,
+    "episode_code": "S5E17",
+    "director": "David Duchovny, Jessica Landaw, Karen Gaviola",
+    "actors": "Emily Deschanel (Temperance Brennan), David Boreanaz (Seeley Booth), Michaela Conlin (Angela Montenegro), TJ Thyne (Jack Hodgins), Tamara Taylor (Camille Saroyan), John Francis Daley (Lance Sweets), Eric Millegan (Zack Addy), John Boyd (James Aubrey), Patricia Belcher (Caroline Julian), Michael Grant Terry (Wendell Bray)",
+    "imdb_id": "tt0460627"
+  },
+  {
+    "Raw_EPG": "Kosti",
+    "original_title": "Bones 5",
+    "year": 2009,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 5,
+    "episode": 18,
+    "episode_code": "S5E18",
+    "director": "David Duchovny, Jessica Landaw, Karen Gaviola",
+    "actors": "Emily Deschanel (Temperance Brennan), David Boreanaz (Seeley Booth), Michaela Conlin (Angela Montenegro), TJ Thyne (Jack Hodgins), Tamara Taylor (Camille Saroyan), John Francis Daley (Lance Sweets), Eric Millegan (Zack Addy), John Boyd (James Aubrey), Patricia Belcher (Caroline Julian), Michael Grant Terry (Wendell Bray)",
+    "imdb_id": "tt0460627"
+  },
+  {
+    "Raw_EPG": "Kosti",
+    "original_title": "Bones 5",
+    "year": 2009,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 5,
     "episode": 2,
     "episode_code": "S5E2",
     "director": "David Duchovny, Jessica Landaw, Karen Gaviola",
@@ -11940,6 +12252,18 @@
     "imdb_id": "tt0103874"
   },
   {
+    "Raw_EPG": "Brandy Melville: Peklenski kult hitre mode",
+    "original_title": "Brandy Hellville & The Cult Of Fast Fashion",
+    "year": 2024,
+    "category": "film, Dokumentarec",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Eva Orner",
+    "actors": null,
+    "imdb_id": "tt31189910"
+  },
+  {
     "Raw_EPG": "Braven",
     "original_title": "Braven",
     "year": 2018,
@@ -11998,6 +12322,18 @@
     "director": "Paul Feig",
     "actors": "Kristen Wiig (Annie), Maya Rudolph (Lillian), Rose Byrne (Helen), Terry Crews (Boot Camp Instructor), Tom Yi (Jewelry Store Couple), Elaine Kao (Jewelry Store Couple), Michael Hitchcock (Don Cholodecki), Kali Hawk (Kahlua), Joe Nunez (Oscar the Security Guard)",
     "imdb_id": "tt1478338"
+  },
+  {
+    "Raw_EPG": "Most v Terabitijo",
+    "original_title": "Bridge to Terabithia",
+    "year": 2007,
+    "category": "film, Drama, Družina, Fantazija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Gabor Csupo",
+    "actors": "Josh Hutcherson (Jess Aarons), AnnaSophia Robb (Leslie Burke), Zooey Deschanel (Ms. Edmunds), Robert Patrick (Jack Aarons), Bailee Madison (May Belle Aarons), Kate Butler (Mary Aarons), Devon Wood (Brenda Aarons), Emma Fenton (Ellie Aarons), Grace Brannigan (Joyce Aarons)",
+    "imdb_id": "tt0398808"
   },
   {
     "Raw_EPG": "Dojenček Bridget Jones",
@@ -12403,6 +12739,42 @@
     "season": 2,
     "episode": 4,
     "episode_code": "S2E4",
+    "director": "Eric Stoltz, Lou Diamond Phillips, Aaron Lipstadt",
+    "actors": "Michael Weatherly (Jason Bull), Geneva Carr (Marissa Morgan), Jaime Lee Kirchner (Danny James), Chris Jackson (Chunk Palmer), Freddy Rodríguez (Benny Colón), MacKenzie Meehan (Taylor Rentzel), Yara Martinez (Isabella Colón), Yara Martinez (Isabella Izzy Colón), Annabelle Attanasio (Cable McCrory), Inna Muratova (TAC Employee), Jazzy Kae (Anna Baker), Jazzy Kae (Anna)",
+    "imdb_id": "tt5827228"
+  },
+  {
+    "Raw_EPG": "Bull",
+    "original_title": "Bull 2",
+    "year": 2017,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 5,
+    "episode_code": "S2E5",
+    "director": "Eric Stoltz, Lou Diamond Phillips, Aaron Lipstadt",
+    "actors": "Michael Weatherly (Jason Bull), Geneva Carr (Marissa Morgan), Jaime Lee Kirchner (Danny James), Chris Jackson (Chunk Palmer), Freddy Rodríguez (Benny Colón), MacKenzie Meehan (Taylor Rentzel), Yara Martinez (Isabella Colón), Yara Martinez (Isabella Izzy Colón), Annabelle Attanasio (Cable McCrory), Inna Muratova (TAC Employee), Jazzy Kae (Anna Baker), Jazzy Kae (Anna)",
+    "imdb_id": "tt5827228"
+  },
+  {
+    "Raw_EPG": "Bull",
+    "original_title": "Bull 2",
+    "year": 2017,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 6,
+    "episode_code": "S2E6",
+    "director": "Eric Stoltz, Lou Diamond Phillips, Aaron Lipstadt",
+    "actors": "Michael Weatherly (Jason Bull), Geneva Carr (Marissa Morgan), Jaime Lee Kirchner (Danny James), Chris Jackson (Chunk Palmer), Freddy Rodríguez (Benny Colón), MacKenzie Meehan (Taylor Rentzel), Yara Martinez (Isabella Colón), Yara Martinez (Isabella Izzy Colón), Annabelle Attanasio (Cable McCrory), Inna Muratova (TAC Employee), Jazzy Kae (Anna Baker), Jazzy Kae (Anna)",
+    "imdb_id": "tt5827228"
+  },
+  {
+    "Raw_EPG": "Bull",
+    "original_title": "Bull 2",
+    "year": 2017,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 7,
+    "episode_code": "S2E7",
     "director": "Eric Stoltz, Lou Diamond Phillips, Aaron Lipstadt",
     "actors": "Michael Weatherly (Jason Bull), Geneva Carr (Marissa Morgan), Jaime Lee Kirchner (Danny James), Chris Jackson (Chunk Palmer), Freddy Rodríguez (Benny Colón), MacKenzie Meehan (Taylor Rentzel), Yara Martinez (Isabella Colón), Yara Martinez (Isabella Izzy Colón), Annabelle Attanasio (Cable McCrory), Inna Muratova (TAC Employee), Jazzy Kae (Anna Baker), Jazzy Kae (Anna)",
     "imdb_id": "tt5827228"
@@ -13363,6 +13735,18 @@
     "season": 2,
     "episode": 2,
     "episode_code": "S2E2",
+    "director": "Jonathan Frakes, Helen Shaver, Karen Gaviola",
+    "actors": "Nathan Fillion (Richard Castle), Nathan Fillion (Joe Flynn), Stana Katic (Kate Beckett), Stana Katic (Vera Mulqueen), Jon Huertas (Javier Esposito), Jon Huertas (Daniel Santos), Jon Huertas (Dempseys Cuban), Seamus Dever (Kevin Ryan), Seamus Dever (Dempseys Irishman), Seamus Dever (Fenton OConnell), Molly C. Quinn (Alexis Castle), Molly C. Quinn (Sally Scofield)",
+    "imdb_id": "tt1219024"
+  },
+  {
+    "Raw_EPG": "Castle",
+    "original_title": "Castle 2",
+    "year": 2010,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 3,
+    "episode_code": "S2E3",
     "director": "Jonathan Frakes, Helen Shaver, Karen Gaviola",
     "actors": "Nathan Fillion (Richard Castle), Nathan Fillion (Joe Flynn), Stana Katic (Kate Beckett), Stana Katic (Vera Mulqueen), Jon Huertas (Javier Esposito), Jon Huertas (Daniel Santos), Jon Huertas (Dempseys Cuban), Seamus Dever (Kevin Ryan), Seamus Dever (Dempseys Irishman), Seamus Dever (Fenton OConnell), Molly C. Quinn (Alexis Castle), Molly C. Quinn (Sally Scofield)",
     "imdb_id": "tt1219024"
@@ -17069,6 +17453,42 @@
     "year": 2021,
     "category": "serija, Drama",
     "season": 7,
+    "episode": 16,
+    "episode_code": "S7E16",
+    "director": "Carl Weathers, Jonathan Brown, Joanna Kerns",
+    "actors": "Oliver Platt (Daniel Charles), Oliver Platt (Dr. Daniel Charles), S. Epatha Merkerson (Sharon Goodwin), Marlyne Barrett (Maggie Lockwood), Lorena Diaz (Nurse Doris), Nick Gehlfuss (Will Halstead), Nick Gehlfuss (Dr. Will Halstead), Brian Tee (Ethan Choi), Torrey DeVitto (Natalie Manning), Torrey DeVitto (Dr. Natalie Manning), Courtney Rioux (Paramedic Courtney), Courtney Rioux (Paramedic #1)",
+    "imdb_id": "tt4655480"
+  },
+  {
+    "Raw_EPG": "Chicaški zdravniki",
+    "original_title": "Chicago Med 7",
+    "year": 2021,
+    "category": "serija, Drama",
+    "season": 7,
+    "episode": 17,
+    "episode_code": "S7E17",
+    "director": "Carl Weathers, Jonathan Brown, Joanna Kerns",
+    "actors": "Oliver Platt (Daniel Charles), Oliver Platt (Dr. Daniel Charles), S. Epatha Merkerson (Sharon Goodwin), Marlyne Barrett (Maggie Lockwood), Lorena Diaz (Nurse Doris), Nick Gehlfuss (Will Halstead), Nick Gehlfuss (Dr. Will Halstead), Brian Tee (Ethan Choi), Torrey DeVitto (Natalie Manning), Torrey DeVitto (Dr. Natalie Manning), Courtney Rioux (Paramedic Courtney), Courtney Rioux (Paramedic #1)",
+    "imdb_id": "tt4655480"
+  },
+  {
+    "Raw_EPG": "Chicaški zdravniki",
+    "original_title": "Chicago Med 7",
+    "year": 2021,
+    "category": "serija, Drama",
+    "season": 7,
+    "episode": 18,
+    "episode_code": "S7E18",
+    "director": "Carl Weathers, Jonathan Brown, Joanna Kerns",
+    "actors": "Oliver Platt (Daniel Charles), Oliver Platt (Dr. Daniel Charles), S. Epatha Merkerson (Sharon Goodwin), Marlyne Barrett (Maggie Lockwood), Lorena Diaz (Nurse Doris), Nick Gehlfuss (Will Halstead), Nick Gehlfuss (Dr. Will Halstead), Brian Tee (Ethan Choi), Torrey DeVitto (Natalie Manning), Torrey DeVitto (Dr. Natalie Manning), Courtney Rioux (Paramedic Courtney), Courtney Rioux (Paramedic #1)",
+    "imdb_id": "tt4655480"
+  },
+  {
+    "Raw_EPG": "Chicaški zdravniki",
+    "original_title": "Chicago Med 7",
+    "year": 2021,
+    "category": "serija, Drama",
+    "season": 7,
     "episode": 2,
     "episode_code": "S7E2",
     "director": "Carl Weathers, Jonathan Brown, Joanna Kerns",
@@ -17659,6 +18079,30 @@
     "season": 12,
     "episode": 15,
     "episode_code": "S12E15",
+    "director": "Alik Sakharov, Karen Gaviola, Eriq La Salle",
+    "actors": "Jason Beghe (Hank Voight), Marina Squerciati (Kim Burgess), Patrick John Flueger (Adam Ruzek), Amy Morton (Trudy Platt), LaRoyce Hawkins (Kevin Atwater), Jesse Lee Soffer (Jay Halstead), Tracy Spiridakos (Hailey Upton), Jon Seda (Antonio Dawson), Elias Koteas (Alvin Olinsky), Benjamin Levy Aguilar (Dante Torres), Benjamin Levy Aguilar (Franco Chavaro), Benjamin Levy Aguilar (Officer Dante Torres)",
+    "imdb_id": "tt2805096"
+  },
+  {
+    "Raw_EPG": "Chicaška policija",
+    "original_title": "Chicago P.D. 12",
+    "year": 2024,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 12,
+    "episode": 16,
+    "episode_code": "S12E16",
+    "director": "Alik Sakharov, Karen Gaviola, Eriq La Salle",
+    "actors": "Jason Beghe (Hank Voight), Marina Squerciati (Kim Burgess), Patrick John Flueger (Adam Ruzek), Amy Morton (Trudy Platt), LaRoyce Hawkins (Kevin Atwater), Jesse Lee Soffer (Jay Halstead), Tracy Spiridakos (Hailey Upton), Jon Seda (Antonio Dawson), Elias Koteas (Alvin Olinsky), Benjamin Levy Aguilar (Dante Torres), Benjamin Levy Aguilar (Franco Chavaro), Benjamin Levy Aguilar (Officer Dante Torres)",
+    "imdb_id": "tt2805096"
+  },
+  {
+    "Raw_EPG": "Chicaška policija",
+    "original_title": "Chicago P.D. 12",
+    "year": 2024,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 12,
+    "episode": 17,
+    "episode_code": "S12E17",
     "director": "Alik Sakharov, Karen Gaviola, Eriq La Salle",
     "actors": "Jason Beghe (Hank Voight), Marina Squerciati (Kim Burgess), Patrick John Flueger (Adam Ruzek), Amy Morton (Trudy Platt), LaRoyce Hawkins (Kevin Atwater), Jesse Lee Soffer (Jay Halstead), Tracy Spiridakos (Hailey Upton), Jon Seda (Antonio Dawson), Elias Koteas (Alvin Olinsky), Benjamin Levy Aguilar (Dante Torres), Benjamin Levy Aguilar (Franco Chavaro), Benjamin Levy Aguilar (Officer Dante Torres)",
     "imdb_id": "tt2805096"
@@ -18864,6 +19308,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Lovci na podeželske hiše: Kanada: Fonthill",
+    "original_title": "Country House Hunters Canada: Fonthill",
+    "year": 2023,
+    "category": "serija, razvedrilni program, resničnostna oddaja",
+    "season": 1,
+    "episode": 18,
+    "episode_code": "S01E18",
+    "director": null,
+    "actors": null,
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Lovci na podeželske hiše: Kanada: High River",
     "original_title": "Country House Hunters Canada: High River",
     "year": 2023,
@@ -18979,6 +19435,18 @@
     "season": 2,
     "episode": 6,
     "episode_code": "S02E06",
+    "director": null,
+    "actors": null,
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Lovci na podeželske hiše: Kanada: Niagara Region",
+    "original_title": "Country House Hunters Canada: Niagara Region",
+    "year": 2023,
+    "category": "serija, razvedrilni program, resničnostna oddaja",
+    "season": 1,
+    "episode": 17,
+    "episode_code": "S01E17",
     "director": null,
     "actors": null,
     "imdb_id": null
@@ -19589,6 +20057,42 @@
     "year": 2016,
     "category": "serija, Kriminalka, Drama, Misterij",
     "season": 12,
+    "episode": 17,
+    "episode_code": "S12E17",
+    "director": "John Badham, Paul Michael Glaser, Joe Mantegna",
+    "actors": "Kirsten Vangsness (Penelope Garcia), A.J. Cook (Jennifer Jareau), Matthew Gray Gubler (Dr. Spencer Reid), Joe Mantegna (David Rossi), Thomas Gibson (Aaron Hotchner), Shemar Moore (Derek Morgan), Paget Brewster (Emily Prentiss), Aisha Tyler (Dr. Tara Lewis), Aisha Tyler (Tara Lewis), Adam Rodriguez (Luke Alvez), Daniel Henney (Matt Simmons)",
+    "imdb_id": "tt0452046"
+  },
+  {
+    "Raw_EPG": "Zločinski um",
+    "original_title": "Criminal Minds 12",
+    "year": 2016,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 12,
+    "episode": 18,
+    "episode_code": "S12E18",
+    "director": "John Badham, Paul Michael Glaser, Joe Mantegna",
+    "actors": "Kirsten Vangsness (Penelope Garcia), A.J. Cook (Jennifer Jareau), Matthew Gray Gubler (Dr. Spencer Reid), Joe Mantegna (David Rossi), Thomas Gibson (Aaron Hotchner), Shemar Moore (Derek Morgan), Paget Brewster (Emily Prentiss), Aisha Tyler (Dr. Tara Lewis), Aisha Tyler (Tara Lewis), Adam Rodriguez (Luke Alvez), Daniel Henney (Matt Simmons)",
+    "imdb_id": "tt0452046"
+  },
+  {
+    "Raw_EPG": "Zločinski um",
+    "original_title": "Criminal Minds 12",
+    "year": 2016,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 12,
+    "episode": 19,
+    "episode_code": "S12E19",
+    "director": "John Badham, Paul Michael Glaser, Joe Mantegna",
+    "actors": "Kirsten Vangsness (Penelope Garcia), A.J. Cook (Jennifer Jareau), Matthew Gray Gubler (Dr. Spencer Reid), Joe Mantegna (David Rossi), Thomas Gibson (Aaron Hotchner), Shemar Moore (Derek Morgan), Paget Brewster (Emily Prentiss), Aisha Tyler (Dr. Tara Lewis), Aisha Tyler (Tara Lewis), Adam Rodriguez (Luke Alvez), Daniel Henney (Matt Simmons)",
+    "imdb_id": "tt0452046"
+  },
+  {
+    "Raw_EPG": "Zločinski um",
+    "original_title": "Criminal Minds 12",
+    "year": 2016,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 12,
     "episode": 2,
     "episode_code": "S12E2",
     "director": "John Badham, Paul Michael Glaser, Joe Mantegna",
@@ -20004,6 +20508,30 @@
     "imdb_id": "tt0247082"
   },
   {
+    "Raw_EPG": "Na kraju zločina",
+    "original_title": "CSI 12",
+    "year": 2011,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 12,
+    "episode": 8,
+    "episode_code": "S12E8",
+    "director": "Quentin Tarantino, William Friedkin, Michael Nankin",
+    "actors": "William Petersen (CSI Dr. Gil Grissom), William Petersen (Gil Grissom), Laurence Fishburne (CSI Dr. Ray Langston), Ted Danson (CSI D.B. Russell), George Eads (CSI Nick Stokes), Eric Szmanda (CSI Greg Sanders), Eric Szmanda (Lab Tech Greg Sanders), Robert David Hall (Chief ME Dr. Al Robbins), Paul Guilfoyle (Captain Jim Brass), Paul Guilfoyle (CSI Jim Brass), Jorja Fox (CSI Sara Sidle), David Berman (Assistant ME David Phillips)",
+    "imdb_id": "tt0247082"
+  },
+  {
+    "Raw_EPG": "Na kraju zločina",
+    "original_title": "CSI 12",
+    "year": 2011,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 12,
+    "episode": 9,
+    "episode_code": "S12E9",
+    "director": "Quentin Tarantino, William Friedkin, Michael Nankin",
+    "actors": "William Petersen (CSI Dr. Gil Grissom), William Petersen (Gil Grissom), Laurence Fishburne (CSI Dr. Ray Langston), Ted Danson (CSI D.B. Russell), George Eads (CSI Nick Stokes), Eric Szmanda (CSI Greg Sanders), Eric Szmanda (Lab Tech Greg Sanders), Robert David Hall (Chief ME Dr. Al Robbins), Paul Guilfoyle (Captain Jim Brass), Paul Guilfoyle (CSI Jim Brass), Jorja Fox (CSI Sara Sidle), David Berman (Assistant ME David Phillips)",
+    "imdb_id": "tt0247082"
+  },
+  {
     "Raw_EPG": "Na kraju zločina: New York",
     "original_title": "CSI: NY 1",
     "year": 2004,
@@ -20359,6 +20887,42 @@
     "season": 2,
     "episode": 15,
     "episode_code": "S2E15",
+    "director": "Emilio Estevez, Joe Dante, David Jackson",
+    "actors": "Gary Sinise (CSI Detective Mac Taylor), Carmine Giovinazzo (CSI Detective Danny Messer), Hill Harper (Sheldon Hawkes), Eddie Cahill (Don Flack), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback), A.J. Buckley (Adam Ross), Melina Kanakaredes (CSI Detective Stella Bonasera), Sela Ward (CSI Detective Jo Danville), Julie McKinnon (AV Lab Tech)",
+    "imdb_id": "tt0395843"
+  },
+  {
+    "Raw_EPG": "Na kraju zločina: New York",
+    "original_title": "CSI: NY 2",
+    "year": 2005,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 16,
+    "episode_code": "S2E16",
+    "director": "Emilio Estevez, Joe Dante, David Jackson",
+    "actors": "Gary Sinise (CSI Detective Mac Taylor), Carmine Giovinazzo (CSI Detective Danny Messer), Hill Harper (Sheldon Hawkes), Eddie Cahill (Don Flack), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback), A.J. Buckley (Adam Ross), Melina Kanakaredes (CSI Detective Stella Bonasera), Sela Ward (CSI Detective Jo Danville), Julie McKinnon (AV Lab Tech)",
+    "imdb_id": "tt0395843"
+  },
+  {
+    "Raw_EPG": "Na kraju zločina: New York",
+    "original_title": "CSI: NY 2",
+    "year": 2005,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 17,
+    "episode_code": "S2E17",
+    "director": "Emilio Estevez, Joe Dante, David Jackson",
+    "actors": "Gary Sinise (CSI Detective Mac Taylor), Carmine Giovinazzo (CSI Detective Danny Messer), Hill Harper (Sheldon Hawkes), Eddie Cahill (Don Flack), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback), A.J. Buckley (Adam Ross), Melina Kanakaredes (CSI Detective Stella Bonasera), Sela Ward (CSI Detective Jo Danville), Julie McKinnon (AV Lab Tech)",
+    "imdb_id": "tt0395843"
+  },
+  {
+    "Raw_EPG": "Na kraju zločina: New York",
+    "original_title": "CSI: NY 2",
+    "year": 2005,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 18,
+    "episode_code": "S2E18",
     "director": "Emilio Estevez, Joe Dante, David Jackson",
     "actors": "Gary Sinise (CSI Detective Mac Taylor), Carmine Giovinazzo (CSI Detective Danny Messer), Hill Harper (Sheldon Hawkes), Eddie Cahill (Don Flack), Anna Belknap (Lindsay Monroe), Robert Joy (Sid Hammerback), A.J. Buckley (Adam Ross), Melina Kanakaredes (CSI Detective Stella Bonasera), Sela Ward (CSI Detective Jo Danville), Julie McKinnon (AV Lab Tech)",
     "imdb_id": "tt0395843"
@@ -20952,6 +21516,18 @@
     "imdb_id": "tt3180090"
   },
   {
+    "Raw_EPG": "Daredevil",
+    "original_title": "Daredevil",
+    "year": 2003,
+    "category": "film, Akcija, Kriminalka, Drama",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Mark Steven Johnson",
+    "actors": "Ben Affleck (Matt Murdock), Ben Affleck (Daredevil), Jennifer Garner (Elektra), Colin Farrell (Bullseye), Michael Clarke Duncan (Kingpin), Michael Clarke Duncan (Fisk), Jon Favreau (Franklin Nelson), Scott Terra (Young Matt), Ellen Pompeo (Karen Page)",
+    "imdb_id": "tt0287978"
+  },
+  {
     "Raw_EPG": "Temne sence",
     "original_title": "Dark Shadows",
     "year": 2012,
@@ -21223,6 +21799,18 @@
     "season": 5,
     "episode": 7,
     "episode_code": "S5E7",
+    "director": "Anne Fassio, Julien Seri, Denis Thybaud",
+    "actors": "Sonia Rolland (Mélissa Sainte-Rose), Valentin Papoudof (Philippe Dorian), Béatrice de la Boulaye (Gaëlle Crivelli), Julien Béramis (Aurélien Charlery), Julien Béramis (Antoine Charlery), Stéphan Wojtowicz (Commissaire Alain Etcheverry), Stéphan Wojtowicz (Commissaire Etcheverry), Stéphan Wojtowicz (Commissaire Alain Etchevery), Antoinette Giret (Chloé), Benjamin Douba-Paris (Lucas), Guillaume Gabriel (Arnaud Fontaine), Guillaume Gabriel (Arnaud)",
+    "imdb_id": "tt10688206"
+  },
+  {
+    "Raw_EPG": "Umori na tropskem otoku",
+    "original_title": "Deadly Tropics 5",
+    "year": 2022,
+    "category": "serija, Kriminalka, Drama",
+    "season": 5,
+    "episode": 8,
+    "episode_code": "S5E8",
     "director": "Anne Fassio, Julien Seri, Denis Thybaud",
     "actors": "Sonia Rolland (Mélissa Sainte-Rose), Valentin Papoudof (Philippe Dorian), Béatrice de la Boulaye (Gaëlle Crivelli), Julien Béramis (Aurélien Charlery), Julien Béramis (Antoine Charlery), Stéphan Wojtowicz (Commissaire Alain Etcheverry), Stéphan Wojtowicz (Commissaire Etcheverry), Stéphan Wojtowicz (Commissaire Alain Etchevery), Antoinette Giret (Chloé), Benjamin Douba-Paris (Lucas), Guillaume Gabriel (Arnaud Fontaine), Guillaume Gabriel (Arnaud)",
     "imdb_id": "tt10688206"
@@ -21694,6 +22282,18 @@
     "director": "Drew Daywalt, Peter Lauer, Austin Reading",
     "actors": "Texas Battle (Officer John John John Johnson), Bryce Johnson (Officer Billy Pierce), Tania Raymonde (Officer Carla Rinaldi), Charlie Sanders (Officer Joe Stubeck), Bryan Callen (Captain Dashell), Caity Lotz (Officer Kirsten Landry), Toby Meuli (Jamie), R.J. Cantu (Rico), Courtney Halverson (Natalie), Azure Parsons (Vamp Nurse), Azure Parsons (Aurora)",
     "imdb_id": "tt1835129"
+  },
+  {
+    "Raw_EPG": "Smrt Iz Globin",
+    "original_title": "Deep Rising",
+    "year": 1998,
+    "category": "film, Akcija, Pustolovščina, Srhljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Stephen Sommers",
+    "actors": "Treat Williams (John Finnegan), Famke Janssen (Trillian St. James), Anthony Heald (Simon Canton), Kevin J. O'Connor (Joey Pantucci), Wes Studi (Hanover), Derrick O'Connor (Captain Atherton), Jason Flemyng (Mulligan), Cliff Curtis (Mamooli), Clifton Powell (Mason)",
+    "imdb_id": "tt0118956"
   },
   {
     "Raw_EPG": "Globoka voda",
@@ -22793,6 +23393,18 @@
     "year": 1997,
     "category": "serija, Komedija, Romanca",
     "season": 1,
+    "episode": 22,
+    "episode_code": "S1E22",
+    "director": "Amanda Bearse, Robby Benson, Thomas Gibson",
+    "actors": "Jenna Elfman (Dharma Finkelstein Montgomery), Thomas Gibson (Greg Montgomery), Joel Murray (Pete Cavanaugh), Mimi Kennedy (Abby ONeil), Alan Rachins (Larry Finkelstein), Mitchell Ryan (Edward Montgomery), Susan Sullivan (Kitty Montgomery), Shae D'lyn (Jane), Helen Greenberg (Marci), Helen Greenberg (Marcie), Helen Greenberg (Carol), Lillian Hurst (Celia)",
+    "imdb_id": "tt0118303"
+  },
+  {
+    "Raw_EPG": "Dharma in Greg",
+    "original_title": "Dharma & Greg 1",
+    "year": 1997,
+    "category": "serija, Komedija, Romanca",
+    "season": 1,
     "episode": 3,
     "episode_code": "S1E3",
     "director": "Amanda Bearse, Robby Benson, Thomas Gibson",
@@ -23808,6 +24420,18 @@
     "imdb_id": "tt34385331"
   },
   {
+    "Raw_EPG": "Stari, Kje Je Moj Avto?",
+    "original_title": "Dude, Where's My Car?",
+    "year": 2000,
+    "category": "film, Komedija, Misterij, Znanstvena fantastika",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Danny Leiner",
+    "actors": "Ashton Kutcher (Jesse), Seann William Scott (Chester), Jennifer Garner (Wanda), Marla Sokoloff (Wilma), Kristy Swanson (Christie Boner), David Herman (Nelson), Hal Sparks (Zoltan), Charlie O'Connell (Tommy), John Toles-Bey (Mr. Pizzacoli)",
+    "imdb_id": "tt0242423"
+  },
+  {
     "Raw_EPG": "Dune: Peščeni planet",
     "original_title": "Dune",
     "year": 2021,
@@ -23854,6 +24478,18 @@
     "director": "Gerry Lively",
     "actors": "James Rawlings, Charlotte Hunter, Yana Titova, John C. Klein, Austin Naulty, Lloyd Pitts, Michael Patrick Rogers, Jonas Talkington, Kaloian Vodenicharov, Adam Sibley, Sara Thomas Easley, Vladimir Kolev",
     "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Stara, spelji se!",
+    "original_title": "Duplex",
+    "year": 2003,
+    "category": "film, Komedija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Danny DeVito",
+    "actors": "Ben Stiller (Alex Rose), Drew Barrymore (Nancy Kendricks), Eileen Essell (Mrs. Connelly), Harvey Fierstein (Kenneth), Justin Theroux (Coop), James Remar (Chick), Robert Wisdom (Officer Dan), Swoosie Kurtz (Jean), Wallace Shawn (Herman)",
+    "imdb_id": "tt0266489"
   },
   {
     "Raw_EPG": "In potem spregledaš",
@@ -23986,6 +24622,18 @@
     "director": "Scarlett Johansson",
     "actors": "June Squibb (Eleanor), Erin Kellyman (Nina), Chiwetel Ejiofor (Roger), Jessica Hecht (Lisa), Rita Zohar (Bessie), Will Price (Max), Lauren Klein (Vera), Stephen Singer (Rabbi Cohen), Beth Goodrich (Broadway Class Singer)",
     "imdb_id": "tt30268321"
+  },
+  {
+    "Raw_EPG": "Elektra",
+    "original_title": "Elektra",
+    "year": 2007,
+    "category": "film, Akcija, Pustolovščina, Kriminalka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Rob Bowman",
+    "actors": "Jennifer Garner (Elektra), Goran Visnjic (Mark), Will Yun Lee (Kirigi), Terence Stamp (Stick), Kirsten Zien (Abby), Cary-Hiroyuki Tagawa (Roshi), Chris Ackerman (Tattoo), Edson T. Ribeiro (Kinkou), Natassia Malthe (Typhoid)",
+    "imdb_id": "tt0357277"
   },
   {
     "Raw_EPG": "Osnove Sherlocka Holmesa",
@@ -26664,6 +27312,150 @@
     "imdb_id": "tt0031282"
   },
   {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 1,
+    "episode_code": "S01E01",
+    "director": "Sam Levinson, Augustine Frizzell",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 2,
+    "episode_code": "S01E02",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S01E03",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 4,
+    "episode_code": "S01E04",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 5,
+    "episode_code": "S01E05",
+    "director": "Jennifer Morrison, Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 6,
+    "episode_code": "S01E06",
+    "director": "Pippa Blanco, Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 7,
+    "episode_code": "S01E07",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2019,
+    "category": "serija, Drama",
+    "season": 1,
+    "episode": 8,
+    "episode_code": "S01E08",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2022,
+    "category": "serija, Drama",
+    "season": 2,
+    "episode": 1,
+    "episode_code": "S02E01",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2022,
+    "category": "serija, Drama",
+    "season": 2,
+    "episode": 2,
+    "episode_code": "S02E02",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2022,
+    "category": "serija, Drama",
+    "season": 2,
+    "episode": 3,
+    "episode_code": "S02E03",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
+    "Raw_EPG": "Evforija",
+    "original_title": "Euphoria",
+    "year": 2022,
+    "category": "serija, Drama",
+    "season": 2,
+    "episode": 4,
+    "episode_code": "S02E04",
+    "director": "Sam Levinson",
+    "actors": "Zendaya (Rue Bennett), Hunter Schafer (Jules Vaughn), Alexa Demie (Maddy Perez), Maude Apatow (Lexi Howard), Sydney Sweeney (Cassie Howard), Jacob Elordi (Nate Jacobs), Angus Cloud (Fezco), Nika King (Leslie Bennett), Nika King (Leslie), Barbie Ferreira (Kat Hernandez), Eric Dane (Cal Jacobs)",
+    "imdb_id": "tt8772296"
+  },
+  {
     "Raw_EPG": "Evforija: Posebna oddaja",
     "original_title": "Euphoria: A Look Back",
     "year": 2026,
@@ -27607,6 +28399,78 @@
     "season": 4,
     "episode": 13,
     "episode_code": "S4E13",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 14,
+    "episode_code": "S4E14",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 15,
+    "episode_code": "S4E15",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 16,
+    "episode_code": "S4E16",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 17,
+    "episode_code": "S4E17",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 18,
+    "episode_code": "S4E18",
+    "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
+    "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
+    "imdb_id": "tt0115167"
+  },
+  {
+    "Raw_EPG": "Raymonda imajo vsi radi",
+    "original_title": "Everybody Loves Raymond 4",
+    "year": 1999,
+    "category": "serija, Komedija",
+    "season": 4,
+    "episode": 19,
+    "episode_code": "S4E19",
     "director": "Paul Lazarus, Andy Ackerman, Rod Daniel",
     "actors": "Ray Romano (Ray Barone), Patricia Heaton (Debra Barone), Brad Garrett (Robert Barone), Doris Roberts (Marie Barone), Peter Boyle (Frank Barone), Madylin Sweeten (Ally Barone), Sawyer Sweeten (Geoffrey Barone), Sullivan Sweeten (Michael Barone), Monica Horan (Amy MacDougall), Monica Horan (Amy Barone), Andy Kindler (Andy)",
     "imdb_id": "tt0115167"
@@ -29045,6 +29909,18 @@
     "year": 2023,
     "category": "serija, Kriminalka, Dokumentarec",
     "season": 1,
+    "episode": 10,
+    "episode_code": "S1E10",
+    "director": "Ian Macmillan, Elad Winkler, Marshall Jay Kaplan",
+    "actors": "Brianna Acevedo (Bar Patron)",
+    "imdb_id": "tt21340132"
+  },
+  {
+    "Raw_EPG": "Pravi FBI",
+    "original_title": "FBI True 1",
+    "year": 2023,
+    "category": "serija, Kriminalka, Dokumentarec",
+    "season": 1,
     "episode": 2,
     "episode_code": "S1E2",
     "director": "Ian Macmillan, Elad Winkler, Marshall Jay Kaplan",
@@ -29119,6 +29995,18 @@
     "season": 1,
     "episode": 8,
     "episode_code": "S1E8",
+    "director": "Ian Macmillan, Elad Winkler, Marshall Jay Kaplan",
+    "actors": "Brianna Acevedo (Bar Patron)",
+    "imdb_id": "tt21340132"
+  },
+  {
+    "Raw_EPG": "Pravi FBI",
+    "original_title": "FBI True 1",
+    "year": 2023,
+    "category": "serija, Kriminalka, Dokumentarec",
+    "season": 1,
+    "episode": 9,
+    "episode_code": "S1E9",
     "director": "Ian Macmillan, Elad Winkler, Marshall Jay Kaplan",
     "actors": "Brianna Acevedo (Bar Patron)",
     "imdb_id": "tt21340132"
@@ -30178,6 +31066,18 @@
     "director": "Rick Roman Waugh",
     "actors": "Stephen Dorff (Wade Porter), Marisol Nichols (Laura Porter), Vincent Miller (Michael Porter), Anne Archer (Maggie), Larnell Stovall (Viper), Val Kilmer (John Smith), Sam Shepard (Gordon), Johnny Lewis (Snowman), Harold Perrineau (Lt. Jackson)",
     "imdb_id": "tt1117385"
+  },
+  {
+    "Raw_EPG": "Ferrari: Dirka v nesmrtnost",
+    "original_title": "Ferrari: Race to Immortality",
+    "year": 2017,
+    "category": "film, Dokumentarec, Šport",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Daryl Goodrich",
+    "actors": null,
+    "imdb_id": "tt6622186"
   },
   {
     "Raw_EPG": "Polje izgubljenih čevljev",
@@ -31299,6 +32199,18 @@
     "Raw_EPG": "Fred Dinenage: Zbirka umorov",
     "original_title": "Fred Dinenage: Murder Casebook",
     "year": 2011,
+    "category": "nanizanka, dokumentarni",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Jenni Day",
+    "actors": null,
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Fred Dinenage: Zbirka umorov",
+    "original_title": "Fred Dinenage: Murder Casebook",
+    "year": 2013,
     "category": "nanizanka, dokumentarni",
     "season": null,
     "episode": null,
@@ -33120,6 +34032,18 @@
     "imdb_id": "tt11379026"
   },
   {
+    "Raw_EPG": "Duhovi",
+    "original_title": "Ghosts 3",
+    "year": 2024,
+    "category": "serija, Komedija, Fantazija",
+    "season": 3,
+    "episode": 8,
+    "episode_code": "S3E8",
+    "director": "Richie Keen, Rebecca Asher, Pete Chatmon",
+    "actors": "Rose McIver (Samantha), Utkarsh Ambudkar (Jay Arondekar), Brandon Scott Jones (Isaac Higgintoot), Danielle Pinnock (Alberta Haynes), Richie Moriarty (Pete Martino), Asher Grodman (Trevor Lefkowitz), Rebecca Wisocky (Hetty Woodstone), Román Zaragoza (Sasappis), Devan Chandler Long (Thorfinn), Sheila Carrasco (Flower)",
+    "imdb_id": "tt11379026"
+  },
+  {
     "Raw_EPG": "Čudež v pekarni",
     "original_title": "Gingerbread Miracle",
     "year": 2021,
@@ -33655,6 +34579,18 @@
     "season": 3,
     "episode": 1,
     "episode_code": "S3E1",
+    "director": "Andrew McCarthy, Kyra Sedgwick, Lee Rose",
+    "actors": "Jane Fonda (Grace Hanson), Lily Tomlin (Frankie Bergstein), Sam Waterston (Sol Bergstein), Martin Sheen (Robert Hanson), Brooklyn Decker (Mallory Hanson), June Diane Raphael (Brianna Hanson), Ethan Embry (Coyote Bergstein), Baron Vaughn (Nwabudike Bergstein), Peter Cambor (Barry), Tim Bagley (Peter)",
+    "imdb_id": "tt3609352"
+  },
+  {
+    "Raw_EPG": "Grace in Frankie",
+    "original_title": "Grace and Frankie 3",
+    "year": 2017,
+    "category": "serija, Komedija, Drama",
+    "season": 3,
+    "episode": 2,
+    "episode_code": "S3E2",
     "director": "Andrew McCarthy, Kyra Sedgwick, Lee Rose",
     "actors": "Jane Fonda (Grace Hanson), Lily Tomlin (Frankie Bergstein), Sam Waterston (Sol Bergstein), Martin Sheen (Robert Hanson), Brooklyn Decker (Mallory Hanson), June Diane Raphael (Brianna Hanson), Ethan Embry (Coyote Bergstein), Baron Vaughn (Nwabudike Bergstein), Peter Cambor (Barry), Tim Bagley (Peter)",
     "imdb_id": "tt3609352"
@@ -37236,6 +38172,18 @@
     "imdb_id": "tt8522168"
   },
   {
+    "Raw_EPG": "Hailey Dean: 2 + 2 = umor",
+    "original_title": "Hailey Dean Mystery: 2 + 2 = Murder",
+    "year": 2017,
+    "category": "film, Kriminalka, Drama, Misterij",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Michael Robison",
+    "actors": "Kellie Martin (Hailey Dean), Giacomo Baessato (Danny Morgan), Viv Leacock (Fincher Garland), Emily Holmes (Sabrina Butler), Matthew MacCaull (Jonas McClellan), Lucia Walters (Det. Charlene Montgomery), Andrew Airlie (Chad Becker), Chad Lowe (Clyde Bennett), Keith MacKechnie (Norman Sacks)",
+    "imdb_id": "tt7946586"
+  },
+  {
     "Raw_EPG": "Hailey Dean: Morilski zmenki",
     "original_title": "Hailey Dean Mystery: Dating is Murder",
     "year": 2017,
@@ -37637,8 +38585,44 @@
     "year": 2013,
     "category": "serija, Akcija, Pustolovščina, Komedija",
     "season": 4,
+    "episode": 5,
+    "episode_code": "S4E5",
+    "director": "Peter Weller, Joe Dante, Carl Weathers",
+    "actors": "Alex O'Loughlin (Steve McGarrett), Scott Caan (Danny Williams), Scott Caan (Young Milton), Taylor Wily (Kamekona), Daniel Dae Kim (Chin Ho Kelly), Grace Park (Kono Kalakaua), Chi McBride (Lou Grover), Dennis Chun (Sgt. Duke Lukela), Masi Oka (Max Bergman), Jorge Garcia (Jerry Ortega), Ian Anthony Dale (Adam Noshimuri), Ian Anthony Dale (Earl Blackstone)",
+    "imdb_id": "tt1600194"
+  },
+  {
+    "Raw_EPG": "Hawaii Five-0",
+    "original_title": "Hawaii Five-0 4",
+    "year": 2013,
+    "category": "serija, Akcija, Pustolovščina, Komedija",
+    "season": 4,
     "episode": 6,
     "episode_code": "S4E6",
+    "director": "Peter Weller, Joe Dante, Carl Weathers",
+    "actors": "Alex O'Loughlin (Steve McGarrett), Scott Caan (Danny Williams), Scott Caan (Young Milton), Taylor Wily (Kamekona), Daniel Dae Kim (Chin Ho Kelly), Grace Park (Kono Kalakaua), Chi McBride (Lou Grover), Dennis Chun (Sgt. Duke Lukela), Masi Oka (Max Bergman), Jorge Garcia (Jerry Ortega), Ian Anthony Dale (Adam Noshimuri), Ian Anthony Dale (Earl Blackstone)",
+    "imdb_id": "tt1600194"
+  },
+  {
+    "Raw_EPG": "Hawaii Five-0",
+    "original_title": "Hawaii Five-0 4",
+    "year": 2013,
+    "category": "serija, Akcija, Pustolovščina, Komedija",
+    "season": 4,
+    "episode": 7,
+    "episode_code": "S4E7",
+    "director": "Peter Weller, Joe Dante, Carl Weathers",
+    "actors": "Alex O'Loughlin (Steve McGarrett), Scott Caan (Danny Williams), Scott Caan (Young Milton), Taylor Wily (Kamekona), Daniel Dae Kim (Chin Ho Kelly), Grace Park (Kono Kalakaua), Chi McBride (Lou Grover), Dennis Chun (Sgt. Duke Lukela), Masi Oka (Max Bergman), Jorge Garcia (Jerry Ortega), Ian Anthony Dale (Adam Noshimuri), Ian Anthony Dale (Earl Blackstone)",
+    "imdb_id": "tt1600194"
+  },
+  {
+    "Raw_EPG": "Hawaii Five-0",
+    "original_title": "Hawaii Five-0 4",
+    "year": 2013,
+    "category": "serija, Akcija, Pustolovščina, Komedija",
+    "season": 4,
+    "episode": 8,
+    "episode_code": "S4E8",
     "director": "Peter Weller, Joe Dante, Carl Weathers",
     "actors": "Alex O'Loughlin (Steve McGarrett), Scott Caan (Danny Williams), Scott Caan (Young Milton), Taylor Wily (Kamekona), Daniel Dae Kim (Chin Ho Kelly), Grace Park (Kono Kalakaua), Chi McBride (Lou Grover), Dennis Chun (Sgt. Duke Lukela), Masi Oka (Max Bergman), Jorge Garcia (Jerry Ortega), Ian Anthony Dale (Adam Noshimuri), Ian Anthony Dale (Earl Blackstone)",
     "imdb_id": "tt1600194"
@@ -38052,6 +39036,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Heartland: Boljši dnevi",
+    "original_title": "Heartland: Better Days",
+    "year": 2014,
+    "category": "serija, nanizanka, drama",
+    "season": 7,
+    "episode": 11,
+    "episode_code": "S07E11",
+    "director": "Stephen Reynolds",
+    "actors": "Vinessa Antoine, Kerry James, Jade Hassouné, Katharine Crane",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Heartland: Peklena milja",
     "original_title": "Heartland: Beyond Hell's Half Mile",
     "year": 2011,
@@ -38217,6 +39213,18 @@
     "episode_code": "S02E15",
     "director": "Dean Bennett, D.Bennett, John Fawcett, Stefan Scaini, Grant Harvey",
     "actors": "Jessica Amlee, Kerry James, Cindy Busby, Wanda Cannon, Tatiana Maslany, Anna Ferguson, Judith Buchan, Rick Ash",
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Heartland: Tema in svetloba",
+    "original_title": "Heartland: Darkness and Light",
+    "year": 2014,
+    "category": "serija, nanizanka, drama",
+    "season": 7,
+    "episode": 10,
+    "episode_code": "S07E10",
+    "director": "Dean Bennett, Dean Bennett, Dean Bennett, Dean Bennett, Dean Bennett, David Frazee",
+    "actors": "Kerry James, Jade Hassouné, David Lawrence Brown, David Lawrence Brown, Valerie Planche, Bridget Ogundipe, Shaun Benson, Katharine Crane, Jordan, Jordan, Kiera, Kiera",
     "imdb_id": null
   },
   {
@@ -38421,6 +39429,18 @@
     "episode_code": "S04E01",
     "director": "Grant Harvey, Grant Harvey, Grant Harvey, Grant Harvey",
     "actors": "Jessica Steen, Kerry James, Wanda Cannon, Greta Onieogou, Emma Lahana, Greg Calderone, Greg Calderone, Dean Barrett",
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Heartland: Ribolov",
+    "original_title": "Heartland: Hotshot",
+    "year": 2013,
+    "category": "serija, nanizanka, drama",
+    "season": 7,
+    "episode": 8,
+    "episode_code": "S07E08",
+    "director": "Chris Potter, Chris Potter, David Frazee",
+    "actors": "Alisha Newton, Laara Sadiq, Vinessa Antoine, Kerry James, Madison Cheeatow, Jordan Habart, Kiera Habart",
     "imdb_id": null
   },
   {
@@ -39033,6 +40053,18 @@
     "episode_code": "S02E16",
     "director": "Dean Bennett, D.Bennett, John Fawcett, Stefan Scaini, Grant Harvey",
     "actors": "Jessica Amlee, Kerry James, Cindy Busby, Tatiana Maslany, Wanda Cannon, John Wildman, David Lereaney, Gabriel Hogan, Tom Carey, Bob Dyck, Lisa Langlois",
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Heartland: Izmuzljiva sreča",
+    "original_title": "Heartland: There But for Fortune",
+    "year": 2013,
+    "category": "serija, nanizanka, drama",
+    "season": 7,
+    "episode": 9,
+    "episode_code": "S07E09",
+    "director": "Dean Bennett, Dean Bennett, Dean Bennett, Dean Bennett, Dean Bennett, David Frazee",
+    "actors": "Shaun Benson, Vinessa Antoine, Kerry James, Jade Hassouné, Carrie-Lynn Neales, Jordan Habart, Kiera Habart",
     "imdb_id": null
   },
   {
@@ -40992,6 +42024,18 @@
     "imdb_id": "tt0439073"
   },
   {
+    "Raw_EPG": "Hollywood: Na snemanju",
+    "original_title": "Hollywood On Set",
+    "year": 2027,
+    "category": "serija, Novice",
+    "season": 24,
+    "episode": 1,
+    "episode_code": "S24E01",
+    "director": null,
+    "actors": "Angela Valley (Narrator), Michelle Blenker (Narrator), Michelle Blenker (Self - Narrator), Janett Hermosillo (Narrator), Janett Hermosillo (Narration), Ann-Marie Lariccia (Narrator)",
+    "imdb_id": "tt0439073"
+  },
+  {
     "Raw_EPG": "Hollywood's Best Film Directors",
     "original_title": "Hollywood's Best Film Directors",
     "year": 2009,
@@ -42317,6 +43361,66 @@
     "year": 2005,
     "category": "serija, Komedija, Drama, Romanca",
     "season": 1,
+    "episode": 10,
+    "episode_code": "S1E10",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 11,
+    "episode_code": "S1E11",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 12,
+    "episode_code": "S1E12",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 13,
+    "episode_code": "S1E13",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 14,
+    "episode_code": "S1E14",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
     "episode": 2,
     "episode_code": "S1E2",
     "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
@@ -42391,6 +43495,18 @@
     "season": 1,
     "episode": 8,
     "episode_code": "S1E8",
+    "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
+    "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
+    "imdb_id": "tt0460649"
+  },
+  {
+    "Raw_EPG": "KAKO SEM SPOZNAL VAJINO MAMO",
+    "original_title": "How I Met Your Mother 1",
+    "year": 2005,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 9,
+    "episode_code": "S1E9",
     "director": "Neil Patrick Harris, Pamela Fryman, Rob Greenberg",
     "actors": "Josh Radnor (Ted Mosby), Jason Segel (Marshall Eriksen), Cobie Smulders (Robin Scherbatsky), Neil Patrick Harris (Barney Stinson), Alyson Hannigan (Lily Aldrin), Lyndsy Fonseca (Daughter), David Henrie (Son), Cristin Milioti (Tracy McConnell), Cristin Milioti (The Girl with the Yellow Umbrella), Marshall Manesh (Ranjit), Joe Nieves (Carl)",
     "imdb_id": "tt0460649"
@@ -42643,6 +43759,18 @@
     "season": 5,
     "episode": 3,
     "episode_code": "S5E3",
+    "director": "Jean-Christophe Delpias, Djibril Glissant, Laurent Tuel",
+    "actors": "Audrey Fleurot (Morgane Alvaro), Mehdi Nebbou (Adam Karadec), Marie Denarnaud (Céline Hazan), Bérangère McNeese (Daphné Forestier), Cypriane Gardin (Théa), Bruno Sanches (Gilles Vandraud), Noé Vandevoorde (Eliott), Cédric Chevalme (Ludovic Mullier), Cédric Chevalme (Ludovic Mulier), Christopher Bayemi (Docteur Bonnemain), Rufus (Henri)",
+    "imdb_id": "tt14060708"
+  },
+  {
+    "Raw_EPG": "HIP - Visok intelektualni potencial",
+    "original_title": "Hpi: Haut Potentiel Intellectuel 5",
+    "year": 2024,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 5,
+    "episode": 4,
+    "episode_code": "S5E4",
     "director": "Jean-Christophe Delpias, Djibril Glissant, Laurent Tuel",
     "actors": "Audrey Fleurot (Morgane Alvaro), Mehdi Nebbou (Adam Karadec), Marie Denarnaud (Céline Hazan), Bérangère McNeese (Daphné Forestier), Cypriane Gardin (Théa), Bruno Sanches (Gilles Vandraud), Noé Vandevoorde (Eliott), Cédric Chevalme (Ludovic Mullier), Cédric Chevalme (Ludovic Mulier), Christopher Bayemi (Docteur Bonnemain), Rufus (Henri)",
     "imdb_id": "tt14060708"
@@ -43507,6 +44635,18 @@
     "season": 1,
     "episode": 10,
     "episode_code": "S1E10",
+    "director": "Janis Rattenni, Thomas Roth, Dagmar Seume",
+    "actors": "Pasquale Aleardi (Georges Dupin), Pasquale Aleardi (Kommissar Georges Dupin), Jan Georg Schütte (Inspektor Thierry Kadeg), Jan Georg Schütte (Thierry Kadeg), Annika Blendl (Nolwenn), Christina Hecke (Claire Lannoy), Christina Hecke (Claire Dupin), Franziska Wulf (Nolwenn), Ludwig Blochberger (Riwal), Ludwig Blochberger (Inspektor Riwal), Gisa Flake (Nevou), Gisa Flake (Gendarmin Nevou)",
+    "imdb_id": "tt8613776"
+  },
+  {
+    "Raw_EPG": "Komisar Dupin",
+    "original_title": "Inspector Dupin 1",
+    "year": 2014,
+    "category": "serija, Kriminalka, Drama, Misterij",
+    "season": 1,
+    "episode": 11,
+    "episode_code": "S1E11",
     "director": "Janis Rattenni, Thomas Roth, Dagmar Seume",
     "actors": "Pasquale Aleardi (Georges Dupin), Pasquale Aleardi (Kommissar Georges Dupin), Jan Georg Schütte (Inspektor Thierry Kadeg), Jan Georg Schütte (Thierry Kadeg), Annika Blendl (Nolwenn), Christina Hecke (Claire Lannoy), Christina Hecke (Claire Dupin), Franziska Wulf (Nolwenn), Ludwig Blochberger (Riwal), Ludwig Blochberger (Inspektor Riwal), Gisa Flake (Nevou), Gisa Flake (Gendarmin Nevou)",
     "imdb_id": "tt8613776"
@@ -44832,6 +45972,18 @@
     "imdb_id": "tt0431420"
   },
   {
+    "Raw_EPG": "Jesse Stone: Na tankem ledu",
+    "original_title": "Jesse Stone: Thin Ice",
+    "year": 2009,
+    "category": "film, Kriminalka, Drama, Misterij",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Robert Harmon",
+    "actors": "Tom Selleck (Jesse Stone), Kathy Baker (Rose Gammon), Kohl Sudduth (Luther Suitcase Simpson), Leslie Hope (Sidney Greenstreet), Stephen McHattie (Captain Healy), William Sadler (Gino Fish), Jessica Hecht (Stephanie Morton), Joanna Miles (Mrs. Steinberg), Fulvio Cecere (Teddy Leaf)",
+    "imdb_id": "tt1064884"
+  },
+  {
     "Raw_EPG": "Jezusova revolucija",
     "original_title": "Jesus Revolution",
     "year": 2023,
@@ -44926,6 +46078,18 @@
     "director": "Robert N. Bradbury",
     "actors": "John Wayne (John Higgins), Lucile Browne (Bess Mathews), LeRoy Mason (Joe Dickson), Fern Emmett (Aunt Martha Hubbard), George 'Gabby' Hayes (Sheriff Ed Williams), Jay Wilsey (Blackie Martin), John Ince (Blacksmith Bob), Henry Roquemore (Square Dance Caller), Jack Duffy (Jake Abernathy)",
     "imdb_id": "tt0027087"
+  },
+  {
+    "Raw_EPG": "John Wayne Gold Strike River",
+    "original_title": "John Wayne Gold Strike River",
+    "year": 1934,
+    "category": "film, Akcija, Pustolovščina, Drama",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Robert N. Bradbury",
+    "actors": "John Wayne (Jerry Mason), Barbara Sheldon (Betty Benson), George 'Gabby' Hayes (Jake Benson), Lloyd Whitlock (Harris), Yakima Canutt (Joe Cole), Eddie Parker (Al Miller), Gordon De Main (Banker Williams), Earl Dwire (Sheriff Miller), Phil Dunham (Judge McGill)",
+    "imdb_id": "tt0025440"
   },
   {
     "Raw_EPG": "John Wayne Guns along the Trail",
@@ -45610,6 +46774,18 @@
     "director": "Judd Apatow",
     "actors": "Seth Rogen (Ben Stone), Katherine Heigl (Alison Scott), Paul Rudd (Pete), Leslie Mann (Debbie), Jason Segel (Jason), Jay Baruchel (Jay), Jonah Hill (Jonah), Martin Starr (Martin), Charlyne Yi (Jodi)",
     "imdb_id": "tt0478311"
+  },
+  {
+    "Raw_EPG": "Vedeti",
+    "original_title": "Knowing",
+    "year": 2009,
+    "category": "film, Misterij, Znanstvena fantastika, Grozljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Alex Proyas",
+    "actors": "Nicolas Cage (John Koestler), Chandler Canterbury (Caleb Koestler), Rose Byrne (Diana), Lara Robinson (Abby), Lara Robinson (Lucinda), D.G. Maloney (The Stranger), Nadia Townsend (Grace), Alan Hopgood (Reverend Koestler), Adrienne Pickering (Allison)",
+    "imdb_id": "tt0448011"
   },
   {
     "Raw_EPG": "Babica",
@@ -48996,6 +50172,18 @@
     "imdb_id": "tt12197698"
   },
   {
+    "Raw_EPG": "Zadoščenje: Odrešitev",
+    "original_title": "Leverage: Redemption 3",
+    "year": 2025,
+    "category": "serija, Kriminalka, Misterij, Grozljivka",
+    "season": 3,
+    "episode": 7,
+    "episode_code": "S3E7",
+    "director": "Jonathan Frakes, Noah Wyle, Dean Devlin",
+    "actors": "Gina Bellman (Sophie Devereaux), Christian Kane (Eliot Spencer), Beth Riesgraf (Parker), Aleyse Shannon (Breanna Casey), Noah Wyle (Harry Wilson), Aldis Hodge (Alec Hardison), Lucy Taylor (Alexandra Bligh), Andrea Navedo (Maria Shipp), Alexandra Park (Astrid Pickford), Alexandra Park (Inspector Astrid Pickford), Auden Wyle (Becky Wilson)",
+    "imdb_id": "tt12197698"
+  },
+  {
     "Raw_EPG": "Osvoboditev",
     "original_title": "Liberation",
     "year": 2023,
@@ -49675,6 +50863,18 @@
     "season": 1,
     "episode": 20,
     "episode_code": "S1E20",
+    "director": "Stephen Semel, Tucker Gates, Daniel Attias",
+    "actors": "Jorge Garcia (Hugo Hurley Reyes), Josh Holloway (James Sawyer Ford), Yunjin Kim (Sun-Hwa Kwon), Evangeline Lilly (Kate Austen), Terry O'Quinn (John Locke), Terry O'Quinn (Man in Black), Naveen Andrews (Sayid Jarrah), Matthew Fox (Dr. Jack Shephard), Daniel Dae Kim (Jin-Soo Kwon), Emilie de Ravin (Claire Littleton), Michael Emerson (Ben Linus), Michael Emerson (Henry Gale)",
+    "imdb_id": "tt0411008"
+  },
+  {
+    "Raw_EPG": "Skrivnostni otok",
+    "original_title": "Lost 1",
+    "year": 2004,
+    "category": "serija, Pustolovščina, Drama, Fantazija",
+    "season": 1,
+    "episode": 21,
+    "episode_code": "S1E21",
     "director": "Stephen Semel, Tucker Gates, Daniel Attias",
     "actors": "Jorge Garcia (Hugo Hurley Reyes), Josh Holloway (James Sawyer Ford), Yunjin Kim (Sun-Hwa Kwon), Evangeline Lilly (Kate Austen), Terry O'Quinn (John Locke), Terry O'Quinn (Man in Black), Naveen Andrews (Sayid Jarrah), Matthew Fox (Dr. Jack Shephard), Daniel Dae Kim (Jin-Soo Kwon), Emilie de Ravin (Claire Littleton), Michael Emerson (Ben Linus), Michael Emerson (Henry Gale)",
     "imdb_id": "tt0411008"
@@ -50575,6 +51775,30 @@
     "season": 5,
     "episode": 7,
     "episode_code": "S5E7",
+    "director": null,
+    "actors": "Anna Silk (Bo Dennis), Anna Silk (Dyson Thornwood), Kris Holden-Ried (Dyson Thornwood), Kris Holden-Ried (Nosyd), Zoie Palmer (Lauren Lewis), Zoie Palmer (Amber), Zoie Palmer (Flora Blooms), Rick Howland (Fitzpatrick Trick McCorrigan), Ksenia Solo (Kenzi Malikov), Ksenia Solo (Angel), Ksenia Solo (Inari), K.C. Collins (William Hale Santiago)",
+    "imdb_id": "tt1429449"
+  },
+  {
+    "Raw_EPG": "Izgubljeno dekle",
+    "original_title": "Lost Girl",
+    "year": 2015,
+    "category": "serija, Akcija, Drama, Fantazija",
+    "season": 5,
+    "episode": 8,
+    "episode_code": "S5E8",
+    "director": null,
+    "actors": "Anna Silk (Bo Dennis), Anna Silk (Dyson Thornwood), Kris Holden-Ried (Dyson Thornwood), Kris Holden-Ried (Nosyd), Zoie Palmer (Lauren Lewis), Zoie Palmer (Amber), Zoie Palmer (Flora Blooms), Rick Howland (Fitzpatrick Trick McCorrigan), Ksenia Solo (Kenzi Malikov), Ksenia Solo (Angel), Ksenia Solo (Inari), K.C. Collins (William Hale Santiago)",
+    "imdb_id": "tt1429449"
+  },
+  {
+    "Raw_EPG": "Izgubljeno dekle",
+    "original_title": "Lost Girl",
+    "year": 2015,
+    "category": "serija, Akcija, Drama, Fantazija",
+    "season": 5,
+    "episode": 9,
+    "episode_code": "S5E9",
     "director": null,
     "actors": "Anna Silk (Bo Dennis), Anna Silk (Dyson Thornwood), Kris Holden-Ried (Dyson Thornwood), Kris Holden-Ried (Nosyd), Zoie Palmer (Lauren Lewis), Zoie Palmer (Amber), Zoie Palmer (Flora Blooms), Rick Howland (Fitzpatrick Trick McCorrigan), Ksenia Solo (Kenzi Malikov), Ksenia Solo (Angel), Ksenia Solo (Inari), K.C. Collins (William Hale Santiago)",
     "imdb_id": "tt1429449"
@@ -52308,6 +53532,18 @@
     "imdb_id": "tt0063255"
   },
   {
+    "Raw_EPG": "Madagaskar",
+    "original_title": "Madagascar",
+    "year": 2005,
+    "category": "film, Pustolovščina, Animacija, Komedija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Eric Darnell, Tom McGrath",
+    "actors": "Chris Rock (Marty), Ben Stiller (Alex), David Schwimmer (Melman), Jada Pinkett Smith (Gloria), Sacha Baron Cohen (Julien), Cedric The Entertainer (Maurice), Andy Richter (Mort), Tom McGrath (Skipper), Tom McGrath (Fossa)",
+    "imdb_id": "tt0351283"
+  },
+  {
     "Raw_EPG": "Made For Each Other",
     "original_title": "Made For Each Other",
     "year": 1939,
@@ -53189,6 +54425,18 @@
     "year": 2002,
     "category": "serija, Komedija, Drama, Družina",
     "season": 3,
+    "episode": 10,
+    "episode_code": "S3E10",
+    "director": "Jamie Babbit, Linwood Boomer, Matthew Carlson",
+    "actors": "Frankie Muniz (Malcolm), Bryan Cranston (Hal), Justin Berfield (Reese), Erik Per Sullivan (Dewey), Christopher Masterson (Francis), Jane Kaczmarek (Lois), Craig Lamar Traylor (Stevie Kenarban), David Anthony Higgins (Craig Feldspar), James Rodriguez (Jamie), James Rodriguez (Parenting Class Baby), Lukas Rodriguez (Jamie), Lukas Rodriguez (Parenting Class Baby)",
+    "imdb_id": "tt0212671"
+  },
+  {
+    "Raw_EPG": "Glavca",
+    "original_title": "Malcolm in The Middle 3",
+    "year": 2002,
+    "category": "serija, Komedija, Drama, Družina",
+    "season": 3,
     "episode": 2,
     "episode_code": "S3E2",
     "director": "Jamie Babbit, Linwood Boomer, Matthew Carlson",
@@ -53263,6 +54511,18 @@
     "season": 3,
     "episode": 8,
     "episode_code": "S3E8",
+    "director": "Jamie Babbit, Linwood Boomer, Matthew Carlson",
+    "actors": "Frankie Muniz (Malcolm), Bryan Cranston (Hal), Justin Berfield (Reese), Erik Per Sullivan (Dewey), Christopher Masterson (Francis), Jane Kaczmarek (Lois), Craig Lamar Traylor (Stevie Kenarban), David Anthony Higgins (Craig Feldspar), James Rodriguez (Jamie), James Rodriguez (Parenting Class Baby), Lukas Rodriguez (Jamie), Lukas Rodriguez (Parenting Class Baby)",
+    "imdb_id": "tt0212671"
+  },
+  {
+    "Raw_EPG": "Glavca",
+    "original_title": "Malcolm in The Middle 3",
+    "year": 2002,
+    "category": "serija, Komedija, Drama, Družina",
+    "season": 3,
+    "episode": 9,
+    "episode_code": "S3E9",
     "director": "Jamie Babbit, Linwood Boomer, Matthew Carlson",
     "actors": "Frankie Muniz (Malcolm), Bryan Cranston (Hal), Justin Berfield (Reese), Erik Per Sullivan (Dewey), Christopher Masterson (Francis), Jane Kaczmarek (Lois), Craig Lamar Traylor (Stevie Kenarban), David Anthony Higgins (Craig Feldspar), James Rodriguez (Jamie), James Rodriguez (Parenting Class Baby), Lukas Rodriguez (Jamie), Lukas Rodriguez (Parenting Class Baby)",
     "imdb_id": "tt0212671"
@@ -56148,6 +57408,18 @@
     "imdb_id": "tt26591147"
   },
   {
+    "Raw_EPG": "Matlock",
+    "original_title": "Matlock 2",
+    "year": 2025,
+    "category": "serija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 3,
+    "episode_code": "S2E3",
+    "director": "Helen Shaver, Tessa Blake, Hanelle M. Culpepper",
+    "actors": "Kathy Bates (Madeline Matlock), Skye P. Marshall (Olympia Lawrence), Jason Ritter (Julian Markston), Leah Lewis (Sarah Franklin), Leah Lewis (Sarah Yang), Sam Anderson (Edwin Kingston), Sam Anderson (Edwin), Aaron Harris (Alfie Kingston), David Del Rio (Billy Martinez), David Del Rio (Billy), Beau Bridges (Howard Senior Markston), Beau Bridges (Senior)",
+    "imdb_id": "tt26591147"
+  },
+  {
     "Raw_EPG": "Max",
     "original_title": "Max",
     "year": 2015,
@@ -57166,6 +58438,30 @@
     "director": null,
     "actors": "John Hurt (The Dragon), Colin Morgan (Merlin), Bradley James (Arthur), Richard Wilson (Gaius), Angel Coulby (Gwen), Katie McGrath (Morgana), Anthony Head (Uther Pendragon), Rupert Young (Sir Leon), Eoin Macken (Sir Gwaine), Eoin Macken (Gwaine), Tom Hopper (Sir Percival)",
     "imdb_id": "tt1199099"
+  },
+  {
+    "Raw_EPG": "Merlinov Vajenec",
+    "original_title": "Merlin's Apprentice",
+    "year": 2006,
+    "category": "serija, Pustolovščina, Fantazija",
+    "season": null,
+    "episode": null,
+    "episode_code": "sezona 1, epizoda 1",
+    "director": "David Wu",
+    "actors": "John Reardon (Jack), Sam Neill (Merlin), Miranda Richardson (Lady of the Lake), Meghan Ory (Brianna), Christopher Jacot (Graham), Garwin Sanford (Weston), Mackenzie Gray (One-Eye), Tegan Moss (Yvonne), Connor Stanhope (Young Arthur), David Nykl (Briannas Father)",
+    "imdb_id": "tt0463826"
+  },
+  {
+    "Raw_EPG": "Merlinov Vajenec",
+    "original_title": "Merlin's Apprentice",
+    "year": 2006,
+    "category": "serija, Pustolovščina, Fantazija",
+    "season": null,
+    "episode": null,
+    "episode_code": "sezona 1, epizoda 2",
+    "director": "David Wu",
+    "actors": "John Reardon (Jack), Sam Neill (Merlin), Miranda Richardson (Lady of the Lake), Meghan Ory (Brianna), Christopher Jacot (Graham), Garwin Sanford (Weston), Mackenzie Gray (One-Eye), Tegan Moss (Yvonne), Connor Stanhope (Young Arthur), David Nykl (Briannas Father)",
+    "imdb_id": "tt0463826"
   },
   {
     "Raw_EPG": "Božič na Madagaskarju",
@@ -58812,6 +60108,18 @@
     "imdb_id": "tt0030473"
   },
   {
+    "Raw_EPG": "Beanove počitnice",
+    "original_title": "Mr. Bean's Holiday",
+    "year": 2007,
+    "category": "film, Komedija, Družina",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Steve Bendelack",
+    "actors": "Rowan Atkinson (Mr. Bean), Willem Dafoe (Carson Clay), Steve Pemberton (Vicar), Lily Atkinson (Lily at the Stereo), Preston Nyman (Boy with Train), Sharlit Deyzac (Buffet Attendant), Francois Touch (Busker Accordion), Emma de Caunes (Sabine), Arsène Mosca (Traffic Controller)",
+    "imdb_id": "tt0453451"
+  },
+  {
     "Raw_EPG": "Gospod Bones",
     "original_title": "Mr. Bones",
     "year": 2001,
@@ -58894,6 +60202,18 @@
     "director": "Johann G. Louis",
     "actors": "Geneviève Brunet, Pierre Sourdive, Sylvie Loffreda",
     "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Gospa Harris gre v Pariz",
+    "original_title": "MRS. Harris Goes To Paris",
+    "year": 2022,
+    "category": "film, Komedija, Drama",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Anthony Fabian",
+    "actors": "Lesley Manville (Ada Harris), Isabelle Huppert (Claudine Colbert), Lambert Wilson (Marquis de Chassagne), Alba Baptista (Natasha), Lucas Bravo (André Fauvel), Ellen Thomas (Violet Butterfield), Rose Williams (Pamela Penrose), Jason Isaacs (Archie), Anna Chancellor (Lady Dant)",
+    "imdb_id": "tt5151570"
   },
   {
     "Raw_EPG": "Umor na hišem pragu: Zmenek s smrtjo",
@@ -60780,6 +62100,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Preiskovalci na delu: NCIS: Zasidrani",
+    "original_title": "NCIS: Naval Criminal Investigative Service: Docked",
+    "year": 2021,
+    "category": "serija, nanizanka, akcija",
+    "season": 19,
+    "episode": 7,
+    "episode_code": "S19E07",
+    "director": "Michael Zinberg, Michael Zinberg",
+    "actors": "Gary Cole, Margo Harshman, Gilbert Glenn Brown, Chris Agos, Tom Yi, Ziah Colon, Adam Hollick, Patricia Richardson, Mark Harmon",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Preiskovalci na delu: NCIS: Soočenje z neznanim",
     "original_title": "NCIS: Naval Criminal Investigative Service: Face the Strange",
     "year": 2021,
@@ -60825,6 +62157,18 @@
     "episode_code": "S19E02",
     "director": "Terrence O'Hara, Terrence O'Hara",
     "actors": "Rocky Carroll, Jason Wiles, John Hensley, Emily Berry, Joe Spano, Pam Dawber, Gary Cole, Jaxy Boyd, Nohely Quiroz",
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Preiskovalci na delu: NCIS: Mirovnik",
+    "original_title": "NCIS: Naval Criminal Investigative Service: Peacekeeper",
+    "year": 2021,
+    "category": "serija, nanizanka, akcija",
+    "season": 19,
+    "episode": 8,
+    "episode_code": "S19E08",
+    "director": "Rocky Carroll, Rocky Carroll, Michael Zinberg, Michael Zinberg",
+    "actors": "Gary Cole, Ginifer King, Grace Lynn Kung, Don Swayze, Scott Mosenson, Patrick Malone, Rio Mangini, Chuck Filipov, Anzu Lawson, Jason Wiles, Mark Harmon",
     "imdb_id": null
   },
   {
@@ -61356,6 +62700,18 @@
     "imdb_id": "tt38977387"
   },
   {
+    "Raw_EPG": "Nič Ni Izgubljeno",
+    "original_title": "Nothing to Lose",
+    "year": 1997,
+    "category": "film, Akcija, Pustolovščina, Komedija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Steve Oedekerk",
+    "actors": "Martin Lawrence (Terrance Paul Davidson), Tim Robbins (Nick Beam), John C. McGinley (Davis Rig Lanlow), Giancarlo Esposito (Charlie Dunt), Kelly Preston (Ann Beam), Michael McKean (Phillip P.B Barrow), Rebecca Gayheart (Danielle), Susan Barnes (Delores), Irma P. Hall (Bertha Mama Davidson)",
+    "imdb_id": "tt0119807"
+  },
+  {
     "Raw_EPG": "Notting Hill",
     "original_title": "Notting Hill",
     "year": 1999,
@@ -61668,6 +63024,18 @@
     "imdb_id": "tt1483013"
   },
   {
+    "Raw_EPG": "V svojem ritmu",
+    "original_title": "Offbeat Counsel 1",
+    "year": 2025,
+    "category": "serija, Komedija, Drama",
+    "season": 1,
+    "episode": 1,
+    "episode_code": "S1E1",
+    "director": "Maxime Pistorio, Benjamin Viré",
+    "actors": "Myriem Akheddiou (Giulia), Amine Hamidou (Lykoz), Stéphanie Van Vyve (Sophie), Baptiste Sornin (Antoine), Freddy Sicx (Guy), Sisi Mbemba (LilHeat), Léna Dalem (Nova), Marie Kremer (Dolorès), Hamza Essalouh (Jason), Nicolas Gob (Louis)",
+    "imdb_id": "tt36842143"
+  },
+  {
     "Raw_EPG": "Kako dobiti nogo",
     "original_title": "Office Space",
     "year": 1999,
@@ -61750,6 +63118,18 @@
     "director": "Daniel Minahan",
     "actors": "Jacob Elordi (Julius), Daisy Edgar-Jones (Muriel), Will Poulter (Lee), Jason Kravits (Wayne), Dan Martin (Eddie), Andrew Keenan-Bolger (Rosie), Dwayne Grady (Race Cashier #1), Chad Coe (Glen), Boone Platt (Roy)",
     "imdb_id": "tt15042300"
+  },
+  {
+    "Raw_EPG": "Na cesti",
+    "original_title": "On The Road",
+    "year": 2012,
+    "category": "film, Pustolovščina, Drama, Romanca",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Walter Salles",
+    "actors": "Sam Riley (Sal Paradise), Sam Riley (Jack Kerouac), Garrett Hedlund (Dean Moriarty), Garrett Hedlund (Neal Cassady), Kristen Stewart (Marylou), Kristen Stewart (LuAnne Henderson), Amy Adams (Jane), Amy Adams (Joan Vollmer), Tom Sturridge (Carlo Marx)",
+    "imdb_id": "tt0337692"
   },
   {
     "Raw_EPG": "Nekoč so bile božične želje",
@@ -63516,6 +64896,18 @@
     "imdb_id": "tt2120120"
   },
   {
+    "Raw_EPG": "Planet opic",
+    "original_title": "Planet Of The Apes",
+    "year": 2001,
+    "category": "film, Akcija, Pustolovščina, Znanstvena fantastika",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Tim Burton",
+    "actors": "Mark Wahlberg (Captain Leo Davidson), Helena Bonham Carter (Ari), Tim Roth (Thade), Michael Clarke Duncan (Attar), Paul Giamatti (Limbo), Estella Warren (Daena), Cary-Hiroyuki Tagawa (Krull), David Warner (Senator Sandar), Kris Kristofferson (Karubi)",
+    "imdb_id": "tt0133152"
+  },
+  {
     "Raw_EPG": "Umazana igra",
     "original_title": "Play Dirty",
     "year": 2025,
@@ -63924,6 +65316,18 @@
     "imdb_id": "tt5722298"
   },
   {
+    "Raw_EPG": "Detektivski par",
+    "original_title": "Private Eyes 2",
+    "year": 2017,
+    "category": "serija, Komedija, Kriminalka, Drama",
+    "season": 2,
+    "episode": 6,
+    "episode_code": "S2E6",
+    "director": "Jason Priestley, Lee Rose, Jill Carter",
+    "actors": "Jason Priestley (Matt Shade), Cindy Sampson (Angie Everett), Barry Flatman (Don Shade), Jordyn Negri (Jules Shade), Samantha Wan (Zoe Chow), Ennis Esmer (Kurtis Mazhari), Ruth Goodwin (Danica Powers), Jonny Gray (Liam Benson), Nicole de Boer (Becca DOrsay), Clé Bennett (Derek Nolan)",
+    "imdb_id": "tt5722298"
+  },
+  {
     "Raw_EPG": "Privilegirani",
     "original_title": "Privileges",
     "year": 2026,
@@ -64006,6 +65410,18 @@
     "director": "Julio Torres",
     "actors": "Julio Torres (Alejandro), Tilda Swinton (Elizabeth), RZA (Bobby), Isabella Rossellini (Narrator), Catalina Saavedra (Dolores), James Scully (Bingham), Laith Nakli (Khalil), Spike Einbinder (Spray), Logan J. Alarcon-Poucel (Young Alejandro)",
     "imdb_id": "tt15078804"
+  },
+  {
+    "Raw_EPG": "Prometeja",
+    "original_title": "Prométhée",
+    "year": 2022,
+    "category": "serija, Drama, Fantazija",
+    "season": 1,
+    "episode": 1,
+    "episode_code": "S1E1",
+    "director": null,
+    "actors": "Camille Lou (Elise Kirvin), Odile Vuillemin (Marie Clairmont), Marie-Josée Croze (Caroline Lasset), Thomas Jouannet (Charles Lasset), Fantine Harduin (Prométhée), Aymeric Fougeron (Hugo Lasset), Samy Seghir (Elias Amrani), Margot Heckmann (Vanessa Kirvin), Salomé Diénis Meulien (Sophie Guerrin), Anthony Goffi (William Clairmont)",
+    "imdb_id": "tt23951546"
   },
   {
     "Raw_EPG": "Šund",
@@ -67704,6 +69120,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Specialci: Padli",
+    "original_title": "S.W.A.T.: Fallen",
+    "year": 2019,
+    "category": "serija, nanizanka, akcija",
+    "season": 2,
+    "episode": 15,
+    "episode_code": "S02E15",
+    "director": "Guy Ferland, Guy Ferland, Aaron Rahsaan, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas",
+    "actors": "David Lim, Patrick St. Esprit, Patrick St. Esprit, Patrick St. Esprit, Jay Harrington, Bre Blair, Lou Ferrigno Jr., David Rees Snell, Alimi Ballard, Eddie Shin, Joseph Raymond Lucero, John Vargas, Derrick L. McMillon, Karissa Lee Staples, Samira Izadi",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Specialci: Družinski človek",
     "original_title": "S.W.A.T.: Family Man",
     "year": 2024,
@@ -67896,6 +69324,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Specialci: Jack",
+    "original_title": "S.W.A.T.: Jack",
+    "year": 2019,
+    "category": "serija, nanizanka, akcija",
+    "season": 2,
+    "episode": 17,
+    "episode_code": "S02E17",
+    "director": "Larry Teng, Larry Teng, Larry Teng, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas",
+    "actors": "David Lim, Patrick St. Esprit, Patrick St. Esprit, Patrick St. Esprit, Jay Harrington, Lou Ferrigno Jr., Deshae Frost, Dylan Arnold, David Meunier, Tess Lina, Christine Horn, Debbie Allen, Peter Onorati, Chris Jai Alex, René Ashton",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Specialci: Korejsko",
     "original_title": "S.W.A.T.: K-Town",
     "year": 2018,
@@ -68052,6 +69492,18 @@
     "imdb_id": null
   },
   {
+    "Raw_EPG": "Specialci: Ponos",
+    "original_title": "S.W.A.T.: Pride",
+    "year": 2019,
+    "category": "serija, nanizanka, akcija",
+    "season": 2,
+    "episode": 16,
+    "episode_code": "S02E16",
+    "director": "Nina Lopez-Corrado, Nina Lopez-Corrado, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas",
+    "actors": "David Lim, Patrick St. Esprit, Patrick St. Esprit, Patrick St. Esprit, Jay Harrington, Bre Blair, Jim Meskimen, Sterling Beaumon, Nicki Micheaux, Candice Ramirez, Deniz Akdeniz, Bess Armstrong, David Meunier, Dan Bauer, Zylan Brooks",
+    "imdb_id": null
+  },
+  {
     "Raw_EPG": "Specialci: Skrajno",
     "original_title": "S.W.A.T.: Radical",
     "year": 2017,
@@ -68145,6 +69597,18 @@
     "episode_code": "S01E19",
     "director": "Douglas Aarniokoski, Douglas Aarniokoski",
     "actors": "Peter Onorati, David Lim, Jay Harrington, Sherilyn Fenn, Lou Ferrigno Jr., Anya Monzikova, Andrew Borba, Zackary Arthur, Tatiana Carr, Alexander Chernyshev, Cengiz Dervis, Gichi Gamba, Miraj Grbić, Samuel Evan Horowitz, Samuel Evan Horowitz",
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Specialci: Rezerva",
+    "original_title": "S.W.A.T.: The B-Team",
+    "year": 2019,
+    "category": "serija, nanizanka, akcija",
+    "season": 2,
+    "episode": 14,
+    "episode_code": "S02E14",
+    "director": "Maja Vrvilo, Maja Vrvilo, Maja Vrvilo, Aaron Rahsaan, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas, Aaron Rahsaan Thomas",
+    "actors": "David Lim, Patrick St. Esprit, Patrick St. Esprit, Patrick St. Esprit, Jay Harrington, Lou Ferrigno Jr., Tricia Helfer, David Rees Snell, Melanie Minichino, Eric Dickerson, James Harrison Jr., Willie McGinest, Soji Arai, Michael Sasaki, Hira Ambrosino",
     "imdb_id": null
   },
   {
@@ -70349,6 +71813,54 @@
     "year": 2016,
     "category": "serija, Akcija, Kriminalka, Drama",
     "season": 3,
+    "episode": 10,
+    "episode_code": "S3E10",
+    "director": "LeVar Burton, Gary Fleder, Jace Alexander",
+    "actors": "Elyes Gabel (Walter OBrien), Katharine McPhee (Paige Dineen), Eddie Kaye Thomas (Toby Curtis), Jadyn Wong (Happy Quinn), Ari Stidham (Sylvester Dodd), Robert Patrick (Cabe Gallo), Riley B. Smith (Ralph Dineen), Scott Porter (Tim Armstrong), Kevin Weisman (Ray Spiewack), Tina Majorino (Florence)",
+    "imdb_id": "tt3514324"
+  },
+  {
+    "Raw_EPG": "Škorpijon",
+    "original_title": "Scorpion 3",
+    "year": 2016,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 3,
+    "episode": 11,
+    "episode_code": "S3E11",
+    "director": "LeVar Burton, Gary Fleder, Jace Alexander",
+    "actors": "Elyes Gabel (Walter OBrien), Katharine McPhee (Paige Dineen), Eddie Kaye Thomas (Toby Curtis), Jadyn Wong (Happy Quinn), Ari Stidham (Sylvester Dodd), Robert Patrick (Cabe Gallo), Riley B. Smith (Ralph Dineen), Scott Porter (Tim Armstrong), Kevin Weisman (Ray Spiewack), Tina Majorino (Florence)",
+    "imdb_id": "tt3514324"
+  },
+  {
+    "Raw_EPG": "Škorpijon",
+    "original_title": "Scorpion 3",
+    "year": 2016,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 3,
+    "episode": 12,
+    "episode_code": "S3E12",
+    "director": "LeVar Burton, Gary Fleder, Jace Alexander",
+    "actors": "Elyes Gabel (Walter OBrien), Katharine McPhee (Paige Dineen), Eddie Kaye Thomas (Toby Curtis), Jadyn Wong (Happy Quinn), Ari Stidham (Sylvester Dodd), Robert Patrick (Cabe Gallo), Riley B. Smith (Ralph Dineen), Scott Porter (Tim Armstrong), Kevin Weisman (Ray Spiewack), Tina Majorino (Florence)",
+    "imdb_id": "tt3514324"
+  },
+  {
+    "Raw_EPG": "Škorpijon",
+    "original_title": "Scorpion 3",
+    "year": 2016,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 3,
+    "episode": 13,
+    "episode_code": "S3E13",
+    "director": "LeVar Burton, Gary Fleder, Jace Alexander",
+    "actors": "Elyes Gabel (Walter OBrien), Katharine McPhee (Paige Dineen), Eddie Kaye Thomas (Toby Curtis), Jadyn Wong (Happy Quinn), Ari Stidham (Sylvester Dodd), Robert Patrick (Cabe Gallo), Riley B. Smith (Ralph Dineen), Scott Porter (Tim Armstrong), Kevin Weisman (Ray Spiewack), Tina Majorino (Florence)",
+    "imdb_id": "tt3514324"
+  },
+  {
+    "Raw_EPG": "Škorpijon",
+    "original_title": "Scorpion 3",
+    "year": 2016,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 3,
     "episode": 2,
     "episode_code": "S3E2",
     "director": "LeVar Burton, Gary Fleder, Jace Alexander",
@@ -71470,6 +72982,18 @@
     "director": "Raman Hui, Chris Miller",
     "actors": "Mike Myers (Shrek), Cameron Diaz (Princess Fiona), Eddie Murphy (Donkey), Antonio Banderas (Puss in Boots), Julie Andrews (Queen), John Cleese (King), Rupert Everett (Prince Charming), Eric Idle (Merlin), Justin Timberlake (Artie)",
     "imdb_id": "tt0413267"
+  },
+  {
+    "Raw_EPG": "Blažena noč",
+    "original_title": "Silent Night",
+    "year": 2021,
+    "category": "film, Komedija, Drama, Srhljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Camille Griffin",
+    "actors": "Keira Knightley (Nell), Matthew Goode (Simon), Roman Griffin Davis (Art), Annabelle Wallis (Sandra), Lily-Rose Depp (Sophie), Sope Dirisu (James), Kirby Howell-Baptiste (Alex), Lucy Punch (Bella), Rufus Jones (Tony)",
+    "imdb_id": "tt11628854"
   },
   {
     "Raw_EPG": "Silver On The Sage",
@@ -73133,6 +74657,18 @@
     "year": 2018,
     "category": "serija, Akcija, Drama, Romanca",
     "season": 2,
+    "episode": 10,
+    "episode_code": "S2E10",
+    "director": "Karen Gaviola, Paris Barclay, Mary Lou Belli",
+    "actors": "Jaina Lee Ortiz (Andy Herrera), Jaina Lee Ortiz (Captain Andy Herrera), Jason George (Dr. Ben Warren), Jason George (Ben Warren), Barrett Doss (Victoria Hughes), Jay Hayden (Travis Montgomery), Danielle Savre (Maya Bishop), Grey Damon (Jack Gibson), Boris Kodjoe (Robert Sullivan), Stefania Spampinato (Dr. Carina DeLuca), Okieriete Onaodowan (Dean Miller), Carlos Miranda (Theo Ruiz)",
+    "imdb_id": "tt7053188"
+  },
+  {
+    "Raw_EPG": "Postaja 19",
+    "original_title": "Station 19 2",
+    "year": 2018,
+    "category": "serija, Akcija, Drama, Romanca",
+    "season": 2,
     "episode": 2,
     "episode_code": "S2E2",
     "director": "Karen Gaviola, Paris Barclay, Mary Lou Belli",
@@ -73207,6 +74743,18 @@
     "season": 2,
     "episode": 8,
     "episode_code": "S2E8",
+    "director": "Karen Gaviola, Paris Barclay, Mary Lou Belli",
+    "actors": "Jaina Lee Ortiz (Andy Herrera), Jaina Lee Ortiz (Captain Andy Herrera), Jason George (Dr. Ben Warren), Jason George (Ben Warren), Barrett Doss (Victoria Hughes), Jay Hayden (Travis Montgomery), Danielle Savre (Maya Bishop), Grey Damon (Jack Gibson), Boris Kodjoe (Robert Sullivan), Stefania Spampinato (Dr. Carina DeLuca), Okieriete Onaodowan (Dean Miller), Carlos Miranda (Theo Ruiz)",
+    "imdb_id": "tt7053188"
+  },
+  {
+    "Raw_EPG": "Postaja 19",
+    "original_title": "Station 19 2",
+    "year": 2018,
+    "category": "serija, Akcija, Drama, Romanca",
+    "season": 2,
+    "episode": 9,
+    "episode_code": "S2E9",
     "director": "Karen Gaviola, Paris Barclay, Mary Lou Belli",
     "actors": "Jaina Lee Ortiz (Andy Herrera), Jaina Lee Ortiz (Captain Andy Herrera), Jason George (Dr. Ben Warren), Jason George (Ben Warren), Barrett Doss (Victoria Hughes), Jay Hayden (Travis Montgomery), Danielle Savre (Maya Bishop), Grey Damon (Jack Gibson), Boris Kodjoe (Robert Sullivan), Stefania Spampinato (Dr. Carina DeLuca), Okieriete Onaodowan (Dean Miller), Carlos Miranda (Theo Ruiz)",
     "imdb_id": "tt7053188"
@@ -73882,6 +75430,18 @@
     "director": "Bryan Singer",
     "actors": "Brandon Routh (Clark Kent), Brandon Routh (Superman), Kevin Spacey (Lex Luthor), Kate Bosworth (Lois Lane), James Marsden (Richard White), Parker Posey (Kitty Kowalski), Frank Langella (Perry White), Sam Huntington (Jimmy Olsen), Eva Marie Saint (Martha Kent)",
     "imdb_id": "tt0348150"
+  },
+  {
+    "Raw_EPG": "Divji valovi",
+    "original_title": "Surf's Up",
+    "year": 2007,
+    "category": "film, Pustolovščina, Animacija, Komedija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Ash Brannon, Chris Buck",
+    "actors": "Shia LaBeouf (Cody Maverick), Zooey Deschanel (Lani Aliikai), Jon Heder (Chicken Joe), Jeff Bridges (Zeke Big Z Topanga), Jeff Bridges (Geek), James Woods (Reggie Belafonte), Diedrich Bader (Tank The Shredder Evans), Mario Cantone (Mikey Abromowitz), Kelly Slater (Kelly)",
+    "imdb_id": "tt0423294"
   },
   {
     "Raw_EPG": "Zlo med zidovi",
@@ -74914,6 +76474,18 @@
     "director": null,
     "actors": null,
     "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Ninja želve",
+    "original_title": "Teenage Mutant Ninja Turtles (2014)",
+    "year": 2014,
+    "category": "film, Akcija, Pustolovščina, Animacija",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Jonathan Liebesman",
+    "actors": "Megan Fox (April ONeil), Will Arnett (Vern Fenwick), William Fichtner (Eric Sacks), Noel Fisher (Michelangelo), Alan Ritchson (Raphael), Pete Ploszek (Leonardo), Johnny Knoxville (Leonardo), Jeremy Howard (Donatello), Danny Woodburn (Splinter)",
+    "imdb_id": "tt1291150"
   },
   {
     "Raw_EPG": "Terminator 2: Sodni dan",
@@ -77209,6 +78781,42 @@
   },
   {
     "Raw_EPG": "Veliki pokovci",
+    "original_title": "The Big Bang Theory",
+    "year": 2013,
+    "category": "serija, Komedija, Romanca",
+    "season": 7,
+    "episode": 4,
+    "episode_code": "S07E04",
+    "director": "Mark Cendrowski",
+    "actors": "Johnny Galecki (Leonard Hofstadter), Jim Parsons (Sheldon Cooper), Kaley Cuoco (Penny), Kaley Cuoco (Penny Hofstadter), Simon Helberg (Howard Wolowitz), Kunal Nayyar (Raj Koothrappali), Melissa Rauch (Bernadette Rostenkowski), Mayim Bialik (Amy Farrah Fowler), Kevin Sussman (Stuart Bloom), Carol Ann Susi (Debbie Wolowitz), John Ross Bowie (Barry Kripke)",
+    "imdb_id": "tt0898266"
+  },
+  {
+    "Raw_EPG": "Veliki pokovci",
+    "original_title": "The Big Bang Theory",
+    "year": 2013,
+    "category": "serija, Komedija, Romanca",
+    "season": 7,
+    "episode": 5,
+    "episode_code": "S07E05",
+    "director": "Mark Cendrowski",
+    "actors": "Johnny Galecki (Leonard Hofstadter), Jim Parsons (Sheldon Cooper), Kaley Cuoco (Penny), Kaley Cuoco (Penny Hofstadter), Simon Helberg (Howard Wolowitz), Kunal Nayyar (Raj Koothrappali), Melissa Rauch (Bernadette Rostenkowski), Mayim Bialik (Amy Farrah Fowler), Kevin Sussman (Stuart Bloom), Carol Ann Susi (Debbie Wolowitz), John Ross Bowie (Barry Kripke)",
+    "imdb_id": "tt0898266"
+  },
+  {
+    "Raw_EPG": "Veliki pokovci",
+    "original_title": "The Big Bang Theory",
+    "year": 2013,
+    "category": "serija, Komedija, Romanca",
+    "season": 7,
+    "episode": 6,
+    "episode_code": "S07E06",
+    "director": "Mark Cendrowski",
+    "actors": "Johnny Galecki (Leonard Hofstadter), Jim Parsons (Sheldon Cooper), Kaley Cuoco (Penny), Kaley Cuoco (Penny Hofstadter), Simon Helberg (Howard Wolowitz), Kunal Nayyar (Raj Koothrappali), Melissa Rauch (Bernadette Rostenkowski), Mayim Bialik (Amy Farrah Fowler), Kevin Sussman (Stuart Bloom), Carol Ann Susi (Debbie Wolowitz), John Ross Bowie (Barry Kripke)",
+    "imdb_id": "tt0898266"
+  },
+  {
+    "Raw_EPG": "Veliki pokovci",
     "original_title": "The Big Bang Theory 10",
     "year": 2016,
     "category": "serija, Komedija, Romanca",
@@ -78958,6 +80566,30 @@
     "director": "Sid Bennett",
     "actors": "Richard Dillane (Jonathan Marchant), Peter Brooke (Charlie Rutherford), Matt Kane (Luke Marchant), Natasha Loring (Liz Draper), Stephen Jennings (Dave Moore), Andre Weideman (Pete Van Aarde), Abena Ayivor (Amara), Sivu Nobongoza (Etienne)",
     "imdb_id": "tt1907779"
+  },
+  {
+    "Raw_EPG": "Diplomatki",
+    "original_title": "The Diplomat 1",
+    "year": 2022,
+    "category": "serija, Drama, Grozljivka",
+    "season": 1,
+    "episode": 2,
+    "episode_code": "S1E2",
+    "director": "Jill Robertson, Jennie Paddon",
+    "actors": "Sophie Rundle (Laura Simmonds), Steven Cree (Sam Henderson), Philipp Boos (Fabian Hartmann), Serena Manteghi (Alba Ortiz), Dylan Brady (Carl Hyndley), Isak Férriz (Inspector Castells), Danny Sapani (Colin Sutherland), Ladi Emeruwa (Tom), Laia Costa (Mariona Cabell), Eubha Akilade (Amy Callaghan)",
+    "imdb_id": "tt17001504"
+  },
+  {
+    "Raw_EPG": "Diplomatki",
+    "original_title": "The Diplomat 1",
+    "year": 2022,
+    "category": "serija, Drama, Grozljivka",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S1E3",
+    "director": "Jill Robertson, Jennie Paddon",
+    "actors": "Sophie Rundle (Laura Simmonds), Steven Cree (Sam Henderson), Philipp Boos (Fabian Hartmann), Serena Manteghi (Alba Ortiz), Dylan Brady (Carl Hyndley), Isak Férriz (Inspector Castells), Danny Sapani (Colin Sutherland), Ladi Emeruwa (Tom), Laia Costa (Mariona Cabell), Eubha Akilade (Amy Callaghan)",
+    "imdb_id": "tt17001504"
   },
   {
     "Raw_EPG": "Božanska Sarah Bernhardt",
@@ -81396,6 +83028,18 @@
     "imdb_id": "tt16288838"
   },
   {
+    "Raw_EPG": "Nedoumljivo",
+    "original_title": "The Irrational 2",
+    "year": 2024,
+    "category": "serija, Drama, Grozljivka",
+    "season": 2,
+    "episode": 8,
+    "episode_code": "S2E8",
+    "director": "Jon Huertas, Doug Aarniokoski, Jeffrey W. Byrd",
+    "actors": "Jesse L. Martin (Alec Mercer), Maahra Hill (Marisa Clark), Maahra Hill (Agent Marisa Clark), Travina Springer (Kylie Mercer), Travina Springer (Kylie), Molly Kunz (Phoebe Duncan), Molly Kunz (Phoebe), Arash DeMaxi (Rizwan Asadi), Arash DeMaxi (Rizwan), Karen David (Rose Dinshaw), Max Lloyd-Jones (Simon Wylton), Garfield Wilson (Agent Quinn)",
+    "imdb_id": "tt16288838"
+  },
+  {
     "Raw_EPG": "Italijanska misija",
     "original_title": "The Italian Job",
     "year": 2003,
@@ -81583,6 +83227,18 @@
     "season": 1,
     "episode": 3,
     "episode_code": "S01E03",
+    "director": "Matthew Gordon",
+    "actors": null,
+    "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Morilec v nas",
+    "original_title": "The Killer Within: Charles Cullen - Killing For Kindness",
+    "year": 2021,
+    "category": "serija, nanizanka, dokumentarni",
+    "season": 1,
+    "episode": 5,
+    "episode_code": "S01E05",
     "director": "Matthew Gordon",
     "actors": null,
     "imdb_id": null
@@ -83136,6 +84792,126 @@
     "imdb_id": "tt0379889"
   },
   {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 1,
+    "episode_code": "S01E01",
+    "director": "Greg Mottola",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 10,
+    "episode_code": "S01E10",
+    "director": "Miguel Arteta",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 2,
+    "episode_code": "S01E02",
+    "director": "Greg Mottola",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S01E03",
+    "director": "Bertie Elwood",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 4,
+    "episode_code": "S01E04",
+    "director": "Bertie Elwood",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 5,
+    "episode_code": "S01E05",
+    "director": "Fernando Frias",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 6,
+    "episode_code": "S01E06",
+    "director": "Fernando Frias",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 7,
+    "episode_code": "S01E07",
+    "director": "Greg Mottola",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 8,
+    "episode_code": "S01E08",
+    "director": "Greg Mottola",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
+    "Raw_EPG": "Miniaturna žena",
+    "original_title": "The Miniature Wife",
+    "year": 2026,
+    "category": "serija, Komedija, Drama, Romanca",
+    "season": 1,
+    "episode": 9,
+    "episode_code": "S01E09",
+    "director": "Miguel Arteta",
+    "actors": "Elizabeth Banks (Lindy McMichael Littlejohn), Matthew Macfadyen (Les Littlejohn), O-T Fagbenle (Richard Paul Wear), Zoe Lister-Jones (Vivienne), Sofia Rosinsky (Lulu Littlejohn), Sian Clifford (Terry Leyland), Aasif Mandvi (Martin Mucklowe), Rong Fu (Janet Colgate), Durae McFarlane (Marker Bob), Leo Choy (Eraser Bob)",
+    "imdb_id": "tt31909098"
+  },
+  {
     "Raw_EPG": "Klub čudežev",
     "original_title": "The Miracle Club",
     "year": 2023,
@@ -84665,6 +86441,42 @@
     "year": 2014,
     "category": "serija, Drama, Fantazija, Srhljivka",
     "season": 2,
+    "episode": 10,
+    "episode_code": "S2E10",
+    "director": "Michael A. Allowitz, Lance Anderson, Carol Banker",
+    "actors": "Joseph Morgan (Klaus Mikaelson), Daniel Gillies (Elijah Mikaelson), Claire Holt (Rebekah Mikaelson), Phoebe Tonkin (Hayley Marshall), Phoebe Tonkin (Hayley Marshall-Kenner), Charles Michael Davis (Marcel Gerard), Yusuf Gatewood (Vincent Griffith), Yusuf Gatewood (Finn Mikaelson), Danielle Campbell (Davina Claire), Leah Pipes (Camille OConnell), Riley Voelkel (Freya Mikaelson), Steven Krueger (Josh Rosza)",
+    "imdb_id": "tt2632424"
+  },
+  {
+    "Raw_EPG": "Prvobitni",
+    "original_title": "The Originals 2",
+    "year": 2014,
+    "category": "serija, Drama, Fantazija, Srhljivka",
+    "season": 2,
+    "episode": 11,
+    "episode_code": "S2E11",
+    "director": "Michael A. Allowitz, Lance Anderson, Carol Banker",
+    "actors": "Joseph Morgan (Klaus Mikaelson), Daniel Gillies (Elijah Mikaelson), Claire Holt (Rebekah Mikaelson), Phoebe Tonkin (Hayley Marshall), Phoebe Tonkin (Hayley Marshall-Kenner), Charles Michael Davis (Marcel Gerard), Yusuf Gatewood (Vincent Griffith), Yusuf Gatewood (Finn Mikaelson), Danielle Campbell (Davina Claire), Leah Pipes (Camille OConnell), Riley Voelkel (Freya Mikaelson), Steven Krueger (Josh Rosza)",
+    "imdb_id": "tt2632424"
+  },
+  {
+    "Raw_EPG": "Prvobitni",
+    "original_title": "The Originals 2",
+    "year": 2014,
+    "category": "serija, Drama, Fantazija, Srhljivka",
+    "season": 2,
+    "episode": 12,
+    "episode_code": "S2E12",
+    "director": "Michael A. Allowitz, Lance Anderson, Carol Banker",
+    "actors": "Joseph Morgan (Klaus Mikaelson), Daniel Gillies (Elijah Mikaelson), Claire Holt (Rebekah Mikaelson), Phoebe Tonkin (Hayley Marshall), Phoebe Tonkin (Hayley Marshall-Kenner), Charles Michael Davis (Marcel Gerard), Yusuf Gatewood (Vincent Griffith), Yusuf Gatewood (Finn Mikaelson), Danielle Campbell (Davina Claire), Leah Pipes (Camille OConnell), Riley Voelkel (Freya Mikaelson), Steven Krueger (Josh Rosza)",
+    "imdb_id": "tt2632424"
+  },
+  {
+    "Raw_EPG": "Prvobitni",
+    "original_title": "The Originals 2",
+    "year": 2014,
+    "category": "serija, Drama, Fantazija, Srhljivka",
+    "season": 2,
     "episode": 2,
     "episode_code": "S2E2",
     "director": "Michael A. Allowitz, Lance Anderson, Carol Banker",
@@ -85018,6 +86830,126 @@
     "director": "Michael A. Allowitz, Lance Anderson, Carol Banker",
     "actors": "Joseph Morgan (Klaus Mikaelson), Daniel Gillies (Elijah Mikaelson), Claire Holt (Rebekah Mikaelson), Phoebe Tonkin (Hayley Marshall), Phoebe Tonkin (Hayley Marshall-Kenner), Charles Michael Davis (Marcel Gerard), Yusuf Gatewood (Vincent Griffith), Yusuf Gatewood (Finn Mikaelson), Danielle Campbell (Davina Claire), Leah Pipes (Camille OConnell), Riley Voelkel (Freya Mikaelson), Steven Krueger (Josh Rosza)",
     "imdb_id": "tt2632424"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 1,
+    "episode_code": "S01E01",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 10,
+    "episode_code": "S01E10",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 2,
+    "episode_code": "S01E02",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 3,
+    "episode_code": "S01E03",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 4,
+    "episode_code": "S01E04",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 5,
+    "episode_code": "S01E05",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 6,
+    "episode_code": "S01E06",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 7,
+    "episode_code": "S01E07",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 8,
+    "episode_code": "S01E08",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
+  },
+  {
+    "Raw_EPG": "Druga sestra Bennet",
+    "original_title": "The Other Bennet Sister",
+    "year": 2026,
+    "category": "serija, Drama, Romanca",
+    "season": 1,
+    "episode": 9,
+    "episode_code": "S01E09",
+    "director": "Jennifer Sheridan",
+    "actors": "Ella Bruccoleri (Mary Bennet), Indira Varma (Mrs. Gardiner), Richard Coyle (Mr. Gardiner), Ruth Jones (Mrs. Bennett), Laurie Davidson (Mr. Ryder), Dónal Finn (Mr. Hayward), Tanya Reynolds (Caroline Bingley), Lucinda Dryzek (Louisa Bingley), Lucinda Dryzek (Louisa Hurst), Maddie Close (Jane Bingley), Maddie Close (Jane Bennet), Poppy Gilbert (Elizabeth Darcy)",
+    "imdb_id": "tt37022512"
   },
   {
     "Raw_EPG": "Rezervna policista",
@@ -86827,6 +88759,30 @@
     "season": 8,
     "episode": 10,
     "episode_code": "S8E10",
+    "director": "Michael Goi, Jon Huertas, Wendey Stanzler",
+    "actors": "Nathan Fillion (John Nolan), Alyssa Diaz (Angela Lopez), Richard T. Jones (Wade Grey), Melissa O'Neil (Lucy Chen), Eric Winter (Tim Bradford), Mekia Cox (Nyla Harper), Shawn Ashmore (Wesley Evers), Jenna Dewan (Bailey Nune), Lisseth Chavez (Celina Juarez), Brent Huff (Quigley Smitty)",
+    "imdb_id": "tt7587890"
+  },
+  {
+    "Raw_EPG": "Novinec",
+    "original_title": "The Rookie 8",
+    "year": 2026,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 8,
+    "episode": 11,
+    "episode_code": "S8E11",
+    "director": "Michael Goi, Jon Huertas, Wendey Stanzler",
+    "actors": "Nathan Fillion (John Nolan), Alyssa Diaz (Angela Lopez), Richard T. Jones (Wade Grey), Melissa O'Neil (Lucy Chen), Eric Winter (Tim Bradford), Mekia Cox (Nyla Harper), Shawn Ashmore (Wesley Evers), Jenna Dewan (Bailey Nune), Lisseth Chavez (Celina Juarez), Brent Huff (Quigley Smitty)",
+    "imdb_id": "tt7587890"
+  },
+  {
+    "Raw_EPG": "Novinec",
+    "original_title": "The Rookie 8",
+    "year": 2026,
+    "category": "serija, Akcija, Kriminalka, Drama",
+    "season": 8,
+    "episode": 12,
+    "episode_code": "S8E12",
     "director": "Michael Goi, Jon Huertas, Wendey Stanzler",
     "actors": "Nathan Fillion (John Nolan), Alyssa Diaz (Angela Lopez), Richard T. Jones (Wade Grey), Melissa O'Neil (Lucy Chen), Eric Winter (Tim Bradford), Mekia Cox (Nyla Harper), Shawn Ashmore (Wesley Evers), Jenna Dewan (Bailey Nune), Lisseth Chavez (Celina Juarez), Brent Huff (Quigley Smitty)",
     "imdb_id": "tt7587890"
@@ -88680,6 +90636,18 @@
     "imdb_id": "tt0057427"
   },
   {
+    "Raw_EPG": "Trumanov šov",
+    "original_title": "The Truman Show",
+    "year": 1998,
+    "category": "film, Komedija, Drama",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": null,
+    "actors": "Jim Carrey (Truman Burbank), Ed Harris (Christof), Laura Linney (Meryl Burbank), Laura Linney (Hannah Gill), Noah Emmerich (Marlon), Noah Emmerich (Louis Coltrane), Natascha McElhone (Lauren Garland), Natascha McElhone (Sylvia), Holland Taylor (Trumans Mother)",
+    "imdb_id": "tt0120382"
+  },
+  {
     "Raw_EPG": "Resnica o Lažeh",
     "original_title": "The Truth About Lies",
     "year": 2018,
@@ -89851,6 +91819,30 @@
     "season": 8,
     "episode": 7,
     "episode_code": "S8E7",
+    "director": "John Dahl, David Jackson, Michael Katleman",
+    "actors": "Nina Dobrev (Elena Gilbert), Nina Dobrev (Katherine Pierce), Nina Dobrev (Amara), Paul Wesley (Stefan Salvatore), Paul Wesley (Silas), Paul Wesley (Tom Avery), Ian Somerhalder (Damon Salvatore), Kat Graham (Bonnie Bennett), Candice King (Caroline Forbes), Zach Roerig (Matt Donovan), Zach Roerig (Ethan Maxwell), Michael Trevino (Tyler Lockwood)",
+    "imdb_id": "tt1405406"
+  },
+  {
+    "Raw_EPG": "Vampirski dnevniki",
+    "original_title": "The Vampire Diaries 8",
+    "year": 2016,
+    "category": "serija, Drama, Fantazija, Srhljivka",
+    "season": 8,
+    "episode": 8,
+    "episode_code": "S8E8",
+    "director": "John Dahl, David Jackson, Michael Katleman",
+    "actors": "Nina Dobrev (Elena Gilbert), Nina Dobrev (Katherine Pierce), Nina Dobrev (Amara), Paul Wesley (Stefan Salvatore), Paul Wesley (Silas), Paul Wesley (Tom Avery), Ian Somerhalder (Damon Salvatore), Kat Graham (Bonnie Bennett), Candice King (Caroline Forbes), Zach Roerig (Matt Donovan), Zach Roerig (Ethan Maxwell), Michael Trevino (Tyler Lockwood)",
+    "imdb_id": "tt1405406"
+  },
+  {
+    "Raw_EPG": "Vampirski dnevniki",
+    "original_title": "The Vampire Diaries 8",
+    "year": 2016,
+    "category": "serija, Drama, Fantazija, Srhljivka",
+    "season": 8,
+    "episode": 9,
+    "episode_code": "S8E9",
     "director": "John Dahl, David Jackson, Michael Katleman",
     "actors": "Nina Dobrev (Elena Gilbert), Nina Dobrev (Katherine Pierce), Nina Dobrev (Amara), Paul Wesley (Stefan Salvatore), Paul Wesley (Silas), Paul Wesley (Tom Avery), Ian Somerhalder (Damon Salvatore), Kat Graham (Bonnie Bennett), Candice King (Caroline Forbes), Zach Roerig (Matt Donovan), Zach Roerig (Ethan Maxwell), Michael Trevino (Tyler Lockwood)",
     "imdb_id": "tt1405406"
@@ -92165,6 +94157,30 @@
     "year": 2013,
     "category": "serija, Komedija, Romanca",
     "season": 10,
+    "episode": 12,
+    "episode_code": "S10E12",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 10",
+    "year": 2013,
+    "category": "serija, Komedija, Romanca",
+    "season": 10,
+    "episode": 13,
+    "episode_code": "S10E13",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 10",
+    "year": 2013,
+    "category": "serija, Komedija, Romanca",
+    "season": 10,
     "episode": 2,
     "episode_code": "S10E2",
     "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
@@ -93245,6 +95261,18 @@
     "year": 2007,
     "category": "serija, Komedija, Romanca",
     "season": 5,
+    "episode": 19,
+    "episode_code": "S5E19",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 5",
+    "year": 2007,
+    "category": "serija, Komedija, Romanca",
+    "season": 5,
     "episode": 2,
     "episode_code": "S5E2",
     "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
@@ -93331,6 +95359,18 @@
     "season": 5,
     "episode": 9,
     "episode_code": "S5E9",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 6",
+    "year": 2008,
+    "category": "serija, Komedija, Romanca",
+    "season": 6,
+    "episode": 1,
+    "episode_code": "S6E1",
     "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
     "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
     "imdb_id": "tt0369179"
@@ -93461,6 +95501,18 @@
     "year": 2008,
     "category": "serija, Komedija, Romanca",
     "season": 6,
+    "episode": 2,
+    "episode_code": "S6E2",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 6",
+    "year": 2008,
+    "category": "serija, Komedija, Romanca",
+    "season": 6,
     "episode": 20,
     "episode_code": "S6E20",
     "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
@@ -93511,6 +95563,30 @@
     "season": 6,
     "episode": 24,
     "episode_code": "S6E24",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 6",
+    "year": 2008,
+    "category": "serija, Komedija, Romanca",
+    "season": 6,
+    "episode": 3,
+    "episode_code": "S6E3",
+    "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
+    "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
+    "imdb_id": "tt0369179"
+  },
+  {
+    "Raw_EPG": "Dva moža in pol",
+    "original_title": "Two and a Half Men 6",
+    "year": 2008,
+    "category": "serija, Komedija, Romanca",
+    "season": 6,
+    "episode": 4,
+    "episode_code": "S6E4",
     "director": "Jon Cryer, Jay Sandrich, Andy Ackerman",
     "actors": "Jon Cryer (Alan Harper), Jon Cryer (Sid Olsen), Ashton Kutcher (Walden Schmidt), Angus T. Jones (Jake Harper), Angus T. Jones (Marlene Melnick), Conchata Ferrell (Berta), Charlie Sheen (Charlie Harper), Holland Taylor (Evelyn Harper), Marin Hinkle (Judith Harper), Marin Hinkle (Judith Melnick), Marin Hinkle (Judith), Melanie Lynskey (Rose)",
     "imdb_id": "tt0369179"
@@ -94344,6 +96420,18 @@
     "imdb_id": "tt0327210"
   },
   {
+    "Raw_EPG": "Prizvok",
+    "original_title": "Undertone",
+    "year": 2025,
+    "category": "film, Srhljivka, Znanstvena fantastika, Grozljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Ian Tuason",
+    "actors": "Nina Kiri (Evy), Adam DiMarco (Justin), Michèle Duquet (Mama), Keana Lyn Bastidas (Jessa), Jeff Yung (Mike), Ryan Turner (Darren), Ari Millen (Dr. Ram), Marisol D'Andrea (Nurse), Austin Tuason (Caller 1)",
+    "imdb_id": "tt35892608"
+  },
+  {
     "Raw_EPG": "Podzemlje",
     "original_title": "Underworld",
     "year": 2003,
@@ -95122,6 +97210,18 @@
     "director": "Terence Nance",
     "actors": "Aminata M'Bathie, Badara Ngom, Naky Sy Savane",
     "imdb_id": null
+  },
+  {
+    "Raw_EPG": "Neznanec",
+    "original_title": "Unknown",
+    "year": 2011,
+    "category": "film, Akcija, Misterij, Grozljivka",
+    "season": null,
+    "episode": null,
+    "episode_code": null,
+    "director": "Jaume Collet-Serra",
+    "actors": "Liam Neeson (Dr. Martin Harris), Diane Kruger (Gina), January Jones (Elizabeth Harris), Aidan Quinn (Martin B), Bruno Ganz (Ernst Jürgen), Frank Langella (Rodney Cole), Sebastian Koch (Professor Bressler), Olivier Schneider (Smith), Stipe Erceg (Jones)",
+    "imdb_id": "tt1401152"
   },
   {
     "Raw_EPG": "Until Dawn",
