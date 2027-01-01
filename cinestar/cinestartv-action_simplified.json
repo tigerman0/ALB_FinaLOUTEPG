@@ -542,11 +542,11 @@
   {
     "Raw_EPG": "Otimači tajanstvenog blaga",
     "original_title": "Mojin: The Lost Legend",
-    "imdb_id": "tt4276752",
-    "tmdb_id": 299824,
-    "tmdb_type": "movie",
-    "tmdb_match_score": 95.0,
-    "verification_source": "tmdb+imdb"
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
   },
   {
     "Raw_EPG": "Sjena špijuna",
@@ -1310,7 +1310,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -1382,7 +1382,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -1643,7 +1643,7 @@
     "imdb_id": "tt1615160",
     "tmdb_id": 379149,
     "tmdb_type": "movie",
-    "tmdb_match_score": 95.0,
+    "tmdb_match_score": 90.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -1811,10 +1811,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -1874,10 +1874,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -2211,7 +2211,7 @@
     "tmdb_id": 79698,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "ODMETNICI",
@@ -2292,7 +2292,7 @@
     "tmdb_id": 79698,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Mladi letači",
@@ -2909,11 +2909,11 @@
   {
     "Raw_EPG": "Hardcore Henry",
     "original_title": "Hardcore",
-    "imdb_id": "tt3072482",
-    "tmdb_id": 325348,
-    "tmdb_type": "movie",
-    "tmdb_match_score": 93.0,
-    "verification_source": "tmdb+imdb"
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
   },
   {
     "Raw_EPG": "Dredd",
@@ -3893,8 +3893,8 @@
     "imdb_id": "tt1002966",
     "tmdb_id": 13652,
     "tmdb_type": "movie",
-    "tmdb_match_score": 95.0,
-    "verification_source": "imdb-fallback"
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb"
   },
   {
     "Raw_EPG": "Sjena špijuna",
@@ -4244,7 +4244,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -4316,7 +4316,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -4538,11 +4538,11 @@
   {
     "Raw_EPG": "Otimači tajanstvenog blaga",
     "original_title": "Mojin: The Lost Legend",
-    "imdb_id": "tt4276752",
-    "tmdb_id": 299824,
-    "tmdb_type": "movie",
-    "tmdb_match_score": 95.0,
-    "verification_source": "tmdb+imdb"
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
   },
   {
     "Raw_EPG": "Slutnja",
@@ -4610,11 +4610,11 @@
   {
     "Raw_EPG": "Otimači tajanstvenog blaga",
     "original_title": "Mojin: The Lost Legend",
-    "imdb_id": "tt4276752",
-    "tmdb_id": 299824,
-    "tmdb_type": "movie",
-    "tmdb_match_score": 95.0,
-    "verification_source": "tmdb+imdb"
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
   },
   {
     "Raw_EPG": "Skandal",
@@ -5352,7 +5352,7 @@
     "tmdb_id": 79698,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Lockout",
@@ -5897,10 +5897,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -5978,10 +5978,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -6702,7 +6702,7 @@
     "tmdb_id": 314420,
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
-    "verification_source": "tmdb"
+    "verification_source": "imdb-fallback"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
@@ -7053,7 +7053,7 @@
     "tmdb_id": 348060,
     "tmdb_type": "movie",
     "tmdb_match_score": 90.0,
-    "verification_source": "tmdb"
+    "verification_source": "imdb-fallback"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
@@ -7124,7 +7124,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -7196,7 +7196,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -8403,7 +8403,7 @@
     "tmdb_id": 305344,
     "tmdb_type": "movie",
     "tmdb_match_score": 95.0,
-    "verification_source": "tmdb+imdb"
+    "verification_source": "tmdb"
   },
   {
     "Raw_EPG": "KOLAŽ PROGRAM",
@@ -9078,7 +9078,7 @@
     "tmdb_id": 79698,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Granice zločina III, ep. 1",
@@ -9150,7 +9150,7 @@
     "tmdb_id": 79698,
     "tmdb_type": "movie",
     "tmdb_match_score": 93.0,
-    "verification_source": "tmdb"
+    "verification_source": "tmdb+imdb"
   },
   {
     "Raw_EPG": "Povratak ubojice mekog srca",
@@ -10334,10 +10334,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -10406,10 +10406,10 @@
   {
     "Raw_EPG": "Igre gladi",
     "original_title": "Hunger Games, The",
-    "imdb_id": "tt1392170",
-    "tmdb_id": 70160,
+    "imdb_id": "tt1951264",
+    "tmdb_id": 101299,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 78.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -10958,7 +10958,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -11030,7 +11030,7 @@
     "imdb_id": "tt7693316",
     "tmdb_id": 653851,
     "tmdb_type": "movie",
-    "tmdb_match_score": 100.0,
+    "tmdb_match_score": 75.0,
     "verification_source": "tmdb+imdb"
   },
   {
@@ -11407,6 +11407,3291 @@
     "original_title": "Escape Plan 2: Hades",
     "imdb_id": "tt6513656",
     "tmdb_id": 440471,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Robin Hood",
+    "original_title": "Robin Hood: Origins",
+    "imdb_id": "tt4532826",
+    "tmdb_id": 375588,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Instrumentarij smrtnika: Grad od kostiju",
+    "original_title": "Mortal Instruments, The: City Of Bones",
+    "imdb_id": "tt1538403",
+    "tmdb_id": 123553,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nepodnošljiva težina golemog talenta",
+    "original_title": "Unbearable Weight Of Massive Talent, The",
+    "imdb_id": "tt11291274",
+    "tmdb_id": 648579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bogovi Egipta",
+    "original_title": "Gods Of Egypt",
+    "imdb_id": "tt2404233",
+    "tmdb_id": 205584,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati",
+    "original_title": "Taken",
+    "imdb_id": "tt0936501",
+    "tmdb_id": 8681,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati: Istanbul",
+    "original_title": "Taken 2",
+    "imdb_id": "tt1397280",
+    "tmdb_id": 82675,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati: U bijegu",
+    "original_title": "Taken 3",
+    "imdb_id": "tt2446042",
+    "tmdb_id": 260346,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobri momci",
+    "original_title": "Nice Guys, The",
+    "imdb_id": "tt3799694",
+    "tmdb_id": 290250,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Djevojka u vlaku",
+    "original_title": "Girl On The Train, The",
+    "imdb_id": "tt3631112",
+    "tmdb_id": 346685,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Arkansas",
+    "original_title": "Arkansas",
+    "imdb_id": "tt9139586",
+    "tmdb_id": 560204,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Tajne petog staleža",
+    "original_title": "Fifth Estate, The",
+    "imdb_id": "tt1837703",
+    "tmdb_id": 162903,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati",
+    "original_title": "Taken",
+    "imdb_id": "tt0936501",
+    "tmdb_id": 8681,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati: Istanbul",
+    "original_title": "Taken 2",
+    "imdb_id": "tt1397280",
+    "tmdb_id": 82675,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "96 sati: U bijegu",
+    "original_title": "Taken 3",
+    "imdb_id": "tt2446042",
+    "tmdb_id": 260346,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Superćelija",
+    "original_title": "Supercell",
+    "imdb_id": "tt10559102",
+    "tmdb_id": 842945,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Duh u oklopu",
+    "original_title": "Ghost In The Shell",
+    "imdb_id": "tt1219827",
+    "tmdb_id": 315837,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zvuk slobode",
+    "original_title": "Sound of Freedom",
+    "imdb_id": "tt7599146",
+    "tmdb_id": 678512,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mafija mama",
+    "original_title": "Mafia Mamma",
+    "imdb_id": "tt13923456",
+    "tmdb_id": 809787,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Spas u šumi",
+    "original_title": "You Can't Run Forever",
+    "imdb_id": "tt15451150",
+    "tmdb_id": 879412,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zločinački um",
+    "original_title": "Criminal",
+    "imdb_id": "tt3014866",
+    "tmdb_id": 302156,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Superćelija",
+    "original_title": "Supercell",
+    "imdb_id": "tt10559102",
+    "tmdb_id": 842945,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Snaga istine",
+    "original_title": "Goliath",
+    "imdb_id": "tt13399946",
+    "tmdb_id": 884971,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Duh u oklopu",
+    "original_title": "Ghost In The Shell",
+    "imdb_id": "tt1219827",
+    "tmdb_id": 315837,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U sebi",
+    "original_title": "Host, The",
+    "imdb_id": "tt1517260",
+    "tmdb_id": 72710,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dopunska nastava",
+    "original_title": "Dopunska Nastava",
+    "imdb_id": "tt10461630",
+    "tmdb_id": 616384,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Vruća linija",
+    "original_title": "On The Line (2022)",
+    "imdb_id": "tt14824590",
+    "tmdb_id": 979924,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Need for Speed",
+    "original_title": "Need For Speed",
+    "imdb_id": "tt2369135",
+    "tmdb_id": 136797,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Uhvati Gringa",
+    "original_title": "How I Spent My Summer Vacation",
+    "imdb_id": "tt1567609",
+    "tmdb_id": 80389,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Detektiv Marlowe",
+    "original_title": "Marlowe",
+    "imdb_id": "tt6722802",
+    "tmdb_id": 844417,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U električnoj magli",
+    "original_title": "In The Electric Mist",
+    "imdb_id": "tt0910905",
+    "tmdb_id": 13975,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Dopunska nastava",
+    "original_title": "Dopunska Nastava",
+    "imdb_id": "tt10461630",
+    "tmdb_id": 616384,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Paradise Hills",
+    "original_title": "Paradise Hills",
+    "imdb_id": "tt6127004",
+    "tmdb_id": 487083,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Vruća linija",
+    "original_title": "On The Line (2022)",
+    "imdb_id": "tt14824590",
+    "tmdb_id": 979924,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 1",
+    "original_title": "Shannara Chronicles I, ep. 1",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Need for Speed",
+    "original_title": "Need For Speed",
+    "imdb_id": "tt2369135",
+    "tmdb_id": 136797,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zmajev poljubac",
+    "original_title": "Kiss Of The Dragon",
+    "imdb_id": "tt0271027",
+    "tmdb_id": 2140,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Putnici",
+    "original_title": "Voyagers",
+    "imdb_id": "tt9664108",
+    "tmdb_id": 597890,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Sicario",
+    "original_title": "Sicario",
+    "imdb_id": "tt3397884",
+    "tmdb_id": 273481,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sicario 2: Rat bez pravila",
+    "original_title": "Sicario: Day Of The Soldado",
+    "imdb_id": "tt5052474",
+    "tmdb_id": 400535,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Portal smrti",
+    "original_title": "Untraceable",
+    "imdb_id": "tt0880578",
+    "tmdb_id": 8090,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Arthurovo prokletstvo",
+    "original_title": "Arthur Malediction",
+    "imdb_id": "tt19783626",
+    "tmdb_id": 955569,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Zmajev poljubac",
+    "original_title": "Kiss Of The Dragon",
+    "imdb_id": "tt0271027",
+    "tmdb_id": 2140,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Jim Gumb i strojovođa Lukas",
+    "original_title": "Jim Button And Luke The Engine Driver",
+    "imdb_id": "tt3072732",
+    "tmdb_id": 422742,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Putnici",
+    "original_title": "Voyagers",
+    "imdb_id": "tt9664108",
+    "tmdb_id": 597890,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 2",
+    "original_title": "Shannara Chronicles I, ep. 2",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mamin novi frajer",
+    "original_title": "My Mom'S New Boyfriend",
+    "imdb_id": "tt0780534",
+    "tmdb_id": 9262,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Otkrila sam špijuna",
+    "original_title": "My Spy",
+    "imdb_id": "tt8242084",
+    "tmdb_id": 592834,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Peti element",
+    "original_title": "Fifth Element, The",
+    "imdb_id": "tt0119116",
+    "tmdb_id": 18,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "1917",
+    "original_title": "1917",
+    "imdb_id": "tt8579674",
+    "tmdb_id": 530915,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajna u njihovim očima",
+    "original_title": "Secret In Their Eyes",
+    "imdb_id": "tt1741273",
+    "tmdb_id": 290751,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Soba za nadzor",
+    "original_title": "Wire Room",
+    "imdb_id": "tt16527290",
+    "tmdb_id": 921360,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 60.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nestajanje",
+    "original_title": "Machinist, The",
+    "imdb_id": "tt0361862",
+    "tmdb_id": 4553,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Otkrila sam špijuna",
+    "original_title": "My Spy",
+    "imdb_id": "tt8242084",
+    "tmdb_id": 592834,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slučajna kriminalka",
+    "original_title": "Ola De Crimenes",
+    "imdb_id": "tt7459182",
+    "tmdb_id": 529207,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Peti element",
+    "original_title": "Fifth Element, The",
+    "imdb_id": "tt0119116",
+    "tmdb_id": 18,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 3",
+    "original_title": "Shannara Chronicles I, ep. 3",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Posljednji lovac na vještice",
+    "original_title": "Last Witch Hunter, The",
+    "imdb_id": "tt1618442",
+    "tmdb_id": 274854,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majstori iluzije",
+    "original_title": "Now You See Me",
+    "imdb_id": "tt1670345",
+    "tmdb_id": 75656,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majstori iluzije 2",
+    "original_title": "Now You See Me 2",
+    "imdb_id": "tt3110958",
+    "tmdb_id": 291805,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 73.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Elitni ubojice",
+    "original_title": "Killer Elite",
+    "imdb_id": "tt1448755",
+    "tmdb_id": 49021,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Horizont: Američka saga - Prvo poglavlje",
+    "original_title": "Horizon: An American Saga – Chapter 1",
+    "imdb_id": "tt17505010",
+    "tmdb_id": 932086,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobri ljudi",
+    "original_title": "Good People",
+    "imdb_id": "tt1361318",
+    "tmdb_id": 262338,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Skrivene namjere",
+    "original_title": "Bent",
+    "imdb_id": "tt2237324",
+    "tmdb_id": 505579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Bling Ring",
+    "original_title": "Bling Ring, The",
+    "imdb_id": "tt2132285",
+    "tmdb_id": 96936,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majstori iluzije",
+    "original_title": "Now You See Me",
+    "imdb_id": "tt1670345",
+    "tmdb_id": 75656,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Majstori iluzije 2",
+    "original_title": "Now You See Me 2",
+    "imdb_id": "tt3110958",
+    "tmdb_id": 291805,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 73.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 4",
+    "original_title": "Shannara Chronicles I, ep. 4",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mrtvi u tjedan dana: Ili vraćamo novac",
+    "original_title": "Dead In A Week: Or Your Money Back",
+    "imdb_id": "tt3525168",
+    "tmdb_id": 468219,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "16 blokova",
+    "original_title": "16 Blocks",
+    "imdb_id": "tt0450232",
+    "tmdb_id": 2207,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Valerian i grad tisuću planeta",
+    "original_title": "Valerian And The City Of A Thousand Planets",
+    "imdb_id": "tt2239822",
+    "tmdb_id": 339964,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Greben spašenih",
+    "original_title": "Hacksaw Ridge",
+    "imdb_id": "tt2119532",
+    "tmdb_id": 324786,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bratstvo lopova",
+    "original_title": "Den of Thieves",
+    "imdb_id": "tt1259528",
+    "tmdb_id": 449443,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Zlato",
+    "original_title": "Gold",
+    "imdb_id": "tt1800302",
+    "tmdb_id": 334524,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Čistač bazena",
+    "original_title": "Poolman",
+    "imdb_id": "tt18077924",
+    "tmdb_id": 834562,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "16 blokova",
+    "original_title": "16 Blocks",
+    "imdb_id": "tt0450232",
+    "tmdb_id": 2207,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Do zadnjeg udaha",
+    "original_title": "Breathe (2023)",
+    "imdb_id": "tt11540468",
+    "tmdb_id": 720321,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Valerian i grad tisuću planeta",
+    "original_title": "Valerian And The City Of A Thousand Planets",
+    "imdb_id": "tt2239822",
+    "tmdb_id": 339964,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 5",
+    "original_title": "Shannara Chronicles I, ep. 5",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Yamakasi – Samuraji modernog doba",
+    "original_title": "Yamakasi",
+    "imdb_id": "tt0267129",
+    "tmdb_id": 6935,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Cijena istine",
+    "original_title": "Lincoln Lawyer",
+    "imdb_id": "tt1189340",
+    "tmdb_id": 50348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Pakao na horizontu",
+    "original_title": "Deepwater Horizon",
+    "imdb_id": "tt1860357",
+    "tmdb_id": 296524,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "John Wick",
+    "original_title": "John Wick",
+    "imdb_id": "tt2911666",
+    "tmdb_id": 245891,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "John Wick 2",
+    "original_title": "John Wick 2",
+    "imdb_id": "tt4425200",
+    "tmdb_id": 324552,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Velika igra",
+    "original_title": "Molly'S Game",
+    "imdb_id": "tt4209788",
+    "tmdb_id": 396371,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Opstanak",
+    "original_title": "Grey, The",
+    "imdb_id": "tt1601913",
+    "tmdb_id": 75174,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Cijena istine",
+    "original_title": "Lincoln Lawyer",
+    "imdb_id": "tt1189340",
+    "tmdb_id": 50348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Zaljev Tišine",
+    "original_title": "Bay Of Silence",
+    "imdb_id": "tt5617312",
+    "tmdb_id": 623958,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pakao na horizontu",
+    "original_title": "Deepwater Horizon",
+    "imdb_id": "tt1860357",
+    "tmdb_id": 296524,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Povratak ubojice mekog srca",
+    "original_title": "Whole Ten Yards",
+    "imdb_id": "tt0327247",
+    "tmdb_id": 2122,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Grof Monte Cristo",
+    "original_title": "Comte de Monte-Cristo, Le",
+    "imdb_id": "tt26446278",
+    "tmdb_id": 1084736,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "355",
+    "original_title": "355",
+    "imdb_id": "tt8356942",
+    "tmdb_id": 522016,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "John Wick 3: Parabellum",
+    "original_title": "John Wick 3: Parabellum",
+    "imdb_id": "tt6146586",
+    "tmdb_id": 458156,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "John Wick 4",
+    "original_title": "John Wick: Chapter 4",
+    "imdb_id": "tt10366206",
+    "tmdb_id": 603692,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dobra majka",
+    "original_title": "Good Mother, The",
+    "imdb_id": "tt21222462",
+    "tmdb_id": 996347,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Glasovi",
+    "original_title": "Voices, The",
+    "imdb_id": "tt1567437",
+    "tmdb_id": 244458,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Grof Monte Cristo",
+    "original_title": "Comte de Monte-Cristo, Le",
+    "imdb_id": "tt26446278",
+    "tmdb_id": 1084736,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slučajne bogatašice",
+    "original_title": "Wild Oats",
+    "imdb_id": "tt1655461",
+    "tmdb_id": 406992,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "355",
+    "original_title": "355",
+    "imdb_id": "tt8356942",
+    "tmdb_id": 522016,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Izgubljeni na horizontu",
+    "original_title": "Horizon Line",
+    "imdb_id": "tt5498354",
+    "tmdb_id": 602654,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lova do krova",
+    "original_title": "Mad Money",
+    "imdb_id": "tt0951216",
+    "tmdb_id": 12085,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U sjeni zavjere",
+    "original_title": "Blacklight",
+    "imdb_id": "tt14060094",
+    "tmdb_id": 823625,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lov na ubojicu",
+    "original_title": "To Catch a Killer",
+    "imdb_id": "tt10275534",
+    "tmdb_id": 605886,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Vuk s Wall Streeta",
+    "original_title": "Wolf Of Wall Street, The",
+    "imdb_id": "tt0993846",
+    "tmdb_id": 106646,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sezona lova",
+    "original_title": "Killing Season",
+    "imdb_id": "tt1480295",
+    "tmdb_id": 77663,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Maigret",
+    "original_title": "Maigret",
+    "imdb_id": "tt10545696",
+    "tmdb_id": 752564,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Lova do krova",
+    "original_title": "Mad Money",
+    "imdb_id": "tt0951216",
+    "tmdb_id": 12085,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Taxi",
+    "original_title": "Taxi (1998)",
+    "imdb_id": "tt0152930",
+    "tmdb_id": 2330,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U sjeni zavjere",
+    "original_title": "Blacklight",
+    "imdb_id": "tt14060094",
+    "tmdb_id": 823625,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 6",
+    "original_title": "Shannara Chronicles I, ep. 6",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nulti teorem",
+    "original_title": "Zero Theorem, The",
+    "imdb_id": "tt2333804",
+    "tmdb_id": 157834,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Signal",
+    "original_title": "Signal, The",
+    "imdb_id": "tt2910814",
+    "tmdb_id": 242095,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Slatka mala tajna",
+    "original_title": "Simple Favor, A",
+    "imdb_id": "tt7040874",
+    "tmdb_id": 484247,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenici",
+    "original_title": "Expendables, The",
+    "imdb_id": "tt1320253",
+    "tmdb_id": 27578,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenici 2",
+    "original_title": "Expendables 2, The",
+    "imdb_id": "tt1764651",
+    "tmdb_id": 76163,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dva lica zakona",
+    "original_title": "Dragged Across Concrete",
+    "imdb_id": "tt6491178",
+    "tmdb_id": 438674,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pikova dama",
+    "original_title": "Queen Of Spades (2021)",
+    "imdb_id": "tt10260844",
+    "tmdb_id": 829358,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Signal",
+    "original_title": "Signal, The",
+    "imdb_id": "tt2910814",
+    "tmdb_id": 242095,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Taxi 2",
+    "original_title": "Taxi 2",
+    "imdb_id": "tt0183869",
+    "tmdb_id": 2332,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slatka mala tajna",
+    "original_title": "Simple Favor, A",
+    "imdb_id": "tt7040874",
+    "tmdb_id": 484247,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 7",
+    "original_title": "Shannara Chronicles I, ep. 7",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Crvena Joan",
+    "original_title": "Red Joan",
+    "imdb_id": "tt7615302",
+    "tmdb_id": 494974,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lockout",
+    "original_title": "Lockout",
+    "imdb_id": "tt1592525",
+    "tmdb_id": 81796,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Spašavaj se tko može",
+    "original_title": "Skiptrace",
+    "imdb_id": "tt2238032",
+    "tmdb_id": 270774,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenici 3",
+    "original_title": "Expendables 3, The",
+    "imdb_id": "tt2333784",
+    "tmdb_id": 138103,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenici 4",
+    "original_title": "Expendables 4, The",
+    "imdb_id": "tt3291150",
+    "tmdb_id": 299054,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 80.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mauritanac: Dnevnik iz Guantanama",
+    "original_title": "Mauritanian, The",
+    "imdb_id": "tt4761112",
+    "tmdb_id": 644583,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Građani opasnih namjera",
+    "original_title": "Arlington Road",
+    "imdb_id": "tt0137363",
+    "tmdb_id": 1073,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Lockout",
+    "original_title": "Lockout",
+    "imdb_id": "tt1592525",
+    "tmdb_id": 81796,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Taxi 3",
+    "original_title": "Taxi 3",
+    "imdb_id": "tt0295721",
+    "tmdb_id": 2334,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Spašavaj se tko može",
+    "original_title": "Skiptrace",
+    "imdb_id": "tt2238032",
+    "tmdb_id": 270774,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 8",
+    "original_title": "Shannara Chronicles I, ep. 8",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenici 3",
+    "original_title": "Expendables 3, The",
+    "imdb_id": "tt2333784",
+    "tmdb_id": 138103,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "U školi je najgore",
+    "original_title": "Barely Lethal",
+    "imdb_id": "tt1731701",
+    "tmdb_id": 248574,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nož u leđa",
+    "original_title": "Knives Out",
+    "imdb_id": "tt8946378",
+    "tmdb_id": 546554,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Rizičan let",
+    "original_title": "Flight Risk",
+    "imdb_id": "tt10078772",
+    "tmdb_id": 1126166,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 83.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bostonski heroji",
+    "original_title": "Patriot'S Day",
+    "imdb_id": "tt4572514",
+    "tmdb_id": 388399,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nešto je u moru",
+    "original_title": "Something In The Water",
+    "imdb_id": "tt22863968",
+    "tmdb_id": 804616,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri sprovoda u Meksiku",
+    "original_title": "Three Burials Of Melquiades Estrada",
+    "imdb_id": "tt0419294",
+    "tmdb_id": 8053,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "U školi je najgore",
+    "original_title": "Barely Lethal",
+    "imdb_id": "tt1731701",
+    "tmdb_id": 248574,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Taksi 4",
+    "original_title": "Taxi 4",
+    "imdb_id": "tt0804540",
+    "tmdb_id": 2335,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nož u leđa",
+    "original_title": "Knives Out",
+    "imdb_id": "tt8946378",
+    "tmdb_id": 546554,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 9",
+    "original_title": "Shannara Chronicles I, ep. 9",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Moj anđeo",
+    "original_title": "Angel Of Mine",
+    "imdb_id": "tt7058080",
+    "tmdb_id": 515741,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Krivotvoritelj",
+    "original_title": "Forger, The",
+    "imdb_id": "tt2376218",
+    "tmdb_id": 255157,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Nikita",
+    "original_title": "Nikita",
+    "imdb_id": "tt0100263",
+    "tmdb_id": 9322,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kako se riješiti Djeda Mraza",
+    "original_title": "Fatman",
+    "imdb_id": "tt10310140",
+    "tmdb_id": 602211,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Arcadian",
+    "original_title": "Arcadian",
+    "imdb_id": "tt22939186",
+    "tmdb_id": 1051896,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 55.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slomljeni grad",
+    "original_title": "Broken City",
+    "imdb_id": "tt1235522",
+    "tmdb_id": 98357,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bilo jednom za Božić",
+    "original_title": "Once Upon A Time At Christmas",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Krivotvoritelj",
+    "original_title": "Forger, The",
+    "imdb_id": "tt2376218",
+    "tmdb_id": 255157,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Taxi 5",
+    "original_title": "Taxi 5",
+    "imdb_id": "tt7238392",
+    "tmdb_id": 434355,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nikita",
+    "original_title": "Nikita",
+    "imdb_id": "tt0100263",
+    "tmdb_id": 9322,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare I, ep. 10",
+    "original_title": "Shannara Chronicles I, ep. 10",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 72.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lopovi",
+    "original_title": "Code, The (2008)",
+    "imdb_id": "tt1112782",
+    "tmdb_id": 14979,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri mušketira: D'Artagnan",
+    "original_title": "Three Musketeers, The: D'Artagnan",
+    "imdb_id": "tt12672536",
+    "tmdb_id": 796185,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri mušketira: Milady",
+    "original_title": "Three Musketeers, The: Milady",
+    "imdb_id": "tt12672620",
+    "tmdb_id": 845111,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Parker",
+    "original_title": "Parker",
+    "imdb_id": "tt1904996",
+    "tmdb_id": 119283,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plan za bijeg",
+    "original_title": "Escape Plan",
+    "imdb_id": "tt1211956",
+    "tmdb_id": 107846,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plan za bijeg 2: Pakao",
+    "original_title": "Escape Plan 2: Hades",
+    "imdb_id": "tt6513656",
+    "tmdb_id": 440471,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Iceman",
+    "original_title": "Iceman, The",
+    "imdb_id": "tt1491044",
+    "tmdb_id": 68812,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Legenda o Herkulu",
+    "original_title": "Legend Of Hercules, The",
+    "imdb_id": "tt1043726",
+    "tmdb_id": 188207,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri mušketira: D'Artagnan",
+    "original_title": "Three Musketeers, The: D'Artagnan",
+    "imdb_id": "tt12672536",
+    "tmdb_id": 796185,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri mušketira: Milady",
+    "original_title": "Three Musketeers, The: Milady",
+    "imdb_id": "tt12672620",
+    "tmdb_id": 845111,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Različita",
+    "original_title": "Divergent",
+    "imdb_id": "tt1840309",
+    "tmdb_id": 157350,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Trilogija Različita: Pobunjena",
+    "original_title": "Insurgent",
+    "imdb_id": "tt2908446",
+    "tmdb_id": 262500,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Trilogija Različita: Odana",
+    "original_title": "Allegiant: Part 1",
+    "imdb_id": "tt3410834",
+    "tmdb_id": 262504,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Anna",
+    "original_title": "Anna (2019)",
+    "imdb_id": "tt7456310",
+    "tmdb_id": 484641,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenica",
+    "original_title": "Protege, The",
+    "imdb_id": "tt6079772",
+    "tmdb_id": 645788,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prevarantice s Wall Streeta",
+    "original_title": "Hustlers",
+    "imdb_id": "tt5503686",
+    "tmdb_id": 540901,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Izvan dometa",
+    "original_title": "Reach, The",
+    "imdb_id": "tt2911668",
+    "tmdb_id": 284289,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Različita",
+    "original_title": "Divergent",
+    "imdb_id": "tt1840309",
+    "tmdb_id": 157350,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Trilogija Različita: Pobunjena",
+    "original_title": "Insurgent",
+    "imdb_id": "tt2908446",
+    "tmdb_id": 262500,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Trilogija Različita: Odana",
+    "original_title": "Allegiant: Part 1",
+    "imdb_id": "tt3410834",
+    "tmdb_id": 262504,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kursk: Prokletstvo dubina",
+    "original_title": "Kursk",
+    "imdb_id": "tt4951982",
+    "tmdb_id": 401200,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Otmica",
+    "original_title": "Kidnap",
+    "imdb_id": "tt1458169",
+    "tmdb_id": 293768,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Sat očaja",
+    "original_title": "Desperate Hour, The",
+    "imdb_id": "tt13133936",
+    "tmdb_id": 764835,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 83.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Građanin opasnih namjera",
+    "original_title": "Law Abiding Citizen",
+    "imdb_id": "tt1197624",
+    "tmdb_id": 22803,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Odmazda",
+    "original_title": "Retribution",
+    "imdb_id": "tt6906292",
+    "tmdb_id": 762430,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ubij ih nježno",
+    "original_title": "Killing Them Softly",
+    "imdb_id": "tt1764234",
+    "tmdb_id": 64689,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Memento",
+    "original_title": "Memento",
+    "imdb_id": "tt0209144",
+    "tmdb_id": 77,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Otmica",
+    "original_title": "Kidnap",
+    "imdb_id": "tt1458169",
+    "tmdb_id": 293768,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Super Ja",
+    "original_title": "Super Me",
+    "imdb_id": "tt10097544",
+    "tmdb_id": 603768,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Sat očaja",
+    "original_title": "Desperate Hour, The",
+    "imdb_id": "tt13133936",
+    "tmdb_id": 764835,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 83.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 1",
+    "original_title": "Shannara Chronicles II, ep. 1",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svi putevi vode u Miami",
+    "original_title": "Belleville Cop",
+    "imdb_id": "tt6913168",
+    "tmdb_id": 495673,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Enderova igra",
+    "original_title": "Ender'S Game",
+    "imdb_id": "tt1731141",
+    "tmdb_id": 80274,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Terminator 3",
+    "original_title": "Terminator 3: Rise Of The Machines",
+    "imdb_id": "tt0181852",
+    "tmdb_id": 296,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pčelar",
+    "original_title": "Beekeeper, The",
+    "imdb_id": "tt15314262",
+    "tmdb_id": 866398,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Olimpa",
+    "original_title": "Olympus Has Fallen",
+    "imdb_id": "tt2302755",
+    "tmdb_id": 117263,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 1",
+    "original_title": "Paris Has Fallen I, ep. 1",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 2",
+    "original_title": "Paris Has Fallen I, ep. 2",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Jeepers Creepers: Reinkarnacija vraga",
+    "original_title": "Jeepers Creepers: Reborn",
+    "imdb_id": "tt14121726",
+    "tmdb_id": 717728,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Enderova igra",
+    "original_title": "Ender'S Game",
+    "imdb_id": "tt1731141",
+    "tmdb_id": 80274,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mladi letači",
+    "original_title": "Sky Kids",
+    "imdb_id": "tt0357668",
+    "tmdb_id": 20789,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Terminator 3",
+    "original_title": "Terminator 3: Rise Of The Machines",
+    "imdb_id": "tt0181852",
+    "tmdb_id": 296,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 2",
+    "original_title": "Shannara Chronicles II, ep. 2",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ubojstvo i margarite",
+    "original_title": "Matador, The",
+    "imdb_id": "tt0365485",
+    "tmdb_id": 9515,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mortdecai",
+    "original_title": "Mortdecai",
+    "imdb_id": "tt3045616",
+    "tmdb_id": 210860,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Power Rangers",
+    "original_title": "Power Rangers",
+    "imdb_id": "tt3717490",
+    "tmdb_id": 305470,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Londona",
+    "original_title": "London Has Fallen",
+    "imdb_id": "tt3300542",
+    "tmdb_id": 267860,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Anđela",
+    "original_title": "Angel Has Fallen",
+    "imdb_id": "tt6189022",
+    "tmdb_id": 423204,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 3",
+    "original_title": "Paris has Fallen I, ep. 3",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 4",
+    "original_title": "Paris Has Fallen I, ep. 4",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Bez traga",
+    "original_title": "Vanished, The",
+    "imdb_id": "tt9794630",
+    "tmdb_id": 718400,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Mortdecai",
+    "original_title": "Mortdecai",
+    "imdb_id": "tt3045616",
+    "tmdb_id": 210860,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "OSS 117 - Izgubljen u Riu",
+    "original_title": "OSS 117 Lost In Rio",
+    "imdb_id": "tt1167660",
+    "tmdb_id": 15588,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Power Rangers",
+    "original_title": "Power Rangers",
+    "imdb_id": "tt3717490",
+    "tmdb_id": 305470,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 3",
+    "original_title": "Shannara Chronicles II, ep. 3",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Churchill",
+    "original_title": "Churchill",
+    "imdb_id": "tt2674454",
+    "tmdb_id": 399790,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slutnja",
+    "original_title": "Premonition",
+    "imdb_id": "tt0477071",
+    "tmdb_id": 9963,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajna Maora",
+    "original_title": "Convert, The",
+    "imdb_id": "tt20113412",
+    "tmdb_id": 1066262,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Gospodar rata",
+    "original_title": "Lord Of War",
+    "imdb_id": "tt0399295",
+    "tmdb_id": 1830,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prljavi anđeli",
+    "original_title": "Dirty Angels",
+    "imdb_id": "tt23872640",
+    "tmdb_id": 1043905,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 5",
+    "original_title": "Paris Has Fallen I, ep. 5",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 6",
+    "original_title": "Paris Has Fallen I, ep. 6",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Uljez pod maskom",
+    "original_title": "Lucky (2020)",
+    "imdb_id": "tt11701774",
+    "tmdb_id": 670426,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Slutnja",
+    "original_title": "Premonition",
+    "imdb_id": "tt0477071",
+    "tmdb_id": 9963,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Četvero protiv banke",
+    "original_title": "Vier Gegen Die Bank",
+    "imdb_id": "tt5173166",
+    "tmdb_id": 366568,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajna Maora",
+    "original_title": "Convert, The",
+    "imdb_id": "tt20113412",
+    "tmdb_id": 1066262,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 4",
+    "original_title": "Shannara Chronicles II, ep. 4",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "7 dana straha",
+    "original_title": "7 Days In Entebbe",
+    "imdb_id": "tt5466186",
+    "tmdb_id": 433627,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Doušnik",
+    "original_title": "Snitch",
+    "imdb_id": "tt0882977",
+    "tmdb_id": 134411,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "ODMETNICI",
+    "original_title": "Renegades",
+    "imdb_id": "tt4106376",
+    "tmdb_id": 335788,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Građanski rat: Svakom carstvu dođe kraj",
+    "original_title": "Civil War",
+    "imdb_id": "tt17279496",
+    "tmdb_id": 929590,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pusta zemlja",
+    "original_title": "Starve Acre",
+    "imdb_id": "tt17521612",
+    "tmdb_id": 933090,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 7",
+    "original_title": "Paris Has Fallen I, ep. 7",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Pad Pariza I, ep. 8",
+    "original_title": "Paris Has Fallen I, ep. 8",
+    "imdb_id": "tt33184638",
+    "tmdb_id": 232018,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 70.0,
+    "verification_source": "tmdb"
+  },
+  {
+    "Raw_EPG": "Park užasa",
+    "original_title": "Hell Fest",
+    "imdb_id": "tt1999890",
+    "tmdb_id": 429476,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Doušnik",
+    "original_title": "Snitch",
+    "imdb_id": "tt0882977",
+    "tmdb_id": 134411,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Max Steel",
+    "original_title": "Max Steel",
+    "imdb_id": "tt1472584",
+    "tmdb_id": 286567,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "ODMETNICI",
+    "original_title": "Renegades",
+    "imdb_id": "tt4106376",
+    "tmdb_id": 335788,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 5",
+    "original_title": "Shannara Chronicles II, ep. 5",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Stockholmski sindrom",
+    "original_title": "Stockholm",
+    "imdb_id": "tt6474040",
+    "tmdb_id": 437626,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pakleni val (2015)",
+    "original_title": "Point Break (2015)",
+    "imdb_id": "tt2058673",
+    "tmdb_id": 257088,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Na krilima časti",
+    "original_title": "Devotion",
+    "imdb_id": "tt7693316",
+    "tmdb_id": 653851,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Misija Kandahar",
+    "original_title": "Kandahar",
+    "imdb_id": "tt5761544",
+    "tmdb_id": 717930,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Mrska osmorka",
+    "original_title": "Hateful Eight",
+    "imdb_id": "tt3460252",
+    "tmdb_id": 273248,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Velika bijela psina",
+    "original_title": "Great White",
+    "imdb_id": "tt8435002",
+    "tmdb_id": 534072,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Osveta",
+    "original_title": "Revenge (2017)",
+    "imdb_id": "tt6738136",
+    "tmdb_id": 467938,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Pakleni val (2015)",
+    "original_title": "Point Break (2015)",
+    "imdb_id": "tt2058673",
+    "tmdb_id": 257088,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Seraphim falls",
+    "original_title": "Seraphim Falls",
+    "imdb_id": "tt0479537",
+    "tmdb_id": 13249,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Na krilima časti",
+    "original_title": "Devotion",
+    "imdb_id": "tt7693316",
+    "tmdb_id": 653851,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Opsadno stanje",
+    "original_title": "Captive State",
+    "imdb_id": "tt5968394",
+    "tmdb_id": 429471,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pokajnik",
+    "original_title": "Honest Thief",
+    "imdb_id": "tt1838556",
+    "tmdb_id": 553604,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Operativac",
+    "original_title": "Freelance",
+    "imdb_id": "tt15744298",
+    "tmdb_id": 897087,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Plaćenik",
+    "original_title": "Contractor, The (2022)",
+    "imdb_id": "tt10323676",
+    "tmdb_id": 628900,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 80.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Američki plaćenik",
+    "original_title": "American Assassin",
+    "imdb_id": "tt1961175",
+    "tmdb_id": 415842,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tiha noć",
+    "original_title": "Silent Night",
+    "imdb_id": "tt15799866",
+    "tmdb_id": 891699,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Lijevi kroše",
+    "original_title": "Southpaw",
+    "imdb_id": "tt1798684",
+    "tmdb_id": 307081,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Pokajnik",
+    "original_title": "Honest Thief",
+    "imdb_id": "tt1838556",
+    "tmdb_id": 553604,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dokazana krivica",
+    "original_title": "Find Me Guilty",
+    "imdb_id": "tt0419749",
+    "tmdb_id": 9950,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Operativac",
+    "original_title": "Freelance",
+    "imdb_id": "tt15744298",
+    "tmdb_id": 897087,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Djevojka u magli",
+    "original_title": "La Ragazza Nella Nebbia",
+    "imdb_id": "tt6892400",
+    "tmdb_id": 468202,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Red",
+    "original_title": "Red",
+    "imdb_id": "tt1245526",
+    "tmdb_id": 39514,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Red 2",
+    "original_title": "Red 2",
+    "imdb_id": "tt1821694",
+    "tmdb_id": 146216,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Opasan let",
+    "original_title": "Plane, The",
+    "imdb_id": "tt5884796",
+    "tmdb_id": 646389,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Infiltrator",
+    "original_title": "Infiltrator, The",
+    "imdb_id": "tt1355631",
+    "tmdb_id": 325789,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dijete 44",
+    "original_title": "Child 44",
+    "imdb_id": "tt1014763",
+    "tmdb_id": 181283,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Skylines",
+    "original_title": "Skylines",
+    "imdb_id": "tt9387250",
+    "tmdb_id": 560144,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Državna policija",
+    "original_title": "Halal Police D'Etat",
+    "imdb_id": "tt1708526",
+    "tmdb_id": 57382,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Red",
+    "original_title": "Red",
+    "imdb_id": "tt1245526",
+    "tmdb_id": 39514,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Red 2",
+    "original_title": "Red 2",
+    "imdb_id": "tt1821694",
+    "tmdb_id": 146216,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 6",
+    "original_title": "Shannara Chronicles II, ep. 6",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ukleta kći",
+    "original_title": "New Daughter, The",
+    "imdb_id": "tt0951335",
+    "tmdb_id": 37534,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Paranoja",
+    "original_title": "Paranoia",
+    "imdb_id": "tt1413495",
+    "tmdb_id": 115348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Izgubljeni grad Z",
+    "original_title": "Lost City Of Z, The",
+    "imdb_id": "tt1212428",
+    "tmdb_id": 314095,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Iza rešetaka",
+    "original_title": "Copshop",
+    "imdb_id": "tt5748448",
+    "tmdb_id": 738652,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čuvaj me s leđa",
+    "original_title": "Hitman'S Bodyguard, The",
+    "imdb_id": "tt1959563",
+    "tmdb_id": 390043,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bez mane",
+    "original_title": "Irreversible",
+    "imdb_id": "tt0290673",
+    "tmdb_id": 979,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "The Bye Bye Man",
+    "original_title": "Bye Bye Man, The",
+    "imdb_id": "tt4030600",
+    "tmdb_id": 292280,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Paranoja",
+    "original_title": "Paranoia",
+    "imdb_id": "tt1413495",
+    "tmdb_id": 115348,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Vampirska akademija",
+    "original_title": "Vampire Academy",
+    "imdb_id": "tt1686821",
+    "tmdb_id": 203739,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Izgubljeni grad Z",
+    "original_title": "Lost City Of Z, The",
+    "imdb_id": "tt1212428",
+    "tmdb_id": 314095,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 7",
+    "original_title": "Shannara Chronicles II, ep. 7",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajno društvo",
+    "original_title": "Skulls, The",
+    "imdb_id": "tt0192614",
+    "tmdb_id": 11478,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Dvostruka igra",
+    "original_title": "Double, The",
+    "imdb_id": "tt1646980",
+    "tmdb_id": 73499,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Tri dana za ubojstvo",
+    "original_title": "3 Days To Kill",
+    "imdb_id": "tt2172934",
+    "tmdb_id": 192102,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Crna lokacija",
+    "original_title": "Black Site",
+    "imdb_id": "tt13918550",
+    "tmdb_id": 848123,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pohlepni ljudi",
+    "original_title": "Greedy People",
+    "imdb_id": "tt20201748",
+    "tmdb_id": 974250,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Wasabi",
+    "original_title": "Wasabi",
+    "imdb_id": "tt0281364",
+    "tmdb_id": 2110,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Najveći ulov",
+    "original_title": "Finestkind",
+    "imdb_id": "tt7991508",
+    "tmdb_id": 507532,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Dvostruka igra",
+    "original_title": "Double, The",
+    "imdb_id": "tt1646980",
+    "tmdb_id": 73499,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Neriješena igra",
+    "original_title": "Whole Lotta Sole",
+    "imdb_id": "tt1545328",
+    "tmdb_id": 165477,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tri dana za ubojstvo",
+    "original_title": "3 Days To Kill",
+    "imdb_id": "tt2172934",
+    "tmdb_id": 192102,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 8",
+    "original_title": "Shannara Chronicles II, ep. 8",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nježnost",
+    "original_title": "Tenderness",
+    "imdb_id": "tt0494864",
+    "tmdb_id": 22398,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Replike",
+    "original_title": "Replicas",
+    "imdb_id": "tt4154916",
+    "tmdb_id": 300681,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Najtraženiji čovjek",
+    "original_title": "Most Wanted Man, The",
+    "imdb_id": "tt1972571",
+    "tmdb_id": 157849,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Conan Barbarin",
+    "original_title": "Conan 3D",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Vjenčanje za umrijeti",
+    "original_title": "Shotgun Wedding",
+    "imdb_id": "tt9686790",
+    "tmdb_id": 758009,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Golem",
+    "original_title": "Golem, The",
+    "imdb_id": "tt8329290",
+    "tmdb_id": 532635,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Replike",
+    "original_title": "Replicas",
+    "imdb_id": "tt4154916",
+    "tmdb_id": 300681,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajna jezera Devil's Den",
+    "original_title": "Devil'S Knot",
+    "imdb_id": "tt0804463",
+    "tmdb_id": 152792,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Najtraženiji čovjek",
+    "original_title": "Most Wanted Man, The",
+    "imdb_id": "tt1972571",
+    "tmdb_id": 157849,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 9",
+    "original_title": "Shannara Chronicles II, ep. 9",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Genijalni umovi",
+    "original_title": "Masterminds",
+    "imdb_id": "tt2461150",
+    "tmdb_id": 213681,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Svijet parkoura",
+    "original_title": "Tracers",
+    "imdb_id": "tt2401097",
+    "tmdb_id": 290764,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nepodnošljiva težina golemog talenta",
+    "original_title": "Unbearable Weight Of Massive Talent, The",
+    "imdb_id": "tt11291274",
+    "tmdb_id": 648579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bitka za Midway",
+    "original_title": "Midway",
+    "imdb_id": "tt6924650",
+    "tmdb_id": 522162,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ledeni ubojica",
+    "original_title": "Mechanic, The",
+    "imdb_id": "tt0472399",
+    "tmdb_id": 27582,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "imdb-fallback"
+  },
+  {
+    "Raw_EPG": "Riddick: Vladar tame",
+    "original_title": "Riddick",
+    "imdb_id": "tt1411250",
+    "tmdb_id": 87421,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Ledeni ubojica: Povratak",
+    "original_title": "Mechanic: Ressurection",
+    "imdb_id": "tt3522806",
+    "tmdb_id": 278924,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Slapface",
+    "original_title": "Slapface",
+    "imdb_id": "tt10601552",
+    "tmdb_id": 812320,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Svijet parkoura",
+    "original_title": "Tracers",
+    "imdb_id": "tt2401097",
+    "tmdb_id": 290764,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kin",
+    "original_title": "Kin",
+    "imdb_id": "tt6017942",
+    "tmdb_id": 425505,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 88.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nepodnošljiva težina golemog talenta",
+    "original_title": "Unbearable Weight Of Massive Talent, The",
+    "imdb_id": "tt11291274",
+    "tmdb_id": 648579,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Kronike Shannare II, ep. 10",
+    "original_title": "Shannara Chronicles II, ep. 10",
+    "imdb_id": "tt1051220",
+    "tmdb_id": 64122,
+    "tmdb_type": "tv",
+    "tmdb_match_score": 75.86,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Bitka za Midway",
+    "original_title": "Midway",
+    "imdb_id": "tt6924650",
+    "tmdb_id": 522162,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Knjiški moljac",
+    "original_title": "Bookworm",
+    "imdb_id": "tt23472210",
+    "tmdb_id": 1153110,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Greenland: Posljednje utočište",
+    "original_title": "Greenland",
+    "imdb_id": "tt7737786",
+    "tmdb_id": 524047,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Dani gnjeva",
+    "original_title": "Wrath Of Man",
+    "imdb_id": "tt11083552",
+    "tmdb_id": 637649,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Hipnotiziran",
+    "original_title": "Hypnotic",
+    "imdb_id": "tt8080204",
+    "tmdb_id": 536437,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Snowpiercer",
+    "original_title": "Snowpiercer",
+    "imdb_id": "tt1706620",
+    "tmdb_id": 110415,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 75.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Noćne kronike",
+    "original_title": "Nightcrawler",
+    "imdb_id": "tt2872718",
+    "tmdb_id": 242582,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Knjiški moljac",
+    "original_title": "Bookworm",
+    "imdb_id": "tt23472210",
+    "tmdb_id": 1153110,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Prkos",
+    "original_title": "Defiance",
+    "imdb_id": "tt1034303",
+    "tmdb_id": 13813,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Greenland: Posljednje utočište",
+    "original_title": "Greenland",
+    "imdb_id": "tt7737786",
+    "tmdb_id": 524047,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 90.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Robin Hood",
+    "original_title": "Robin Hood: Origins",
+    "imdb_id": "tt4532826",
+    "tmdb_id": 375588,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 98.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Logan Lucky",
+    "original_title": "Logan Lucky",
+    "imdb_id": "tt5439796",
+    "tmdb_id": 399170,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Utrka života",
+    "original_title": "Rush",
+    "imdb_id": "tt1979320",
+    "tmdb_id": 96721,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Operacija Fortune: Prevara stoljeća",
+    "original_title": "Operation Fortune: Ruse De Guerre",
+    "imdb_id": "tt7985704",
+    "tmdb_id": 739405,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 93.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Pepermint",
+    "original_title": "Peppermint",
+    "imdb_id": "tt6850820",
+    "tmdb_id": 458594,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Tajna broja sedam",
+    "original_title": "What Happened To Monday?",
+    "imdb_id": "tt1536537",
+    "tmdb_id": 406990,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Nikad ne puštaj",
+    "original_title": "Never Let Go",
+    "imdb_id": "tt14415204",
+    "tmdb_id": 814889,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 85.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "KOLAŽ PROGRAM",
+    "original_title": "KOLAŽ PROGRAM",
+    "imdb_id": null,
+    "tmdb_id": null,
+    "tmdb_type": null,
+    "tmdb_match_score": null,
+    "verification_source": null
+  },
+  {
+    "Raw_EPG": "Logan Lucky",
+    "original_title": "Logan Lucky",
+    "imdb_id": "tt5439796",
+    "tmdb_id": 399170,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Čudo na planini",
+    "original_title": "6 Below: Miracle On The Mountain",
+    "imdb_id": "tt5503688",
+    "tmdb_id": 423087,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Utrka života",
+    "original_title": "Rush",
+    "imdb_id": "tt1979320",
+    "tmdb_id": 96721,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Transporter 3",
+    "original_title": "Transporter 3",
+    "imdb_id": "tt1129442",
+    "tmdb_id": 13387,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Transporter: Nasljedstvo",
+    "original_title": "Transporter Refueled, The",
+    "imdb_id": "tt2938956",
+    "tmdb_id": 287948,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Igre gladi – Balada pjevica i zmija",
+    "original_title": "Hunger Games, The: The Ballad of Songbirds and Snakes",
+    "imdb_id": "tt10545296",
+    "tmdb_id": 695721,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Fury",
+    "original_title": "Fury",
+    "imdb_id": "tt2713180",
+    "tmdb_id": 228150,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Gospoda",
+    "original_title": "Gentlemen, The",
+    "imdb_id": "tt8367814",
+    "tmdb_id": 522627,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 100.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Egzorcizam",
+    "original_title": "Exorcism, The",
+    "imdb_id": "tt11240348",
+    "tmdb_id": 646683,
+    "tmdb_type": "movie",
+    "tmdb_match_score": 95.0,
+    "verification_source": "tmdb+imdb"
+  },
+  {
+    "Raw_EPG": "Apocalypto",
+    "original_title": "Apocalypto",
+    "imdb_id": "tt0472043",
+    "tmdb_id": 1579,
     "tmdb_type": "movie",
     "tmdb_match_score": 100.0,
     "verification_source": "tmdb+imdb"
